@@ -1,0 +1,15 @@
+# Optional one-click deploy on Render (Blueprint). Render builds the Dockerfile.
+# After the first deploy, set CIVILJOBS_FEED_URL in the dashboard to your raw jobs.json URL.
+services:
+  - type: web
+    name: civil-jobs-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CIVILJOBS_API_TOKEN
+        generateValue: true
+      - key: CIVILJOBS_FEED_URL
+        sync: false
+      - key: CIVILJOBS_ALLOW_LIVE
+        value: "0"
