@@ -1,0 +1,48 @@
+# What the scraper searches for. Edit freely.
+
+# JobSpy boards to hit. indeed + linkedin are the most reliable from cloud runners.
+# Others JobSpy supports: glassdoor, zip_recruiter, google (often blocked/rate-limited).
+sites: [indeed, linkedin]
+
+# Each role term is searched in each location. Add metros to go deeper, e.g.
+# "Washington, DC", "Seattle, WA", "Houston, TX".
+locations: ["United States"]
+country_indeed: usa
+
+# Role searches: these find civil roles at ANY employer (firms, agencies, contractors).
+role_terms:
+  - civil engineer
+  - civil engineering intern
+  - structural engineer
+  - transportation engineer
+  - traffic engineer
+  - water resources engineer
+  - stormwater engineer
+  - geotechnical engineer
+  - land development engineer
+  - bridge engineer
+  - engineer in training civil
+  - civil designer
+  - construction engineer
+  - field engineer construction
+
+# Run profiles. `hourly` is cheap and frequent; `deep` is a slower daily catch-up.
+modes:
+  hourly:
+    hours_old: 2            # only postings from the last N hours (overlaps the previous run)
+    results_wanted: 30      # per search term, per site
+    firms_per_run: 6        # rotating firm sweeps (whole list cycles in roughly a day)
+    firm_hours_old: 48
+    firm_results_wanted: 25
+  deep:
+    hours_old: 48
+    results_wanted: 100
+    firms_per_run: 40
+    firm_hours_old: 96
+    firm_results_wanted: 50
+
+pause_seconds: 3            # sleep between searches to avoid LinkedIn 429s
+retention_days: 21          # drop jobs first seen more than N days ago
+min_relevance: 5            # relevance threshold (see civiljobs/classify.py)
+description_chars: 600      # description snippet length stored in the feed
+readme_rows_per_section: 150

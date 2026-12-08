@@ -1,0 +1,149 @@
+# Target civil / AEC employers.
+#
+# How matching works: the company name JobSpy returns is lower-cased, "&" becomes
+# "and", punctuation is dropped and trailing Inc/LLC/Corp/Group/USA... are removed.
+# A firm matches when its name or any alias appears as whole words in that cleaned
+# string. Short aliases (3 letters or fewer, e.g. "hdr") must be the FIRST word.
+#
+# `search` (optional) is the keyword used for the rotating "firm sweep" searches.
+# It defaults to the firm name. Set `sweep: false` to match a firm without
+# spending a search on it every cycle.
+#
+# category: design | structural | geotech_env | water | contractor
+# Add, remove or re-categorise freely - this list is a starting point, not a ranking.
+
+firms:
+  # --- Large multi-discipline design / consulting firms ---
+  - {name: AECOM, category: design}
+  - {name: Jacobs, aliases: [jacobs engineering, jacobs solutions], category: design}
+  - {name: WSP, aliases: [wsp usa, wsp global], category: design}
+  - {name: Stantec, category: design}
+  - {name: Kimley-Horn, aliases: [kimley horn and associates], category: design}
+  - {name: HDR, aliases: [hdr engineering], category: design, search: "HDR Inc"}
+  - {name: Tetra Tech, category: design}
+  - {name: Burns & McDonnell, aliases: [burns and mcdonnell], category: design}
+  - {name: Black & Veatch, aliases: [black and veatch], category: design}
+  - {name: Parsons, aliases: [parsons corporation], category: design, search: "Parsons Corporation"}
+  - {name: HNTB, category: design}
+  - {name: Michael Baker International, aliases: [michael baker], category: design}
+  - {name: Arcadis, category: design}
+  - {name: GFT, aliases: [gannett fleming, transystems, gannett fleming transystems], category: design, search: "Gannett Fleming TranSystems"}
+  - {name: Dewberry, category: design}
+  - {name: STV, category: design, search: "STV engineering"}
+  - {name: AtkinsRealis, aliases: [atkinsrealis, atkins realis, snc lavalin, ws atkins], category: design}
+  - {name: Mott MacDonald, category: design}
+  - {name: Arup, category: design}
+  - {name: Fehr & Peers, aliases: [fehr and peers], category: design}
+  - {name: Kittelson & Associates, aliases: [kittelson], category: design}
+  - {name: RK&K, aliases: [rk and k, rkk, rummel klepper, rummel klepper and kahl], category: design}
+  - {name: Whitman Requardt & Associates, aliases: [whitman requardt, wra], category: design}
+  - {name: KCI Technologies, aliases: [kci], category: design}
+  - {name: Johnson Mirmiran & Thompson, aliases: [johnson mirmiran, jmt], category: design}
+  - {name: Benesch, aliases: [alfred benesch], category: design}
+  - {name: Mead & Hunt, aliases: [mead and hunt], category: design}
+  - {name: Garver, category: design}
+  - {name: Freese and Nichols, category: design}
+  - {name: Halff, aliases: [halff associates], category: design}
+  - {name: Pape-Dawson, aliases: [pape dawson], category: design}
+  - {name: Volkert, category: design}
+  - {name: Gresham Smith, category: design}
+  - {name: Pennoni, category: design}
+  - {name: Bowman Consulting, aliases: [bowman consulting group], category: design}
+  - {name: Bohler, aliases: [bohler engineering], category: design}
+  - {name: Colliers Engineering & Design, aliases: [colliers engineering], category: design}
+  - {name: Wood Rodgers, category: design}
+  - {name: Psomas, category: design}
+  - {name: NV5, aliases: [nv5 global], category: design}
+  - {name: Woolpert, category: design}
+  - {name: Ayres Associates, category: design}
+  - {name: SEH, aliases: [short elliott hendrickson], category: design, search: "Short Elliott Hendrickson"}
+  - {name: Barr Engineering, category: design}
+  - {name: HR Green, category: design}
+  - {name: Clark Dietz, category: design}
+  - {name: Thomas & Hutton, aliases: [thomas and hutton], category: design}
+  - {name: Timmons Group, aliases: [timmons], category: design}
+  - {name: VHB, aliases: [vanasse hangen brustlin], category: design}
+  - {name: Tighe & Bond, aliases: [tighe and bond], category: design}
+  - {name: Weston & Sampson, aliases: [weston and sampson], category: design}
+  - {name: EXP, aliases: [exp us services, exp u s services, exp global], category: design, search: "EXP U.S. Services"}
+  - {name: Atwell, category: design}
+  - {name: Westwood Professional Services, category: design}
+  - {name: Ulteig, category: design}
+  - {name: Olsson, category: design}
+  - {name: Lochner, aliases: [h w lochner, hw lochner], category: design}
+  - {name: American Structurepoint, category: design}
+  - {name: Burgess & Niple, aliases: [burgess and niple], category: design}
+  - {name: DLZ, category: design}
+  - {name: Strand Associates, category: design}
+  - {name: LaBella Associates, aliases: [labella], category: design}
+  - {name: Langan, aliases: [langan engineering], category: design}
+  - {name: Enercon Services, aliases: [enercon], category: design}
+  - {name: Kier + Wright, aliases: [kier and wright, kier wright], category: design}
+  - {name: Cushing Terrell, category: design}
+  - {name: MSA Professional Services, category: design}
+  - {name: Loureiro Engineering Associates, aliases: [loureiro], category: design}
+  - {name: Schaumburg & Polk, aliases: [schaumburg and polk], category: design}
+  - {name: J-U-B Engineers, aliases: [j u b engineers, jub engineers], category: design}
+  - {name: Hoyle Tanner, category: design}
+  - {name: Passero Associates, category: design}
+  - {name: Moffatt & Nichol, aliases: [moffatt and nichol], category: water}
+
+  # --- Structural specialists ---
+  - {name: Walter P Moore, aliases: [walter p moore and associates], category: structural}
+  - {name: Thornton Tomasetti, category: structural}
+  - {name: KPFF, aliases: [kpff consulting engineers], category: structural}
+  - {name: Simpson Gumpertz & Heger, aliases: [simpson gumpertz and heger, sgh], category: structural}
+  - {name: Wiss Janney Elstner, aliases: [wje], category: structural}
+  - {name: Magnusson Klemencic Associates, aliases: [mka, magnusson klemencic], category: structural}
+  - {name: DCI Engineers, category: structural}
+  - {name: Coughlin Porter Lundeen, category: structural}
+  - {name: Degenkolb, aliases: [degenkolb engineers], category: structural}
+  - {name: LERA, aliases: [leslie e robertson], category: structural}
+  - {name: Severud Associates, aliases: [severud], category: structural}
+  - {name: Silman, category: structural}
+  - {name: Modjeski and Masters, category: structural}
+  - {name: Engineering Systems Inc, aliases: [esi engineering systems], category: structural, sweep: false}
+
+  # --- Geotechnical / environmental ---
+  - {name: Terracon, category: geotech_env}
+  - {name: Kleinfelder, category: geotech_env}
+  - {name: GEI Consultants, category: geotech_env}
+  - {name: Haley & Aldrich, aliases: [haley and aldrich], category: geotech_env}
+  - {name: Schnabel Engineering, aliases: [schnabel], category: geotech_env}
+  - {name: TRC Companies, aliases: [trc], category: geotech_env}
+  - {name: McMillen, aliases: [mcmillen jacobs], category: geotech_env}
+
+  # --- Water / wastewater ---
+  - {name: Hazen and Sawyer, aliases: [hazen], category: water}
+  - {name: Brown and Caldwell, category: water}
+  - {name: Carollo Engineers, aliases: [carollo], category: water}
+  - {name: CDM Smith, category: water}
+  - {name: Greeley and Hansen, category: water}
+
+  # --- Contractors (heavy civil / building) ---
+  - {name: Kiewit, aliases: [peter kiewit, kiewit infrastructure, the industrial company], category: contractor}
+  - {name: Bechtel, category: contractor}
+  - {name: Skanska, category: contractor}
+  - {name: Turner Construction, aliases: [turner construction company], category: contractor}
+  - {name: Clark Construction, aliases: [clark construction group], category: contractor}
+  - {name: Granite Construction, category: contractor}
+  - {name: Flatiron, aliases: [flatiron construction, flatiron dragados, flatirondragados], category: contractor}
+  - {name: Austin Industries, aliases: [austin bridge and road, austin commercial], category: contractor}
+  - {name: Walsh Construction, aliases: [walsh group, the walsh group], category: contractor}
+  - {name: Balfour Beatty, category: contractor}
+  - {name: Sundt, aliases: [sundt construction], category: contractor}
+  - {name: Mortenson, aliases: [m a mortenson], category: contractor}
+  - {name: McCarthy Building Companies, aliases: [mccarthy building], category: contractor}
+  - {name: Whiting-Turner, aliases: [whiting turner, whiting turner contracting], category: contractor}
+  - {name: Hensel Phelps, category: contractor}
+  - {name: Gilbane, aliases: [gilbane building], category: contractor}
+  - {name: DPR Construction, category: contractor}
+  - {name: PCL Construction, category: contractor}
+  - {name: Traylor Bros, aliases: [traylor brothers], category: contractor}
+  - {name: Swinerton, category: contractor}
+  - {name: Brasfield & Gorrie, aliases: [brasfield and gorrie], category: contractor}
+  - {name: Archer Western, category: contractor}
+  - {name: Lane Construction, aliases: [the lane construction], category: contractor}
+  - {name: Fluor, category: contractor}
+  - {name: Zachry, aliases: [zachry group], category: contractor}
+  - {name: Nicholson Construction, category: contractor}
