@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timezone
 
 import pandas as pd
 import pytest
@@ -76,3 +76,14 @@ def fake_scraper():
 def _no_pause(monkeypatch):
     monkeypatch.setattr("time.sleep", lambda *_: None)
 
+
+@pytest.fixture
+def feed(tmp_path, fake_scraper):
+    """A feed built from SAMPLE and installed as the active index for tools/servers."""
+    from civiljobs.refresh import refresh
+    from civiljobs.service import JobIndex, set_index
+
+    refresh(mode="hourly", feed_dir=tmp_path, scrape_fn=fake_scraper, now=datetime.now(timezone.utc), log=None)
+    set_index(JobIndex(feed_path=tmp_path / "jobs.json"))
+    yield tmp_path
+    set_index(None)
