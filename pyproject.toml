@@ -21,6 +21,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+grok = ["xai-sdk>=1.4", "openai>=1.50"]
 
 [project.scripts]
 civiljobs = "civiljobs.cli:main"
