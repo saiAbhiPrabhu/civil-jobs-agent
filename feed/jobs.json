@@ -1,19 +1,19 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T00:21:29Z",
+ "generated_at": "2026-12-10T05:43:38Z",
  "last_run": {
-  "mode": "deep",
-  "ran_at": "2026-12-10T00:21:29Z",
-  "duration_seconds": 551.4,
-  "searches": 54,
-  "rows_scraped": 2818,
-  "rows_kept": 1234,
-  "rows_dropped": 1584,
-  "new_jobs": 613,
+  "mode": "hourly",
+  "ran_at": "2026-12-10T05:43:38Z",
+  "duration_seconds": 114.7,
+  "searches": 20,
+  "rows_scraped": 254,
+  "rows_kept": 97,
+  "rows_dropped": 157,
+  "new_jobs": 43,
   "pruned": 0,
-  "total_jobs": 1382,
+  "total_jobs": 1425,
   "errors_by_site": {
-   "linkedin": 50
+   "linkedin": 17
   },
   "sample_errors": [
    {
@@ -27,11 +27,6 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "structural engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
     "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
@@ -40,11 +35,1422 @@
     "search": "traffic engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "water resources engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 1382,
+ "count": 1425,
  "jobs": [
+  {
+   "id": "in-9bedbc73c15f380b",
+   "dedupe_key": "26835098e419a183",
+   "title": "Civil Engineer",
+   "company": "Westwood Consulting Services LLC",
+   "location": "San Juan, PR, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=9bedbc73c15f380b",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715995/Westwood-Professional-Services-Inc/Civil-Engineer?source=Indeed_Feed",
+   "company_url": null,
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil"
+   ],
+   "description_snippet": "Description: The successful candidate will take on an active role working directly with senior engineers to assist in performing site analysis and design. The candidate will prepare engineering designs, studies, and reports related to site infrastructure including grading, drainage, sewers, and potable water. The candidate will be involved in the development of engineering design details, specifications, contract drawings, and estimates. Duties & Responsibilities Assisting Senior Engineers by performing specific engineering tasks Design of streets, site infrastructure (water, drainage, and sew"
+  },
+  {
+   "id": "in-5d6351e89414fc6d",
+   "dedupe_key": "9dedb0cd480d19f0",
+   "title": "CIVIL ENGINEER (STRUCTURAL)",
+   "company": "US Naval Facilities Engineering Systems Command",
+   "location": "Atlantic, VA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Engineering Systems Inc",
+   "firm_category": "structural",
+   "relevance": 12,
+   "salary": "$108k–$140k/yr",
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=5d6351e89414fc6d",
+   "apply_url": "https://www.usajobs.gov:443/job/895910700",
+   "company_url": null,
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "structural engineer"
+   ],
+   "description_snippet": "Summary ----------- This is a public notice flyer to notify interested applicants of anticipated vacancies. Applications will not be accepted through this flyer. Interested applicants must follow the directions in the \"How to Apply\" section of this flyer to be considered. There may or may not be actual vacancies filled from this flyer. Notice of Result letters will not be sent to applicants who respond to this flyer. Learn more about this agency This job is open to ----------------------- The public U.S. Citizens, Nationals or those who owe allegiance to the U.S. Clarification from the agency "
+  },
+  {
+   "id": "in-23e7355a5edb4fea",
+   "dedupe_key": "d198626964b5b0be",
+   "title": "Civil Engineer - DIRECT HIRE",
+   "company": "US Federal Highway Administration",
+   "location": "Cheyenne, WY, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": "$75k–$117k/yr",
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=23e7355a5edb4fea",
+   "apply_url": "https://www.usajobs.gov:443/job/895966000",
+   "company_url": "https://www.indeed.com/cmp/US-Federal-Highway-Administration",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "civil engineering intern",
+    "engineer in training civil",
+    "field engineer construction",
+    "traffic engineer"
+   ],
+   "description_snippet": "Summary ----------- The employee will be responsible for managing and promoting assigned Federal highway programs within the State or, as a shared resource, in multiple states. Provide engineering stewardship and oversight at various junctures of project and program delivery of Federal aid infrastructure projects within the state(s). The employee has the authority to commit the agency to actions on behalf of the Division Office(s) represented in line with delegations of authority. Learn more about this agency This job is open to ----------------------- The public U.S. Citizens, Nationals or th"
+  },
+  {
+   "id": "in-0f4d69add9c31be2",
+   "dedupe_key": "dce09070ea12df00",
+   "title": "TRANSPORTATION ENGINEER (ELECTRICAL)",
+   "company": "Caltrans - CA Dept. of Transportation",
+   "location": "CA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$6k–$12k/mo",
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=0f4d69add9c31be2",
+   "apply_url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542283",
+   "company_url": "https://dot.ca.gov/",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": "Job Posting: Transportation Engineer - Electrical Department of Transportation JC-542283 Transportation Engineer - Electrical TRANSPORTATION ENGINEER (ELECTRICAL) $6,488.00 - $12,152.00 per Month New to State candidates will be hired into the minimum salary of the classification or minimum of alternate range when applicable. Final Filing Date: 12/24/2026 Job Description and Duties Under the supervision of the Senior Transportation Electrical Engineer, Caltrans, the incumbent performs difficult engineering duties in the Traffic Operations Division, assisting Electrical Design and Construction w"
+  },
+  {
+   "id": "in-8cb79b00ff08353a",
+   "dedupe_key": "a622a60fb2f564c9",
+   "title": "STRUCTURAL ENGINEERING ASSOCIATE",
+   "company": "California Department of General Services",
+   "location": "CA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$10k–$12k/mo",
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=8cb79b00ff08353a",
+   "apply_url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542231",
+   "company_url": "https://www.indeed.com/cmp/California-Department-of-General-Services-1",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "structural engineer"
+   ],
+   "description_snippet": "Job Posting: Structural Engineering Associate Department of General Services JC-542231 Structural Engineering Associate STRUCTURAL ENGINEERING ASSOCIATE $9,712.00 - $12,152.00 per Month New to State candidates will be hired into the minimum salary of the classification or minimum of alternate range when applicable. Final Filing Date: 12/23/2026 Job Description and Duties This position is eligible to telework up to one (1) day a week, in accordance with the Statewide Telework Policy, and will be required to report to the office as needed/required. This is subject to change based on operational "
+  },
+  {
+   "id": "in-79571a15664764fe",
+   "dedupe_key": "fb873e562768240b",
+   "title": "Project Manager (Civil/ Construction)",
+   "company": "DPR Construction",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "DPR Construction",
+   "firm_category": "contractor",
+   "relevance": 12,
+   "salary": "$110k–$140k/yr",
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=79571a15664764fe",
+   "apply_url": "https://careers.dpr.com/careers/job/1443155011096",
+   "company_url": "http://www.dpr.com",
+   "found_by": [
+    "civil engineer"
+   ],
+   "description_snippet": "Job Duties : Plan, direct, or coordinate, usually through subordinate supervisory personnel, activities concerned with the construction and maintenance of structures, facilities, and systems. Participate in the conceptual development of a construction project and oversee its organization, scheduling, budgeting, and implementation. Manage the design and building of commercial construction projects utilizing principles of civil construction engineering and advanced technologies. Working under the supervision of the Project Executive, will be responsible for managing jobsite operations, financial"
+  },
+  {
+   "id": "in-482fe1bbda4faccc",
+   "dedupe_key": "3b774f93b7abccf7",
+   "title": "Engineering Specialist I - Structural Design",
+   "company": "Bartlett & West",
+   "location": "Tampa, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=482fe1bbda4faccc",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4718521/Bartlett-West/Engineering-Specialist-I-Structural-Design?source=Indeed_Feed",
+   "company_url": "http://www.bartlettwest.com",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Description: About Us: Bartlett & West is an engineering, architecture, technology, and other professional services firm headquartered in Topeka, KS with 19 offices in seven states throughout the Midwest. As a completely employee-owned company, Bartlett & West has a “We Before Me” mentality. We prioritize service to our clients, communities, and each other. We’re less concerned about titles and more concerned about how each person can be supported to make the greatest impact. Position Summary: A technical subject matter expert on bridge projects and should have a background in bridge design. T"
+  },
+  {
+   "id": "li-4498354351",
+   "dedupe_key": "4e09948554a1760e",
+   "title": "Sr. Structural Engineer",
+   "company": "GFT",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "GFT",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498354351",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498354351",
+   "company_url": "https://www.linkedin.com/company/gft-inc",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499045807",
+   "dedupe_key": "90ff98de08afbd3e",
+   "title": "Structural Engineer",
+   "company": "Randstad USA",
+   "location": "Charlotte, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499045807",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499045807",
+   "company_url": "https://www.linkedin.com/company/randstadusa",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498354931",
+   "dedupe_key": "b12d1f12f5ffea37",
+   "title": "Structural Engineer, PE",
+   "company": "Tetra Tech",
+   "location": "Louisville, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498354931",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498354931",
+   "company_url": "https://www.linkedin.com/company/tetra-tech",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498368446",
+   "dedupe_key": "c19d6a79dec262f3",
+   "title": "Structural Engineer, PE",
+   "company": "Tetra Tech",
+   "location": "Ann Arbor, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498368446",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498368446",
+   "company_url": "https://www.linkedin.com/company/tetra-tech",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500625814",
+   "dedupe_key": "7b4f532185e6e778",
+   "title": "Structural Restoration Engineer/Consultant",
+   "company": "Walker Consultants",
+   "location": "Pittsburgh, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500625814",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500625814",
+   "company_url": "https://www.linkedin.com/company/walker-consultants",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4494923917",
+   "dedupe_key": "8ba04833591f6d45",
+   "title": "Structural Restoration Engineer - Parking Structures",
+   "company": "Walker Consultants",
+   "location": "Minneapolis, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4494923917",
+   "apply_url": "https://www.linkedin.com/jobs/view/4494923917",
+   "company_url": "https://www.linkedin.com/company/walker-consultants",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500633470",
+   "dedupe_key": "59e5a78f40a51690",
+   "title": "Bridge Engineer / Project Manager",
+   "company": "Lochmueller Group",
+   "location": "Ohio, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500633470",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500633470",
+   "company_url": "https://www.linkedin.com/company/lochmueller-group",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498369542",
+   "dedupe_key": "1bcbda88c89f42e5",
+   "title": "Junior Engineer (Civil) [5201] - Citywide (Eligible List ID # C00496)",
+   "company": "City and County of San Francisco",
+   "location": "San Francisco, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498369542",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498369542",
+   "company_url": "https://www.linkedin.com/company/city-and-county-of-san-francisco",
+   "found_by": [
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500470864",
+   "dedupe_key": "0e622d897e53669c",
+   "title": "Structural Engineer",
+   "company": "Actalent",
+   "location": "Omaha, NE, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500470864",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500470864",
+   "company_url": "https://www.linkedin.com/company/actalentservices",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498360112",
+   "dedupe_key": "d7a807970932070a",
+   "title": "Civil Engineering Expert: Building Design and Quality Review",
+   "company": "Alignerr",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498360112",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498360112",
+   "company_url": "https://www.linkedin.com/company/alignerr",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500639333",
+   "dedupe_key": "799c6f7bb9892a2d",
+   "title": "Entry-Level Structural Engineer - Energy & Industrial Group",
+   "company": "Sargent & Lundy",
+   "location": "Chicago, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500639333",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500639333",
+   "company_url": "https://www.linkedin.com/company/sargent-&-lundy",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500647262",
+   "dedupe_key": "6c9ed2990cbbb5be",
+   "title": "Experienced Civil EIT - Renewable Energy",
+   "company": "Kimley-Horn",
+   "location": "Memphis, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Kimley-Horn",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500647262",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500647262",
+   "company_url": "https://www.linkedin.com/company/kimley-horn",
+   "found_by": [
+    "stormwater engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498362190",
+   "dedupe_key": "1d0292ecef5c4beb",
+   "title": "Civil Inspector",
+   "company": "SGS",
+   "location": "Louisiana, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498362190",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498362190",
+   "company_url": "https://ch.linkedin.com/company/sgs",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500478527",
+   "dedupe_key": "385dbe3bc0cc2785",
+   "title": "Highway Project Engineer",
+   "company": "GFT",
+   "location": "Philadelphia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "GFT",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500478527",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500478527",
+   "company_url": "https://www.linkedin.com/company/gft-inc",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500637321",
+   "dedupe_key": "5c353268ed3ff5f1",
+   "title": "Roadway Project Engineer",
+   "company": "Garver",
+   "location": "Wichita, KS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500637321",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500637321",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500644703",
+   "dedupe_key": "3cdbe5f2a74b6a03",
+   "title": "Project Engineer - Highway",
+   "company": "McFarland Johnson",
+   "location": "Glastonbury, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500644703",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500644703",
+   "company_url": "https://www.linkedin.com/company/mcfarlandjohnson",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500481580",
+   "dedupe_key": "5a3362d9d3680ad6",
+   "title": "Water and Wastewater Engineer- Design",
+   "company": "NV5",
+   "location": "Albuquerque, NM, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "NV5",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500481580",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500481580",
+   "company_url": "https://www.linkedin.com/company/nv5",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498356288",
+   "dedupe_key": "52190058f8d11f25",
+   "title": "Mid-Level Civil Engineer",
+   "company": "Geosyntec Consultants",
+   "location": "Worthington, OH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498356288",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498356288",
+   "company_url": "https://www.linkedin.com/company/geosyntec-consultants",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499090665",
+   "dedupe_key": "5e8c738b17294155",
+   "title": "Civil Project Engineer",
+   "company": "Thomas & Hutton",
+   "location": "Murfreesboro, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thomas & Hutton",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499090665",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499090665",
+   "company_url": "https://www.linkedin.com/company/thomas-&-hutton",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500646105",
+   "dedupe_key": "51f9c547b0caef1c",
+   "title": "Civil Engineer – Designer – EIT III",
+   "company": "Thomas & Hutton",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thomas & Hutton",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500646105",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500646105",
+   "company_url": "https://www.linkedin.com/company/thomas-&-hutton",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500659443",
+   "dedupe_key": "bbe1b578c7051b2b",
+   "title": "Senior Water/Utilities Civil Engineer",
+   "company": "Kier + Wright",
+   "location": "Irvine, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Kier + Wright",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500659443",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500659443",
+   "company_url": "https://www.linkedin.com/company/kier-wright",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500658268",
+   "dedupe_key": "4c061a64d4dad8e7",
+   "title": "Project Manager (Land Development)",
+   "company": "Kier + Wright",
+   "location": "Irvine, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Kier + Wright",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500658268",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500658268",
+   "company_url": "https://www.linkedin.com/company/kier-wright",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500644574",
+   "dedupe_key": "a9bae3bfa66be3cb",
+   "title": "Senior Environmental Engineer 1",
+   "company": "Haley & Aldrich",
+   "location": "Greater Seattle Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "environmental"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Haley & Aldrich",
+   "firm_category": "geotech_env",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500644574",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500644574",
+   "company_url": "https://www.linkedin.com/company/haley-&-aldrich",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498364252",
+   "dedupe_key": "72c506dbaaac8d89",
+   "title": "Structural Engineering Intern",
+   "company": "Tetra Tech",
+   "location": "Seattle, WA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498364252",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498364252",
+   "company_url": "https://www.linkedin.com/company/tetra-tech",
+   "found_by": [
+    "bridge engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-13975d00e9a12d55",
+   "dedupe_key": "6f001fbab2a75aa3",
+   "title": "Electrical Design Technician - Solar",
+   "company": "Westwood Professional Services",
+   "location": "Westminster, CO, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=13975d00e9a12d55",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4723896/Westwood-Professional-Services-Inc/Electrical-Design-Technician-Solar?source=Indeed_Feed",
+   "company_url": "https://westwoodps.com",
+   "found_by": [
+    "civil designer",
+    "engineer in training civil"
+   ],
+   "description_snippet": "Description: Westwood Professional Services, Inc. is seeking an Electrical Design Technician to join our renewables team in our Denver, CO office. This position will be responsible for designing elements of utility-scale solar energy systems, primarily using AutoCAD. You'll be utilizing AutoCAD to create construction documents and perform quantity takeoffs. Including site layouts, wire/cable routing plans, one lines, details, equipment/wire schedules, etc. Requirements: Duties and Responsibilities: Construction document production support for commercial and utility scale solar, wind, and energ"
+  },
+  {
+   "id": "in-c46759b7ae7006bf",
+   "dedupe_key": "669325b7fe086ff2",
+   "title": "Sr Manager Mechanical Engineering",
+   "company": "DPR Construction",
+   "location": "Baltimore, MD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "DPR Construction",
+   "firm_category": "contractor",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=c46759b7ae7006bf",
+   "apply_url": "https://careers.dpr.com/careers/job/1443154061253",
+   "company_url": "http://www.dpr.com",
+   "found_by": [
+    "construction engineer"
+   ],
+   "description_snippet": "At DPR, roles and responsibilities are more than describing a job title—they are a commitment to building great things together. The job description(s) below defines core responsibilities and the scope of the role and is a starting point. Every employee is expected to lead from where they are, take ownership of outcomes, and always act in the best interest of the team, customer, project and organization. As a purpose-driven organization on a journey to be most admired, we rely on trust, shared leadership, open communication, disciplined action and a deep respect for the individual to drive exc"
+  },
+  {
+   "id": "in-30c5770c5dcdb4fd",
+   "dedupe_key": "adab1154985bef99",
+   "title": "Project Manager (Civil/ Construction)",
+   "company": "DPR Construction",
+   "location": "Fort Lauderdale, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "DPR Construction",
+   "firm_category": "contractor",
+   "relevance": 12,
+   "salary": "$124k–$150k/yr",
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=30c5770c5dcdb4fd",
+   "apply_url": "https://careers.dpr.com/careers/job/1443155010988",
+   "company_url": "http://www.dpr.com",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": "Job Duties : Plan, direct, or coordinate, usually through subordinate supervisory personnel, activities concerned with the construction of structures, facilities, and systems. Participate in the conceptual development of a construction project and oversee its organization, scheduling, budgeting, and implementation. Manage RFI’s (request for information) process to ensure prompt answers from the architects/engineers for proper documentation. Review shop drawings, samples and package submittals for the project. Documentation control and assist project manager in processing and reviewing change o"
+  },
+  {
+   "id": "li-4483754748",
+   "dedupe_key": "0a764629f7acb141",
+   "title": "Senior Structural Associate",
+   "company": "Thornton Tomasetti",
+   "location": "Kansas City, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4483754748",
+   "apply_url": "https://www.linkedin.com/jobs/view/4483754748",
+   "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
+   "found_by": [
+    "Thornton Tomasetti"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4491480905",
+   "dedupe_key": "11e5f43265a3c117",
+   "title": "Senior Structural Engineer",
+   "company": "Thornton Tomasetti",
+   "location": "Miami, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4491480905",
+   "apply_url": "https://www.linkedin.com/jobs/view/4491480905",
+   "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
+   "found_by": [
+    "Thornton Tomasetti"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-98b09ba8387c38e8",
+   "dedupe_key": "e97c7120f126715f",
+   "title": "Entry-level Engineer, Building Technology 2027",
+   "company": "Simpson Gumpertz & Heger",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Simpson Gumpertz & Heger",
+   "firm_category": "structural",
+   "relevance": 5,
+   "salary": "$83k–$88k/yr",
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=98b09ba8387c38e8",
+   "apply_url": "https://grnh.se/13qm2kb02us",
+   "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
+   "found_by": [
+    "Simpson Gumpertz & Heger"
+   ],
+   "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
+  },
+  {
+   "id": "in-a0ec6b92adbe4f15",
+   "dedupe_key": "b8377c58f5f87529",
+   "title": "Entry-level Structural Engineer, Advanced Analysis",
+   "company": "Simpson Gumpertz & Heger",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Simpson Gumpertz & Heger",
+   "firm_category": "structural",
+   "relevance": 11,
+   "salary": "$83k–$88k/yr",
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=a0ec6b92adbe4f15",
+   "apply_url": "https://grnh.se/drmep3bh2us",
+   "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
+   "found_by": [
+    "Simpson Gumpertz & Heger"
+   ],
+   "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
+  },
+  {
+   "id": "in-ce6428fb2513706a",
+   "dedupe_key": "35c45422dabb48cd",
+   "title": "Entry-Level, Structural Engineer",
+   "company": "Simpson Gumpertz & Heger",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "structural"
+   ],
+   "season": "Spring 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "Simpson Gumpertz & Heger",
+   "firm_category": "structural",
+   "relevance": 12,
+   "salary": "$83k–$88k/yr",
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=ce6428fb2513706a",
+   "apply_url": "https://grnh.se/05d560gc2us",
+   "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
+   "found_by": [
+    "Simpson Gumpertz & Heger"
+   ],
+   "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
+  },
+  {
+   "id": "in-207e64548f567b60",
+   "dedupe_key": "064d4dec9ff77287",
+   "title": "Structural Engineer, Advanced Analysis",
+   "company": "Simpson Gumpertz & Heger",
+   "location": "Waltham, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Simpson Gumpertz & Heger",
+   "firm_category": "structural",
+   "relevance": 12,
+   "salary": "$83k–$108k/yr",
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=207e64548f567b60",
+   "apply_url": "https://grnh.se/3k4j1vcr2us",
+   "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
+   "found_by": [
+    "Simpson Gumpertz & Heger"
+   ],
+   "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
+  },
+  {
+   "id": "li-4411990820",
+   "dedupe_key": "03df0925a10d528d",
+   "title": "Senior Resident Engineer",
+   "company": "Arcadis",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-09",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4411990820",
+   "apply_url": "https://www.linkedin.com/jobs/view/4411990820",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "DCI Engineers"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4491542253",
+   "dedupe_key": "cba73febec7ea91d",
+   "title": "Structural Engineer",
+   "company": "Thornton Tomasetti",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-08",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4491542253",
+   "apply_url": "https://www.linkedin.com/jobs/view/4491542253",
+   "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
+   "found_by": [
+    "Thornton Tomasetti"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4490688664",
+   "dedupe_key": "76438f36f3bf1b7c",
+   "title": "Structural Engineer",
+   "company": "Thornton Tomasetti",
+   "location": "Miami, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-08",
+   "first_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-10T05:43:38Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4490688664",
+   "apply_url": "https://www.linkedin.com/jobs/view/4490688664",
+   "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
+   "found_by": [
+    "Thornton Tomasetti"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-23cdfef7e7267595",
    "dedupe_key": "0153914aa7f86b0e",
@@ -2214,7 +3620,7 @@
    "salary": "$30.25–$38.25/hr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -2222,6 +3628,7 @@
    "apply_url": "https://grnh.se/df4y8y5c2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "civil engineering intern",
     "geotechnical engineer",
     "land development engineer"
@@ -2809,7 +4216,7 @@
    "salary": "$83k–$88k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -2817,6 +4224,7 @@
    "apply_url": "https://grnh.se/4gsdczre2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "structural engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -2905,7 +4313,7 @@
    "salary": "$83k–$88k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -2913,6 +4321,7 @@
    "apply_url": "https://grnh.se/i7f7uxwb2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "structural engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -3130,7 +4539,7 @@
    "salary": "$83k–$88k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -3138,6 +4547,7 @@
    "apply_url": "https://grnh.se/mer4dzq42us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "field engineer construction",
     "structural engineer",
     "water resources engineer"
@@ -3389,7 +4799,7 @@
    "salary": "$214k–$273k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -3397,6 +4807,7 @@
    "apply_url": "https://grnh.se/mw393p5i2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "structural engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -3421,7 +4832,7 @@
    "salary": "$83k–$88k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -3429,6 +4840,7 @@
    "apply_url": "https://grnh.se/i8wbkfo72us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "bridge engineer",
     "structural engineer"
    ],
@@ -3486,7 +4898,7 @@
    "salary": "$83k–$108k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -3494,6 +4906,7 @@
    "apply_url": "https://grnh.se/luwxj5yp2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "structural engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -3875,21 +5288,25 @@
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 8,
-   "salary": null,
+   "relevance": 9,
+   "salary": "$85k–$95k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4500476083",
    "apply_url": "https://www.linkedin.com/jobs/view/4500476083",
    "company_url": "https://www.linkedin.com/company/srf-consulting-group",
    "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
     "transportation engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "Description: SRF Consulting Group, Inc. creates lasting solutions to strengthen communities. SRF’s engineers, planners, and designers collaborate with our clients and their partners to ensure meaningful results for the most challenging projects and enrich everyday experiences. Our award-winning projects range from designing roadways, trails, and bridges to planning statewide transportation systems, to revitalizing neighborhoods and urban spaces. At SRF, our employee-owners help shape the culture and future of our business and our communities. As a 100 percent employee-owned company, team membe"
   },
   {
    "id": "li-4499319290",
@@ -4357,21 +5774,26 @@
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 8,
-   "salary": null,
+   "relevance": 9,
+   "salary": "$75k–$85k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4499617580",
    "apply_url": "https://www.linkedin.com/jobs/view/4499617580",
    "company_url": "https://www.linkedin.com/company/typsa-usa",
    "found_by": [
+    "civil designer",
+    "civil engineer",
+    "engineer in training civil",
+    "traffic engineer",
     "transportation engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "We are currently seeking resumes from qualified, responsible, self-sufficient, energetic Traffic Designer/EIT-1’s for our Irvine, California office. The ideal candidate will be motivated to develop and build their personal knowledge and skills to assist with the growth and success of the office. We offer a friendly, professional atmosphere with excellent benefits and a salary commensurate with experience. Job Description : Assisting senior design personnel in developing and completing designs and contract documents, including municipal and state projects for streets/highways/freeways. These ca"
   },
   {
    "id": "li-4497942400",
@@ -4744,20 +6166,22 @@
    "employer_type": "consulting_firm",
    "target_firm": "GFT",
    "firm_category": "design",
-   "relevance": 12,
+   "relevance": 11,
    "salary": "$90k–$120k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=7f8331a46e2fcdae",
    "apply_url": "https://careers.gftinc.com/us/en/job/GAFLUS202615917EXTERNALENUS/Highway-Project-Engineer?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds",
    "company_url": "http://www.gftinc.com",
    "found_by": [
     "civil designer",
-    "traffic engineer"
+    "traffic engineer",
+    "transportation engineer"
    ],
    "description_snippet": "What You Will Do: --------------------- GFT is currently seeking a Highway Project Engineer to join our Eastern PA Highway Team. This hybrid position will be based out of either Audubon, Philadelphia or Allentown, PA Offices. This is an exciting time to join our growing GFT team! Working on the roadway team at GFT offers the opportunity to engage in transformative projects that enhance transportation infrastructure and improve community connectivity. Whether working on highways and bridges or traffic engineering, our team excels in resilient, sustainable design and construction, delivering inn"
   },
@@ -5047,7 +6471,7 @@
    "salary": "$83k–$88k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -5055,6 +6479,7 @@
    "apply_url": "https://grnh.se/6vuv5h8w2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "water resources engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -5210,7 +6635,7 @@
    "salary": "$83k–$88k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -5218,6 +6643,7 @@
    "apply_url": "https://grnh.se/cb8bwyms2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "geotechnical engineer",
     "water resources engineer"
    ],
@@ -5577,7 +7003,7 @@
    "salary": "$83k–$108k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -5585,6 +7011,7 @@
    "apply_url": "https://grnh.se/qeiu1t062us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "water resources engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -7371,7 +8798,7 @@
    "salary": "$8k–$9k/mo",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
@@ -7379,6 +8806,7 @@
    "apply_url": "https://grnh.se/k3u99oho2us",
    "company_url": "https://www.indeed.com/cmp/Simpson-Gumpertz-&-Heger",
    "found_by": [
+    "Simpson Gumpertz & Heger",
     "bridge engineer"
    ],
    "description_snippet": "Do you want to help engineer what's next? Simpson Gumpertz & Heger (SGH) is a multidisciplinary, national engineering firm of trusted consultants and technical experts offering services in structures, building enclosures, advanced analysis, performance & code consulting, and applied science & research. We are committed to building long-term client partnerships, creating rewarding careers for our employees, advancing our profession, and giving back to our communities. At SGH, we lean into complex challenges—applying our expertise, curiosity, and collaborative approach to help our clients move f"
@@ -21894,7 +23322,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-09T14:50:26Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "linkedin"
    ],
@@ -21902,6 +23330,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4467443478",
    "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
    "found_by": [
+    "Thornton Tomasetti",
     "engineer in training civil",
     "structural engineer"
    ],
@@ -22646,7 +24075,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "linkedin"
    ],
@@ -30631,7 +32060,7 @@
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-08T15:45:43Z",
-   "last_seen": "2026-12-08T15:45:43Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "linkedin"
    ],
@@ -30639,6 +32068,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4483599355",
    "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
    "found_by": [
+    "Thornton Tomasetti",
     "geotechnical engineer"
    ],
    "description_snippet": null
@@ -38172,7 +39602,7 @@
    "salary": "$5k–$7k/mo",
    "date_posted": "2026-12-07",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-08T07:19:25Z",
+   "last_seen": "2026-12-10T05:43:38Z",
    "sources": [
     "indeed"
    ],
