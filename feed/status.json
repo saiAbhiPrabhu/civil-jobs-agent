@@ -1,40 +1,40 @@
 {
- "mode": "hourly",
- "ran_at": "2026-12-10T22:39:36Z",
- "duration_seconds": 180.7,
- "searches": 20,
- "rows_scraped": 588,
- "rows_kept": 330,
- "rows_dropped": 258,
- "new_jobs": 150,
+ "mode": "deep",
+ "ran_at": "2026-12-11T02:53:22Z",
+ "duration_seconds": 604.1,
+ "searches": 54,
+ "rows_scraped": 2543,
+ "rows_kept": 1223,
+ "rows_dropped": 1320,
+ "new_jobs": 429,
  "pruned": 0,
- "total_jobs": 1575,
+ "total_jobs": 2004,
  "errors_by_site": {
-  "linkedin": 12
+  "linkedin": 49
  },
  "sample_errors": [
+  {
+   "search": "civil engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "civil engineering intern",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
   {
    "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
+   "search": "transportation engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
    "search": "traffic engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "water resources engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "geotechnical engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "land development engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
