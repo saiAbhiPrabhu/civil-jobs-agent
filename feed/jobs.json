@@ -1,26 +1,21 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T05:52:36Z",
+ "generated_at": "2026-12-12T22:09:00Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-12T05:52:36Z",
-  "duration_seconds": 167.4,
+  "ran_at": "2026-12-12T22:09:00Z",
+  "duration_seconds": 127.0,
   "searches": 20,
-  "rows_scraped": 377,
-  "rows_kept": 150,
-  "rows_dropped": 227,
-  "new_jobs": 60,
+  "rows_scraped": 204,
+  "rows_kept": 76,
+  "rows_dropped": 128,
+  "new_jobs": 19,
   "pruned": 0,
-  "total_jobs": 2529,
+  "total_jobs": 2548,
   "errors_by_site": {
-   "linkedin": 13
+   "linkedin": 12
   },
   "sample_errors": [
-   {
-    "search": "civil engineering intern",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
    {
     "search": "structural engineer",
     "site": "linkedin",
@@ -37,14 +32,653 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "water resources engineer",
+    "search": "geotechnical engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "engineer in training civil",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 2529,
+ "count": 2548,
  "jobs": [
+  {
+   "id": "in-4465c0ed0bc0b5e5",
+   "dedupe_key": "4d07a9108c8e1bca",
+   "title": "Public Works Roads Engineer, Civil Engineer (CE2)/Civil Engineer (CE1) In-Training",
+   "company": "Washington State Health Care Authority",
+   "location": "Forks, WA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "municipal"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 10,
+   "salary": "$6k–$7k/mo",
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=4465c0ed0bc0b5e5",
+   "apply_url": "https://www.governmentjobs.com/careers/washington/jobs/5570605/public-works-roads-engineer-civil-engineer-ce2-civil-engineer-ce1-in-traini",
+   "company_url": "https://www.hca.wa.gov",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": "Description --------------- Public Works Roads Engineer - Civil Engineer 2 (CE2/(CE1) In-Training Recruitment - 2026-12-3390-10174 Full-time, Permanent, Represented position (WPEA) Location: Olympic Region- Forks, WA. Relocation Compensation may be available and considered Salary: $4,746 - $7,399 Monthly Please note : a conditional offer of employment may be made pending completion of the degree within 2 months of the opening date of this posting. Review of applications is ongoing. We reserve the right to make a hiring decision or close this recruitment at any time after December 20. It is in "
+  },
+  {
+   "id": "in-a8a9917b6376990e",
+   "dedupe_key": "41cd6003225be4cf",
+   "title": "Roadway Design EIT",
+   "company": "Ferrovial",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=a8a9917b6376990e",
+   "apply_url": "https://ferrovial.wd3.myworkdayjobs.com/en-US/Ferrovial_Career_Site/job/Nashville-Tennessee/Roadway-Design-EIT_JR19872-1",
+   "company_url": "http://www.ferrovial.com",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction"
+   ],
+   "description_snippet": "Join Ferrovial: Where Innovation Meets Opportunity ====================================================== Are you ready to elevate your career with a global leader in infrastructure solving complex problems and generating a positive outcome on people’s lives? At Ferrovial , we are not just a company; we are a community of innovators and trailblazers. Ferrovial is also leading the development of the New Terminal One at JFK International Airport. Ferrovial shares trade under the ticker symbol FER on two stock markets: Nasdaq in the U.S. (Nasdaq100 Index) and the Spanish Stock Exchanges (IBEX 35)"
+  },
+  {
+   "id": "li-4499584040",
+   "dedupe_key": "25ba1357f02c0b82",
+   "title": "Civil Design Engineer  | EIT | Civil3D",
+   "company": "CyberCoders",
+   "location": "Kingston, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499584040",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499584040",
+   "company_url": "https://www.linkedin.com/company/cybercoders",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4501732696",
+   "dedupe_key": "fe94d5ccca8d267f",
+   "title": "Survey CAD Drafter",
+   "company": "WSP in the U.S.",
+   "location": "Lawrenceville, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4501732696",
+   "apply_url": "https://www.linkedin.com/jobs/view/4501732696",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4501728828",
+   "dedupe_key": "7b9aeff2bf40c3a8",
+   "title": "Assistant Survey Project Manager",
+   "company": "WSP in the U.S.",
+   "location": "Lawrenceville, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4501728828",
+   "apply_url": "https://www.linkedin.com/jobs/view/4501728828",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499562906",
+   "dedupe_key": "c91a1bb7d3dd1f13",
+   "title": "Senior Civil Engineer-EIT",
+   "company": "CyberCoders",
+   "location": "East Greenwich, RI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499562906",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499562906",
+   "company_url": "https://www.linkedin.com/company/cybercoders",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-969f29860efd38b7",
+   "dedupe_key": "b8664ea47b47ad9d",
+   "title": "Environmental Lead Inspector (TE3)",
+   "company": "Washington State Health Care Authority",
+   "location": "Seattle, WA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 5,
+   "salary": "$85k–$114k/yr",
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=969f29860efd38b7",
+   "apply_url": "https://www.governmentjobs.com/careers/washington/jobs/5578411/environmental-lead-inspector-te3",
+   "company_url": "https://www.hca.wa.gov",
+   "found_by": [
+    "bridge engineer",
+    "engineer in training civil",
+    "field engineer construction"
+   ],
+   "description_snippet": "Description --------------- About WSDOT The Washington State Department of Transportation (WSDOT) is a multimodal agency with a global reputation for excellence. Our dedicated workforce plans, designs, builds, and operates an integrated transportation system that safely and efficiently moves people and goods throughout the state. In addition to maintaining over 20,000 lane miles of state highway and 4,100 bridges, WSDOT leads an award-winning Active Transportation Plan, manages the world's longest floating bridge, and operates the largest ferry system in the nation! The Opportunity WSDOT is cu"
+  },
+  {
+   "id": "li-4319865545",
+   "dedupe_key": "ebb5472d9f3ef731",
+   "title": "Senior Wastewater Process Engineer",
+   "company": "Carollo Engineers",
+   "location": "Orlando, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Carollo Engineers",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4319865545",
+   "apply_url": "https://www.linkedin.com/jobs/view/4319865545",
+   "company_url": "https://www.linkedin.com/company/carollo-engineers",
+   "found_by": [
+    "Carollo Engineers"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4319995305",
+   "dedupe_key": "ef356913fd9ab385",
+   "title": "Senior Wastewater Process Engineer",
+   "company": "Carollo Engineers",
+   "location": "West Palm Beach, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Carollo Engineers",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4319995305",
+   "apply_url": "https://www.linkedin.com/jobs/view/4319995305",
+   "company_url": "https://www.linkedin.com/company/carollo-engineers",
+   "found_by": [
+    "Carollo Engineers"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-6a7a8340a2de09fa",
+   "dedupe_key": "a9f6ffbcce68d1f7",
+   "title": "Water Resources Engineer 1",
+   "company": "CDM Smith",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": "$67k–$110k/yr",
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=6a7a8340a2de09fa",
+   "apply_url": "https://careers.cdmsmith.com/jobs/9457/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+   "company_url": "https://www.cdmsmith.com",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": "Why CDM Smith?: Check out this video and find out why our team loves to work here! Join Us! CDM Smith – where amazing career journeys unfold. Imagine a place committed to offering an unmatched employee experience. Where you work on projects that are meaningful to you. Where you play an active part in shaping your career journey. Where your co-workers are invested in you and your success. Where you are encouraged and supported to do your very best and given the tools and resources to do so. Where it’s a priority that the company takes good care of you and your family. Our employees are the hear"
+  },
+  {
+   "id": "in-7a62f4e29db0ac56",
+   "dedupe_key": "58246577b19e040c",
+   "title": "Senior Project Controls Specialist - Water/Wastewater Construction",
+   "company": "CDM Smith",
+   "location": "Tallahassee, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 7,
+   "salary": "$90k–$149k/yr",
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=7a62f4e29db0ac56",
+   "apply_url": "https://careers.cdmsmith.com/jobs/8993/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+   "company_url": "https://www.cdmsmith.com",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": "Why CDM Smith?: Check out this video and find out why our team loves to work here! Join Us! CDM Smith – where amazing career journeys unfold. Imagine a place committed to offering an unmatched employee experience. Where you work on projects that are meaningful to you. Where you play an active part in shaping your career journey. Where your co-workers are invested in you and your success. Where you are encouraged and supported to do your very best and given the tools and resources to do so. Where it’s a priority that the company takes good care of you and your family. Our employees are the hear"
+  },
+  {
+   "id": "li-4493959180",
+   "dedupe_key": "61171e433ffbae6b",
+   "title": "Construction Management Professional 9 (Water/Wastewater)",
+   "company": "CDM Smith",
+   "location": "Orlando, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4493959180",
+   "apply_url": "https://www.linkedin.com/jobs/view/4493959180",
+   "company_url": "https://www.linkedin.com/company/cdmsmith",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4493228722",
+   "dedupe_key": "fab4f329287f846e",
+   "title": "Senior Engineer - Water and Wastewater",
+   "company": "CDM Smith",
+   "location": "Ohio, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4493228722",
+   "apply_url": "https://www.linkedin.com/jobs/view/4493228722",
+   "company_url": "https://www.linkedin.com/company/cdmsmith",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4501575092",
+   "dedupe_key": "0be190963644a799",
+   "title": "Senior Civil Engineer",
+   "company": "CDM Smith",
+   "location": "Edison, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4501575092",
+   "apply_url": "https://www.linkedin.com/jobs/view/4501575092",
+   "company_url": "https://www.linkedin.com/company/cdmsmith",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4126819625",
+   "dedupe_key": "f1dad3d656fb0436",
+   "title": "Mid Level Water Resources Engineer",
+   "company": "Carollo Engineers",
+   "location": "Sarasota, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Carollo Engineers",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-11",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4126819625",
+   "apply_url": "https://www.linkedin.com/jobs/view/4126819625",
+   "company_url": "https://www.linkedin.com/company/carollo-engineers",
+   "found_by": [
+    "Carollo Engineers"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4474475138",
+   "dedupe_key": "c4149e71cd075f43",
+   "title": "Mid-Level Water/Wastewater Engineer",
+   "company": "Carollo Engineers",
+   "location": "Durham, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Carollo Engineers",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-11",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4474475138",
+   "apply_url": "https://www.linkedin.com/jobs/view/4474475138",
+   "company_url": "https://www.linkedin.com/company/carollo-engineers",
+   "found_by": [
+    "Carollo Engineers"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4429405943",
+   "dedupe_key": "813cdb9f45df69bc",
+   "title": "Water and Wastewater Project Manager",
+   "company": "Carollo Engineers",
+   "location": "Seattle, WA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Carollo Engineers",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-11",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4429405943",
+   "apply_url": "https://www.linkedin.com/jobs/view/4429405943",
+   "company_url": "https://www.linkedin.com/company/carollo-engineers",
+   "found_by": [
+    "Carollo Engineers"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4500890241",
+   "dedupe_key": "f3c8687f69973844",
+   "title": "Senior Project Manager - Transportation Design",
+   "company": "CDM Smith",
+   "location": "Raleigh, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-11",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500890241",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500890241",
+   "company_url": "https://www.linkedin.com/company/cdmsmith",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4489926008",
+   "dedupe_key": "b1b7ecee20882738",
+   "title": "Project Manager - Water/Wastewater Engineering",
+   "company": "CDM Smith",
+   "location": "Hartford, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "CDM Smith",
+   "firm_category": "water",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-10",
+   "first_seen": "2026-12-12T22:09:00Z",
+   "last_seen": "2026-12-12T22:09:00Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4489926008",
+   "apply_url": "https://www.linkedin.com/jobs/view/4489926008",
+   "company_url": "https://www.linkedin.com/company/cdmsmith",
+   "found_by": [
+    "CDM Smith"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-829e05c12bd6790c",
    "dedupe_key": "00d93f155093e266",
@@ -4252,7 +4886,7 @@
    "salary": null,
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "linkedin"
    ],
@@ -4260,6 +4894,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4009440424",
    "company_url": "https://www.linkedin.com/company/carollo-engineers",
    "found_by": [
+    "Carollo Engineers",
     "civil engineer"
    ],
    "description_snippet": null
@@ -4442,20 +5077,22 @@
    "target_firm": "CDM Smith",
    "firm_category": "water",
    "relevance": 11,
-   "salary": null,
+   "salary": "$79k–$130k/yr",
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4500884857",
    "apply_url": "https://www.linkedin.com/jobs/view/4500884857",
    "company_url": "https://www.linkedin.com/company/cdmsmith",
    "found_by": [
+    "CDM Smith",
     "civil engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "Why CDM Smith?: Check out this video and find out why our team loves to work here! Join Us! CDM Smith – where amazing career journeys unfold. Imagine a place committed to offering an unmatched employee experience. Where you work on projects that are meaningful to you. Where you play an active part in shaping your career journey. Where your co-workers are invested in you and your success. Where you are encouraged and supported to do your very best and given the tools and resources to do so. Where it’s a priority that the company takes good care of you and your family. Our employees are the hear"
   },
   {
    "id": "li-4492512414",
@@ -5145,11 +5782,11 @@
    "employer_type": "consulting_firm",
    "target_firm": "CDM Smith",
    "firm_category": "water",
-   "relevance": 11,
+   "relevance": 12,
    "salary": "$25.17–$43.93/hr",
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T05:52:36Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -5158,6 +5795,7 @@
    "apply_url": "https://careers.cdmsmith.com/jobs/8399/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
    "company_url": "https://www.cdmsmith.com",
    "found_by": [
+    "CDM Smith",
     "civil engineering intern",
     "land development engineer",
     "stormwater engineer",
@@ -7103,20 +7741,22 @@
    "target_firm": "CDM Smith",
    "firm_category": "water",
    "relevance": 11,
-   "salary": null,
+   "salary": "$91k–$160k/yr",
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4500878880",
    "apply_url": "https://www.linkedin.com/jobs/view/4500878880",
    "company_url": "https://www.linkedin.com/company/cdmsmith",
    "found_by": [
+    "CDM Smith",
     "transportation engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "Why CDM Smith?: Check out this video and find out why our team loves to work here! Join Us! CDM Smith – where amazing career journeys unfold. Imagine a place committed to offering an unmatched employee experience. Where you work on projects that are meaningful to you. Where you play an active part in shaping your career journey. Where your co-workers are invested in you and your success. Where you are encouraged and supported to do your very best and given the tools and resources to do so. Where it’s a priority that the company takes good care of you and your family. Our employees are the hear"
   },
   {
    "id": "li-4484572806",
@@ -7696,7 +8336,7 @@
    "salary": "$57k–$94k/yr",
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T05:52:36Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -7705,6 +8345,7 @@
    "apply_url": "https://careers.cdmsmith.com/jobs/3896/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
    "company_url": "https://www.cdmsmith.com",
    "found_by": [
+    "CDM Smith",
     "civil designer",
     "civil engineer",
     "land development engineer",
@@ -17224,21 +17865,28 @@
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 7,
+   "relevance": 6,
    "salary": "$75k–$82k/yr",
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-11T02:53:22Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=ac3d18b9c254d60a",
    "apply_url": "https://career41.sapsf.com/career?company=lakesuperi&career_ns=job_listing&career_job_req_id=36848&lang=en_US&jobPipeline=Indeed",
    "company_url": "https://www.lsconsulting.com",
    "found_by": [
+    "bridge engineer",
+    "civil designer",
     "civil engineer",
+    "civil engineering intern",
+    "construction engineer",
     "engineer in training civil",
-    "structural engineer"
+    "land development engineer",
+    "structural engineer",
+    "water resources engineer"
    ],
    "description_snippet": "Lake Superior Consulting is seeking a Civil Engineer I to join our team! The Civil Engineer I will be responsible for project engineering in our growing Facilities Engineering group. This person will support drafting and engineering efforts under the direction of a professional engineer. Responsibilities: Learn industry practices and perform Civil/Structural design calculations utilizing governing codes and standards, engineering formulas, skills, and experience. Read and interpret blueprints, technical drawings, schematics, and perform CAD support Develop 3D structural and civil models and dr"
   },
@@ -17565,14 +18213,16 @@
    "salary": "$121k–$212k/yr",
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-11T02:53:22Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=3ae41e352ca87811",
    "apply_url": "https://careers.cdmsmith.com/jobs/8928/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
    "company_url": "https://www.cdmsmith.com",
    "found_by": [
+    "CDM Smith",
     "transportation engineer"
    ],
    "description_snippet": "Why CDM Smith?: Check out this video and find out why our team loves to work here! Join Us! CDM Smith – where amazing career journeys unfold. Imagine a place committed to offering an unmatched employee experience. Where you work on projects that are meaningful to you. Where you play an active part in shaping your career journey. Where your co-workers are invested in you and your success. Where you are encouraged and supported to do your very best and given the tools and resources to do so. Where it’s a priority that the company takes good care of you and your family. Our employees are the hear"
@@ -60434,7 +61084,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-09T14:50:26Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "linkedin"
    ],
@@ -60442,6 +61092,9 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4497977404",
    "company_url": "https://www.linkedin.com/company/cybercoders",
    "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
     "traffic engineer"
    ],
    "description_snippet": null
@@ -60466,7 +61119,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-09T14:50:26Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "linkedin"
    ],
@@ -67600,7 +68253,7 @@
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-08T15:45:43Z",
-   "last_seen": "2026-12-09T14:50:26Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "linkedin"
    ],
@@ -67608,6 +68261,8 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4497437718",
    "company_url": "https://www.linkedin.com/company/cybercoders",
    "found_by": [
+    "civil designer",
+    "civil engineer",
     "land development engineer",
     "stormwater engineer",
     "water resources engineer"
@@ -67739,7 +68394,7 @@
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-08T15:45:43Z",
-   "last_seen": "2026-12-09T14:50:26Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
     "linkedin"
    ],
@@ -67747,6 +68402,10 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4497457017",
    "company_url": "https://www.linkedin.com/company/cybercoders",
    "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
     "water resources engineer"
    ],
    "description_snippet": null
@@ -77009,21 +77668,23 @@
    "employer_type": "consulting_firm",
    "target_firm": "CDM Smith",
    "firm_category": "water",
-   "relevance": 11,
-   "salary": null,
+   "relevance": 12,
+   "salary": "$87k–$143k/yr",
    "date_posted": "2026-12-07",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-08T07:19:25Z",
+   "last_seen": "2026-12-12T22:09:00Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4467400824",
    "apply_url": "https://www.linkedin.com/jobs/view/4467400824",
    "company_url": "https://www.linkedin.com/company/cdmsmith",
    "found_by": [
+    "CDM Smith",
     "bridge engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "Why CDM Smith?: Check out this video and find out why our team loves to work here! Join Us! CDM Smith – where amazing career journeys unfold. Imagine a place committed to offering an unmatched employee experience. Where you work on projects that are meaningful to you. Where you play an active part in shaping your career journey. Where your co-workers are invested in you and your success. Where you are encouraged and supported to do your very best and given the tools and resources to do so. Where it’s a priority that the company takes good care of you and your family. Our employees are the hear"
   },
   {
    "id": "li-4484742377",
