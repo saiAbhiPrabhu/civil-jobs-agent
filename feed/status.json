@@ -1,23 +1,18 @@
 {
- "mode": "deep",
- "ran_at": "2026-12-12T02:49:58Z",
- "duration_seconds": 634.3,
- "searches": 54,
- "rows_scraped": 2358,
- "rows_kept": 1051,
- "rows_dropped": 1307,
- "new_jobs": 407,
+ "mode": "hourly",
+ "ran_at": "2026-12-12T05:52:36Z",
+ "duration_seconds": 167.4,
+ "searches": 20,
+ "rows_scraped": 377,
+ "rows_kept": 150,
+ "rows_dropped": 227,
+ "new_jobs": 60,
  "pruned": 0,
- "total_jobs": 2469,
+ "total_jobs": 2529,
  "errors_by_site": {
-  "linkedin": 51
+  "linkedin": 13
  },
  "sample_errors": [
-  {
-   "search": "civil engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
   {
    "search": "civil engineering intern",
    "site": "linkedin",
@@ -35,6 +30,11 @@
   },
   {
    "search": "traffic engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "water resources engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
