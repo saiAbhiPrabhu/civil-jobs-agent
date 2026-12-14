@@ -1,19 +1,19 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T01:20:11Z",
+ "generated_at": "2026-12-14T01:54:55Z",
  "last_run": {
-  "mode": "deep",
-  "ran_at": "2026-12-14T01:20:11Z",
-  "duration_seconds": 500.5,
-  "searches": 54,
-  "rows_scraped": 1485,
-  "rows_kept": 660,
-  "rows_dropped": 825,
-  "new_jobs": 274,
+  "mode": "hourly",
+  "ran_at": "2026-12-14T01:54:55Z",
+  "duration_seconds": 120.4,
+  "searches": 20,
+  "rows_scraped": 168,
+  "rows_kept": 52,
+  "rows_dropped": 116,
+  "new_jobs": 23,
   "pruned": 0,
-  "total_jobs": 3106,
+  "total_jobs": 3129,
   "errors_by_site": {
-   "linkedin": 52
+   "linkedin": 9
   },
   "sample_errors": [
    {
@@ -22,29 +22,778 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "civil engineering intern",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "structural engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "transportation engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
     "search": "traffic engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "water resources engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "bridge engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "engineer in training civil",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 3106,
+ "count": 3129,
  "jobs": [
+  {
+   "id": "in-ea09bb7435eb1aab",
+   "dedupe_key": "d94438a245d68fd7",
+   "title": "Civil Engineer",
+   "company": "SpaceX",
+   "location": "Memphis, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-14",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=ea09bb7435eb1aab",
+   "apply_url": "https://grnh.se/esk9uep12us",
+   "company_url": "http://www.spacex.com/",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. CIVIL ENGINEER, SITE DEVELOPMENT SpaceXSI builds and powers the supercompute facilities that fuel our mission of accelerating human scientific discovery through AI. Power is the constraint on how fast that compute comes online, and the Development team exists to remove it. We are seeking a Civil Engineer in a Developm"
+  },
+  {
+   "id": "in-feee24563fefbc03",
+   "dedupe_key": "1c0c81e5ba519a32",
+   "title": "Sr. Civil Engineer",
+   "company": "SpaceX",
+   "location": "Memphis, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-14",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=feee24563fefbc03",
+   "apply_url": "https://grnh.se/ehkdv0132us",
+   "company_url": "http://www.spacex.com/",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. Sr. CIVIL ENGINEER, SITE DEVELOPMENT SpaceXSI builds and powers the supercompute facilities that fuel our mission of accelerating human scientific discovery through AI. Power is the constraint on how fast that compute comes online, and the Development team exists to remove it. We are seeking a Civil Engineer in a Deve"
+  },
+  {
+   "id": "in-fe012b52b7e547cc",
+   "dedupe_key": "90f949dbd332900e",
+   "title": "Assistant Project Manager - Heavy Civil Construction",
+   "company": "Kass Bros., Inc.",
+   "location": "Westwego, LA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$61k–$71k/yr",
+   "date_posted": "2026-12-14",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=fe012b52b7e547cc",
+   "apply_url": "https://www.indeed.com/viewjob?jk=fe012b52b7e547cc",
+   "company_url": "https://www.indeed.com/cmp/Kass-Bros.,-Inc.-1",
+   "found_by": [
+    "civil engineer"
+   ],
+   "description_snippet": "Position Summary The Assistant Project Manager supports our Project Managers and Superintendents on roadway, drainage, underground utility, concrete paving, and site development projects. You’ll split your time between the office and local jobsites, learning how we bid, plan, build, track, and close out public and private construction projects. This is an entry-level position for a recent graduate in construction management, civil engineering, or a related field. You’ll work under the guidance of an experienced Project Manager and take on more responsibility as you learn our projects and proce"
+  },
+  {
+   "id": "li-4500922883",
+   "dedupe_key": "69d67e4f5bded15a",
+   "title": "Structural Engineer | Industrial Construction",
+   "company": "Klinger Companies, Inc.",
+   "location": "Sioux City, IA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-14",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4500922883",
+   "apply_url": "https://www.linkedin.com/jobs/view/4500922883",
+   "company_url": "https://www.linkedin.com/company/klinger-companies-inc.",
+   "found_by": [
+    "civil designer",
+    "construction engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499938140",
+   "dedupe_key": "f54e49d8ad77f5c8",
+   "title": "Water/Wastewater Utilities Director",
+   "company": "Sugarbush Resort",
+   "location": "Warren, VT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-14",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499938140",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499938140",
+   "company_url": "https://www.linkedin.com/company/sugarbush-resort",
+   "found_by": [
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-af79cab56bc6f30a",
+   "dedupe_key": "7b6c94e2e333718c",
+   "title": "Civil / Structural Designer",
+   "company": "Frontier Kemper Constructors",
+   "location": "Evansville, IN, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-14",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=af79cab56bc6f30a",
+   "apply_url": "https://tutorperini.wd12.myworkdayjobs.com/external/job/Evansville-IN-/Civil---Structural-Designer_JR103438",
+   "company_url": "https://www.frontier-kemper.com",
+   "found_by": [
+    "civil designer"
+   ],
+   "description_snippet": "Applicants must be eligible to work in the United States without visa sponsorship now or in the future. All staffing agency inquiries must be directed exclusively to internal recruiter Matt Bachman at matthew.bachman@tutorperini.com. Direct contact from agencies to other employees is not permitted. Frontier-Kemper, a Tutor Perini Company, is seeking a Civil / Structural Designer to join our office in Evansville, IN. About Frontier-Kemper Excellence in Underground and Heavy Civil Construction At Frontier-Kemper, we specialize in heavy civil construction and underground mine development. We are "
+  },
+  {
+   "id": "li-4477867049",
+   "dedupe_key": "e239c0c62f8a1368",
+   "title": "Bridge Inspector, Central PA",
+   "company": "HNTB",
+   "location": "King of Prussia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4477867049",
+   "apply_url": "https://www.linkedin.com/jobs/view/4477867049",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4477856614",
+   "dedupe_key": "30246668808f9a36",
+   "title": "Bridge Inspector, Central PA",
+   "company": "HNTB",
+   "location": "Harrisburg, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4477856614",
+   "apply_url": "https://www.linkedin.com/jobs/view/4477856614",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4431785025",
+   "dedupe_key": "247aea243dd235dd",
+   "title": "Water Resources Department Manager",
+   "company": "HNTB",
+   "location": "Harrisburg, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4431785025",
+   "apply_url": "https://www.linkedin.com/jobs/view/4431785025",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485616769",
+   "dedupe_key": "925eeaccfc1abf30",
+   "title": "Roadway Section Manager",
+   "company": "HNTB",
+   "location": "Tampa, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485616769",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485616769",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485623629",
+   "dedupe_key": "b003f55cee9a31b7",
+   "title": "Roadway Section Manager",
+   "company": "HNTB",
+   "location": "Bartow, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485623629",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485623629",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4476826368",
+   "dedupe_key": "e7dd7c8228b798a8",
+   "title": "Senior Land Surveyor",
+   "company": "Michael Baker International",
+   "location": "Greater Pittsburgh Region",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Michael Baker International",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4476826368",
+   "apply_url": "https://www.linkedin.com/jobs/view/4476826368",
+   "company_url": "https://www.linkedin.com/company/michael-baker-corporation",
+   "found_by": [
+    "Michael Baker International"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485108709",
+   "dedupe_key": "a7f7b40b3bc34c65",
+   "title": "Survey Technician",
+   "company": "Michael Baker International",
+   "location": "Columbia, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Michael Baker International",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-13",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485108709",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485108709",
+   "company_url": "https://www.linkedin.com/company/michael-baker-corporation",
+   "found_by": [
+    "Michael Baker International"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468641464",
+   "dedupe_key": "2eae61cf33841de3",
+   "title": "Structural Project Manager I - Architecture",
+   "company": "HNTB",
+   "location": "Kansas City, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468641464",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468641464",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485614821",
+   "dedupe_key": "a94c751e845923fd",
+   "title": "Bridge Department Manager",
+   "company": "HNTB",
+   "location": "New Orleans, LA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485614821",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485614821",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391729623",
+   "dedupe_key": "878cbd6c6fc287e9",
+   "title": "Project Manager I - Design Build Maintenance of Traffic",
+   "company": "HNTB",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391729623",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391729623",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391725872",
+   "dedupe_key": "2f23b9a0a77f3496",
+   "title": "Project Manager I - Design Build Maintenance of Traffic",
+   "company": "HNTB",
+   "location": "Parsippany, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391725872",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391725872",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4431796016",
+   "dedupe_key": "89120d779b8e6d93",
+   "title": "Water Resources Department Manager",
+   "company": "HNTB",
+   "location": "King of Prussia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4431796016",
+   "apply_url": "https://www.linkedin.com/jobs/view/4431796016",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4431786016",
+   "dedupe_key": "4543858bc0afd988",
+   "title": "Water Resources Department Manager",
+   "company": "HNTB",
+   "location": "Philadelphia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4431786016",
+   "apply_url": "https://www.linkedin.com/jobs/view/4431786016",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4431788024",
+   "dedupe_key": "7507062e13f8913e",
+   "title": "Water Resources Department Manager",
+   "company": "HNTB",
+   "location": "Pittsburgh, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HNTB",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4431788024",
+   "apply_url": "https://www.linkedin.com/jobs/view/4431788024",
+   "company_url": "https://www.linkedin.com/company/hntb",
+   "found_by": [
+    "HNTB"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485117681",
+   "dedupe_key": "9f9adf0472d39d37",
+   "title": "Technical Manager - Senior Structural Engineer",
+   "company": "Michael Baker International",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Michael Baker International",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485117681",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485117681",
+   "company_url": "https://www.linkedin.com/company/michael-baker-corporation",
+   "found_by": [
+    "Michael Baker International"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468371267",
+   "dedupe_key": "cd33973b6c0779bd",
+   "title": "Building Structural Engineer II",
+   "company": "Michael Baker International",
+   "location": "Boston, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Michael Baker International",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468371267",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468371267",
+   "company_url": "https://www.linkedin.com/company/michael-baker-corporation",
+   "found_by": [
+    "Michael Baker International"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4476903045",
+   "dedupe_key": "10dc1b378f9f71ad",
+   "title": "Senior Water/Wastewater Engineer",
+   "company": "Mott MacDonald",
+   "location": "Pittsburgh, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Mott MacDonald",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-12",
+   "first_seen": "2026-12-14T01:54:55Z",
+   "last_seen": "2026-12-14T01:54:55Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4476903045",
+   "apply_url": "https://www.linkedin.com/jobs/view/4476903045",
+   "company_url": "https://uk.linkedin.com/company/mott-macdonald",
+   "found_by": [
+    "Michael Baker International"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-de5b5eb835b0ae2d",
    "dedupe_key": "b01e855edad51d1a",
@@ -65,7 +814,7 @@
    "salary": null,
    "date_posted": "2026-12-14",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed"
    ],
@@ -74,6 +823,7 @@
    "company_url": "https://www.frontier-kemper.com",
    "found_by": [
     "civil engineer",
+    "field engineer construction",
     "geotechnical engineer",
     "stormwater engineer",
     "structural engineer"
@@ -100,7 +850,7 @@
    "salary": null,
    "date_posted": "2026-12-14",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed"
    ],
@@ -1995,7 +2745,7 @@
    "salary": null,
    "date_posted": "2026-12-13",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -2003,6 +2753,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4440763691",
    "company_url": "https://www.linkedin.com/company/michael-baker-corporation",
    "found_by": [
+    "Michael Baker International",
     "bridge engineer"
    ],
    "description_snippet": null
@@ -2507,7 +3258,7 @@
    "salary": "$22–$28/hr",
    "date_posted": "2026-12-13",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed"
    ],
@@ -2571,7 +3322,7 @@
    "salary": null,
    "date_posted": "2026-12-13",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -2579,6 +3330,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4477493253",
    "company_url": "https://uk.linkedin.com/company/mott-macdonald",
    "found_by": [
+    "Michael Baker International",
     "Mott MacDonald"
    ],
    "description_snippet": null
@@ -2635,7 +3387,7 @@
    "salary": null,
    "date_posted": "2026-12-13",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -2643,6 +3395,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4476902095",
    "company_url": "https://uk.linkedin.com/company/mott-macdonald",
    "found_by": [
+    "Michael Baker International",
     "Mott MacDonald"
    ],
    "description_snippet": null
@@ -3667,7 +4420,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -4281,7 +5034,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -4289,6 +5042,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4484556018",
    "company_url": "https://www.linkedin.com/company/michael-baker-corporation",
    "found_by": [
+    "Michael Baker International",
     "land development engineer"
    ],
    "description_snippet": null
@@ -5687,7 +6441,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed"
    ],
@@ -5720,7 +6474,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -5785,7 +6539,7 @@
    "salary": "$95k–$132k/yr",
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed"
    ],
@@ -5817,7 +6571,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-14T01:20:11Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -12540,7 +13294,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-13T01:33:19Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "linkedin"
    ],
@@ -12548,6 +13302,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4477498995",
    "company_url": "https://www.linkedin.com/company/hntb",
    "found_by": [
+    "HNTB",
     "bridge engineer"
    ],
    "description_snippet": null
@@ -21673,7 +22428,7 @@
    "salary": "$120k–$150k/yr",
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-14T01:20:11Z",
+   "last_seen": "2026-12-14T01:54:55Z",
    "sources": [
     "indeed"
    ],

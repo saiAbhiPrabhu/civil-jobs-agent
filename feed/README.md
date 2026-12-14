@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-14T01:20:11Z UTC** · 3106 open roles tracked · 274 new in the last run.
+Updated **2026-12-14T01:54:55Z UTC** · 3129 open roles tracked · 23 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -302,10 +302,33 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | Wilson & Company, Inc., Engineers & Architects | Water Resources Engineer in Training | Phoenix, AZ, USA | water | 2026-12-11 02:53 | [Apply](https://wilsonco.wd5.myworkdayjobs.com/Careers/job/Phoenix-Arizona/Water-Resources-Engineer-in-Training_JR101467) |
 | 🎯 Terracon Consultants Inc | Geotechnical Field Engineer | Midvale, UT, USA | geotechnical, construction | 2026-12-11 02:53 | [Apply](https://careers.terracon.com/job/midvale/geotechnical-field-engineer/37184/104423285312) |
 
-## 🧱 Other levels (2552)
+## 🧱 Other levels (2575)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| SpaceX | Civil Engineer | Memphis, TN, USA | general civil | 2026-12-14 01:54 | [Apply](https://grnh.se/esk9uep12us) |
+| SpaceX | Sr. Civil Engineer | Memphis, TN, USA | general civil | 2026-12-14 01:54 | [Apply](https://grnh.se/ehkdv0132us) |
+| Kass Bros., Inc. | Assistant Project Manager - Heavy Civil Construction | Westwego, LA, USA | construction | 2026-12-14 01:54 | [Apply](https://www.indeed.com/viewjob?jk=fe012b52b7e547cc) |
+| Klinger Companies, Inc. | Structural Engineer / Industrial Construction | Sioux City, IA, USA | structural, construction | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4500922883) |
+| Sugarbush Resort | Water/Wastewater Utilities Director | Warren, VT, USA | water | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4499938140) |
+| Frontier Kemper Constructors | Civil / Structural Designer | Evansville, IN, USA | structural | 2026-12-14 01:54 | [Apply](https://tutorperini.wd12.myworkdayjobs.com/external/job/Evansville-IN-/Civil---Structural-Designer_JR103438) |
+| 🎯 HNTB | Bridge Inspector, Central PA | King of Prussia, PA, USA | structural, construction | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4477867049) |
+| 🎯 HNTB | Bridge Inspector, Central PA | Harrisburg, PA, USA | structural, construction | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4477856614) |
+| 🎯 HNTB | Water Resources Department Manager | Harrisburg, PA, USA | water | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4431785025) |
+| 🎯 HNTB | Roadway Section Manager | Tampa, FL, USA | transportation | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4485616769) |
+| 🎯 HNTB | Roadway Section Manager | Bartow, FL, USA | transportation | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4485623629) |
+| 🎯 Michael Baker International | Senior Land Surveyor | Greater Pittsburgh Region | surveying | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4476826368) |
+| 🎯 Michael Baker International | Survey Technician | Columbia, SC, USA | surveying | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4485108709) |
+| 🎯 HNTB | Structural Project Manager I - Architecture | Kansas City, MO, USA | structural | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4468641464) |
+| 🎯 HNTB | Bridge Department Manager | New Orleans, LA, USA | structural | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4485614821) |
+| 🎯 HNTB | Project Manager I - Design Build Maintenance of Traffic | Los Angeles, CA, USA | transportation | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4391729623) |
+| 🎯 HNTB | Project Manager I - Design Build Maintenance of Traffic | Parsippany, NJ, USA | transportation | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4391725872) |
+| 🎯 HNTB | Water Resources Department Manager | King of Prussia, PA, USA | water | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4431796016) |
+| 🎯 HNTB | Water Resources Department Manager | Philadelphia, PA, USA | water | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4431786016) |
+| 🎯 HNTB | Water Resources Department Manager | Pittsburgh, PA, USA | water | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4431788024) |
+| 🎯 Michael Baker International | Technical Manager - Senior Structural Engineer | San Diego, CA, USA | structural | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4485117681) |
+| 🎯 Michael Baker International | Building Structural Engineer II | Boston, MA, USA | structural | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4468371267) |
+| 🎯 Mott MacDonald | Senior Water/Wastewater Engineer | Pittsburgh, PA, USA | water | 2026-12-14 01:54 | [Apply](https://www.linkedin.com/jobs/view/4476903045) |
 | Frontier Kemper Constructors | Civil / Structural Design Engineer | Evansville, IN, USA | structural | 2026-12-14 01:20 | [Apply](https://tutorperini.wd12.myworkdayjobs.com/external/job/Evansville-IN-/Civil---Structural-Design-Engineer_JR103439) |
 | Frontier Kemper Constructors | Senior Civil / Structural Engineering Designer | Evansville, IN, USA | structural | 2026-12-14 01:20 | [Apply](https://tutorperini.wd12.myworkdayjobs.com/external/job/Evansville-IN-/Senior-Civil---Structural-Engineering-Designer_JR103440) |
 | Elwyn & Palmer Consulting Engineers PLLC | Senior Structural Engineer, PE | Ithaca, NY, USA | structural | 2026-12-14 01:20 | [Apply](https://www.indeed.com/viewjob?jk=1241ea0e5b6da7da) |
@@ -433,32 +456,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Weston & Sampson | Senior Bridge/Structural Engineer | Albany, NY, USA | structural | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4476215523) |
 | Oculus Group | Structural Engineer (Bridges & Rail) | Waltham, MA, USA | structural | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4500562388) |
 | Hatch | Senior Railway Bridge Specialist / Bridge Group Lead | Chicago, IL, USA | structural, transportation | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4457987204) |
-| 🎯 Pennoni | Graduate Bridge Engineer | Newark, DE, USA | structural | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4500562556) |
-| 🎯 Volkert, Inc. | Senior Bridge Engineer | Starkville, MS, USA | structural | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4385486869) |
-| AI Engineers, Inc. | Structural Engineer, Assistant Team Leader | South Carolina, USA | structural | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4460116334) |
-| SIUE | FA27-051: Civil Engineering Instructor | Edwardsville, IL, USA | general civil | 2026-12-14 01:20 | [Apply](https://apply.interfolio.com/198916) |
-| 🏗️ Mortenson | Project Engineer II - Construction | Maryland, USA | construction | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4459100679) |
-| Southern Company | Civil Construction Coordinator/Lead/ Engineer – Thermal Generation | Atlanta, GA, USA | construction | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4493236308) |
-| 🏛️ City of Boca Raton, FL | Building Inspector I/II/III (Structural) | Boca Raton, FL, USA | structural, construction | 2026-12-14 01:20 | [Apply](https://www.governmentjobs.com/careers/bocaratonfl/jobs/5577470/building-inspector-i-ii-iii-structural) |
-| 🎯 US Naval Facilities Engineering Systems Command | ELECTRICAL ENGINEER | San Diego, CA, USA | — | 2026-12-14 01:20 | [Apply](https://www.usajobs.gov:443/job/896401000) |
-| 🎯 Jacobs | Environmental Remediation Project Manager | St Louis, MO, USA | environmental | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4485285053) |
-| 🎯 Jacobs | Environmental Remediation Project Manager | Milwaukee, WI, USA | environmental | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4485267752) |
-| 🎯 Jacobs | Drinking Water Project Manager | Milwaukee, WI, USA | water | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4468302859) |
-| 🎯 Jacobs | Environmental Remediation Project Manager | Cincinnati, OH, USA | environmental | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4485281405) |
-| 🎯 Stantec | Construction Inspector | Phoenix, AZ, USA | construction | 2026-12-14 01:20 | [Apply](https://rr.jobsyn.org/7B62611CF782416EA56F628656DFDB8C1554) |
-| 🎯 Stantec | Mid-Level Process Designer – Hybrid | Plymouth, MN, USA | — | 2026-12-14 01:20 | [Apply](https://rr.jobsyn.org/1A73E7C1A03D41B5B7EC3E6229C972AE1554) |
-| 🎯 Stantec | Senior Water/Wastewater Engineer | Bellevue, WA, USA | water | 2026-12-14 01:20 | [Apply](https://rr.jobsyn.org/EA86014031E44186AD0DAA836894116B1554) |
-| 🎯 Stantec | Water/Wastewater Project Technical Lead | Bellevue, WA, USA | water | 2026-12-14 01:20 | [Apply](https://rr.jobsyn.org/8382D4D282FC4EF78189466FA9EDABD91554) |
-| 🎯 Kimley-Horn | Civil Design Technician - Land Development | Tampa, FL, USA | land development | 2026-12-14 01:20 | [Apply](https://careers.kimley-horn.com/jobs/32676/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎯 Kimley-Horn | Civil Design Technician - Roadway | Sarasota, FL, USA | transportation | 2026-12-14 01:20 | [Apply](https://careers.kimley-horn.com/jobs/32667/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎯 Kimley-Horn | Electrical Engineering Analyst (Summer 2027) | Richardson, TX, USA | — | 2026-12-14 01:20 | [Apply](https://careers.kimley-horn.com/jobs/30480/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎯 Kimley-Horn | Surveyor In Training (SIT) | Orlando, FL, USA | surveying | 2026-12-14 01:20 | [Apply](https://careers.kimley-horn.com/jobs/32704/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎯 Kimley-Horn | Civil Design Technician - Survey | Orlando, FL, USA | surveying | 2026-12-14 01:20 | [Apply](https://careers.kimley-horn.com/jobs/32661/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎯 Kimley-Horn | Structural Analyst (Summer 2027) | Frisco, TX, USA | structural | 2026-12-14 01:20 | [Apply](https://careers.kimley-horn.com/jobs/32649/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎯 Kimley-Horn | Practice Leader - Land Development | Greenwood Village, CO, USA | land development | 2026-12-14 01:20 | [Apply](https://www.linkedin.com/jobs/view/4457628507) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 52 failed searches
+- linkedin: 9 failed searches
 
 </details>
