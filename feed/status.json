@@ -1,16 +1,16 @@
 {
- "mode": "deep",
- "ran_at": "2026-12-16T04:31:19Z",
- "duration_seconds": 453.1,
- "searches": 54,
- "rows_scraped": 2222,
- "rows_kept": 916,
- "rows_dropped": 1306,
- "new_jobs": 298,
+ "mode": "hourly",
+ "ran_at": "2026-12-16T06:58:34Z",
+ "duration_seconds": 117.3,
+ "searches": 20,
+ "rows_scraped": 197,
+ "rows_kept": 74,
+ "rows_dropped": 123,
+ "new_jobs": 25,
  "pruned": 0,
- "total_jobs": 3961,
+ "total_jobs": 3986,
  "errors_by_site": {
-  "linkedin": 51
+  "linkedin": 18
  },
  "sample_errors": [
   {
