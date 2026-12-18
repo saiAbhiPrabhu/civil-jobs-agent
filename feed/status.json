@@ -1,16 +1,16 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-18T02:18:38Z",
- "duration_seconds": 186.1,
+ "ran_at": "2026-12-18T09:33:54Z",
+ "duration_seconds": 153.9,
  "searches": 20,
- "rows_scraped": 394,
- "rows_kept": 136,
- "rows_dropped": 258,
- "new_jobs": 56,
+ "rows_scraped": 260,
+ "rows_kept": 134,
+ "rows_dropped": 126,
+ "new_jobs": 58,
  "pruned": 0,
- "total_jobs": 5143,
+ "total_jobs": 5201,
  "errors_by_site": {
-  "linkedin": 14
+  "linkedin": 19
  },
  "sample_errors": [
   {
