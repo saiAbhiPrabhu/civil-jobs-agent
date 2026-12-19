@@ -1,28 +1,33 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T06:11:20Z",
+ "generated_at": "2026-12-19T12:02:21Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-19T06:11:20Z",
-  "duration_seconds": 234.2,
+  "ran_at": "2026-12-19T12:02:21Z",
+  "duration_seconds": 226.0,
   "searches": 20,
-  "rows_scraped": 484,
-  "rows_kept": 226,
-  "rows_dropped": 258,
-  "new_jobs": 65,
+  "rows_scraped": 464,
+  "rows_kept": 171,
+  "rows_dropped": 293,
+  "new_jobs": 54,
   "pruned": 0,
-  "total_jobs": 5769,
+  "total_jobs": 5823,
   "errors_by_site": {
    "linkedin": 8
   },
   "sample_errors": [
+   {
+    "search": "civil engineering intern",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
    {
     "search": "traffic engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "geotechnical engineer",
+    "search": "stormwater engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
@@ -32,19 +37,1814 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "civil designer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "construction engineer",
+    "search": "engineer in training civil",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 5769,
+ "count": 5823,
  "jobs": [
+  {
+   "id": "in-cbd90d7fbb55c95d",
+   "dedupe_key": "ef708b5dbc588c4f",
+   "title": "Civil Engineer-in-Training – Private Development",
+   "company": "City of Grand Prairie, TX",
+   "location": "Grand Prairie, TX, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": "$60k–$94k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=cbd90d7fbb55c95d",
+   "apply_url": "https://gptx.wd501.myworkdayjobs.com/en-US/GPTX/job/Grand-Prairie-TX/Civil-EIT-Civil-Development_JR258",
+   "company_url": "https://www.gptx.org/",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "stormwater engineer"
+   ],
+   "description_snippet": "The City of Grand Prairie offers exciting career opportunities! Please complete an application to begin your first steps to a wonderful career! Join Our Team! ------------------ The City of Grand Prairie is seeking a motivated, detail-oriented engineering professional to support the review of private development projects and contribute to the City's continued growth. Under the supervision of the Development Review Coordinator/Engineer, this position reviews civil engineering plans, building permits, drainage studies, and other engineering-related documents to ensure compliance with City design"
+  },
+  {
+   "id": "li-4469615889",
+   "dedupe_key": "4afb9b5a1ed8f2f1",
+   "title": "Civil/Environmental Engineer",
+   "company": "HDR",
+   "location": "Salt Lake City, UT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "environmental"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4469615889",
+   "apply_url": "https://www.linkedin.com/jobs/view/4469615889",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4435823983",
+   "dedupe_key": "2e035170f0e1c0fa",
+   "title": "Engineer II / Project Engineer (Site/Civil Design)",
+   "company": "Barton & Loguidice",
+   "location": "Somers, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4435823983",
+   "apply_url": "https://www.linkedin.com/jobs/view/4435823983",
+   "company_url": "https://www.linkedin.com/company/barton-and-loguidice",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4442619734",
+   "dedupe_key": "d28123965d04f161",
+   "title": "Civil Engineer, Capacity Delivery",
+   "company": "Fluidstack",
+   "location": "Seattle, WA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4442619734",
+   "apply_url": "https://www.linkedin.com/jobs/view/4442619734",
+   "company_url": "https://www.linkedin.com/company/fluidstack",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488102937",
+   "dedupe_key": "d1c6064d1269f552",
+   "title": "Project Engineer - Water Resources",
+   "company": "Westwood Professional Services",
+   "location": "Appleton, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "water",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488102937",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488102937",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486797925",
+   "dedupe_key": "50fb96b0e7596761",
+   "title": "Project Engineer (Site/Civil)",
+   "company": "Ardurra",
+   "location": "Prescott, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486797925",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486797925",
+   "company_url": "https://www.linkedin.com/company/ardurra",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4435509303",
+   "dedupe_key": "bcd5a40c8aeb119a",
+   "title": "Senior Civil Structural Engineer (LT&C)",
+   "company": "CB&I",
+   "location": "Plainfield, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4435509303",
+   "apply_url": "https://www.linkedin.com/jobs/view/4435509303",
+   "company_url": "https://www.linkedin.com/company/cb&i",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4381770104",
+   "dedupe_key": "66e7714795421e68",
+   "title": "Project Engineer III - Civil/Structural",
+   "company": "Booth & Associates",
+   "location": "Baton Rouge, LA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4381770104",
+   "apply_url": "https://www.linkedin.com/jobs/view/4381770104",
+   "company_url": "https://www.linkedin.com/company/booth-&-associates-inc.",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4452766177",
+   "dedupe_key": "8099892a0728d45d",
+   "title": "Civil Project Engineer - Charleston, SC",
+   "company": "CRANSTON",
+   "location": "Charleston, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4452766177",
+   "apply_url": "https://www.linkedin.com/jobs/view/4452766177",
+   "company_url": "https://www.linkedin.com/company/cranston",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462757829",
+   "dedupe_key": "8dea972e3c8d661e",
+   "title": "Structural Lead Engineer",
+   "company": "Westwood Professional Services",
+   "location": "Las Vegas, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462757829",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462757829",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4443378897",
+   "dedupe_key": "ba9a49f83bb9f848",
+   "title": "Project Civil Engineer",
+   "company": "Langan Engineering & Environmental Services",
+   "location": "Celina, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Langan",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4443378897",
+   "apply_url": "https://www.linkedin.com/jobs/view/4443378897",
+   "company_url": "https://www.linkedin.com/company/langan-engineering-environmental-services",
+   "found_by": [
+    "civil engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4219678843",
+   "dedupe_key": "207bdeefd2fbe63c",
+   "title": "Civil Engineer II or III",
+   "company": "MRB Group",
+   "location": "Syracuse, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4219678843",
+   "apply_url": "https://www.linkedin.com/jobs/view/4219678843",
+   "company_url": "https://www.linkedin.com/company/mrbgroup",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504334875",
+   "dedupe_key": "04c41cac85f92c84",
+   "title": "Civil Engineer.",
+   "company": "US Army Corps of Engineers",
+   "location": "Fargo, ND, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504334875",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504334875",
+   "company_url": "https://www.linkedin.com/company/us-army-corps-of-engineers",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502585214",
+   "dedupe_key": "0433ab62b27b0220",
+   "title": "Civil Engineer in Training",
+   "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
+   "location": "Minot, ND, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502585214",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502585214",
+   "company_url": "https://www.linkedin.com/company/ae2s",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486940260",
+   "dedupe_key": "708eb3f7a0e49611",
+   "title": "Senior Transportation Engineer/Project Manager",
+   "company": "HDR",
+   "location": "Cedar Rapids, IA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486940260",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486940260",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "civil engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487331278",
+   "dedupe_key": "a8021dc6cf900fb8",
+   "title": "Transportation Design Engineer II (EIT)",
+   "company": "Mark Thomas",
+   "location": "Oakland, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487331278",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487331278",
+   "company_url": "https://www.linkedin.com/company/mark-thomas-and-company",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4495322926",
+   "dedupe_key": "af060ef5e0adcd5e",
+   "title": "Civil Engineers & Project Managers",
+   "company": "Apex Companies",
+   "location": "Walla Walla Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4495322926",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495322926",
+   "company_url": "https://www.linkedin.com/company/apex-companies-llc",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4466599635",
+   "dedupe_key": "2c3dd894f92d39dd",
+   "title": "Project Engineer (Heavy Civil Construction)",
+   "company": "Granite Construction",
+   "location": "Tucson, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Granite Construction",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4466599635",
+   "apply_url": "https://www.linkedin.com/jobs/view/4466599635",
+   "company_url": "https://www.linkedin.com/company/granite-construction",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502580488",
+   "dedupe_key": "cc79c863d16b2fbb",
+   "title": "Senior Sediment Remediation Engineer",
+   "company": "Arcadis",
+   "location": "Milwaukee, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "environmental"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502580488",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502580488",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487314093",
+   "dedupe_key": "bf0c5f6c75a78cff",
+   "title": "Senior Structural Engineer - Technical Lead",
+   "company": "Bennett & Pless, Inc.",
+   "location": "Atlanta, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487314093",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487314093",
+   "company_url": "https://www.linkedin.com/company/bennett-&-pless-inc-",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460620885",
+   "dedupe_key": "7acef77f7aad45e0",
+   "title": "Water & Wastewater Project Engineer 2",
+   "company": "DOWL",
+   "location": "Bozeman, MT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "water",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460620885",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460620885",
+   "company_url": "https://www.linkedin.com/company/dowl",
+   "found_by": [
+    "civil engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462752787",
+   "dedupe_key": "d89b77dd7715f8a9",
+   "title": "Structural Lead Engineer",
+   "company": "Westwood Professional Services",
+   "location": "Westminster, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462752787",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462752787",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460755817",
+   "dedupe_key": "534cf39b36d9b38e",
+   "title": "Structural Engineer",
+   "company": "DLR Group",
+   "location": "Orlando, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460755817",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460755817",
+   "company_url": "https://www.linkedin.com/company/dlrgroup",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4434173579",
+   "dedupe_key": "3a2ec375400412e3",
+   "title": "Senior Structural Civil Engineer Project Manager",
+   "company": "Huitt-Zollars, Inc.",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4434173579",
+   "apply_url": "https://www.linkedin.com/jobs/view/4434173579",
+   "company_url": "https://www.linkedin.com/company/huitt-zollars-inc",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4479144921",
+   "dedupe_key": "f6669b5c3726f79f",
+   "title": "Substation Structural Project Engineer",
+   "company": "HDR",
+   "location": "Milwaukee, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4479144921",
+   "apply_url": "https://www.linkedin.com/jobs/view/4479144921",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "construction engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462493148",
+   "dedupe_key": "0a07ae709e6d9b8b",
+   "title": "Graduate Engineer, Site Design",
+   "company": "Westwood Professional Services",
+   "location": "Englewood, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462493148",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462493148",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "civil designer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504337853",
+   "dedupe_key": "c7309110fb1a1fbc",
+   "title": "Field Engineer",
+   "company": "Terracon",
+   "location": "Chattanooga, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Terracon",
+   "firm_category": "geotech_env",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504337853",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504337853",
+   "company_url": "https://www.linkedin.com/company/terracon",
+   "found_by": [
+    "construction engineer",
+    "field engineer construction",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486906731",
+   "dedupe_key": "aeebe703093bc7ee",
+   "title": "Civil Project Engineer/Senior Civil Engineer",
+   "company": "Passero Associates",
+   "location": "Newburgh, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Passero Associates",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486906731",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486906731",
+   "company_url": "https://www.linkedin.com/company/passero-associates",
+   "found_by": [
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502580494",
+   "dedupe_key": "d964fc214babc058",
+   "title": "Transportation Engineering Technician Trainee - Randolph Co.",
+   "company": "State of West Virginia",
+   "location": "Elkins, WV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502580494",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502580494",
+   "company_url": "https://www.linkedin.com/company/state-of-west-virginia",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488016895",
+   "dedupe_key": "45c6ddae9bb9b797",
+   "title": "Civil Engineer Project Manager | Civil Site Development",
+   "company": "BGE, Inc.",
+   "location": "Dallas, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488016895",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488016895",
+   "company_url": "https://www.linkedin.com/company/bgeinc",
+   "found_by": [
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502589117",
+   "dedupe_key": "b2e4fd319e8aa9b7",
+   "title": "Water/Wastewater Engineer in Training",
+   "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
+   "location": "Dillon, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502589117",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502589117",
+   "company_url": "https://www.linkedin.com/company/ae2s",
+   "found_by": [
+    "geotechnical engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4451553868",
+   "dedupe_key": "50cf7442e2b66b0b",
+   "title": "Water Resources Drainage Lead",
+   "company": "Westwood Professional Services",
+   "location": "San Antonio, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4451553868",
+   "apply_url": "https://www.linkedin.com/jobs/view/4451553868",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4331230416",
+   "dedupe_key": "94e61038da5d4918",
+   "title": "Water/Wastewater Project Manager",
+   "company": "Ardurra",
+   "location": "North Charleston, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4331230416",
+   "apply_url": "https://www.linkedin.com/jobs/view/4331230416",
+   "company_url": "https://www.linkedin.com/company/ardurra",
+   "found_by": [
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461127181",
+   "dedupe_key": "0296d71f28c8ffc4",
+   "title": "Water & Wastewater Designer 1 (early career professional)",
+   "company": "DOWL",
+   "location": "Reno, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461127181",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461127181",
+   "company_url": "https://www.linkedin.com/company/dowl",
+   "found_by": [
+    "civil designer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4435319908",
+   "dedupe_key": "06b2031f4b6a7fd7",
+   "title": "Wastewater Project Manager",
+   "company": "Woodard & Curran",
+   "location": "Tampa, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4435319908",
+   "apply_url": "https://www.linkedin.com/jobs/view/4435319908",
+   "company_url": "https://www.linkedin.com/company/woodard-&-curran",
+   "found_by": [
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4459346661",
+   "dedupe_key": "87514e806022ef37",
+   "title": "Hydraulic Modeling Engineer",
+   "company": "The Planet Group",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4459346661",
+   "apply_url": "https://www.linkedin.com/jobs/view/4459346661",
+   "company_url": "https://www.linkedin.com/company/the-planet-group",
+   "found_by": [
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4451929503",
+   "dedupe_key": "e8e89c54273e97ba",
+   "title": "Civil Project Engineer (Engineer IV)",
+   "company": "Ardurra",
+   "location": "Allentown, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4451929503",
+   "apply_url": "https://www.linkedin.com/jobs/view/4451929503",
+   "company_url": "https://www.linkedin.com/company/ardurra",
+   "found_by": [
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4375454778",
+   "dedupe_key": "21493c8f3b328c42",
+   "title": "Geotechnical Lead Engineer",
+   "company": "Westwood Professional Services",
+   "location": "Plano, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4375454778",
+   "apply_url": "https://www.linkedin.com/jobs/view/4375454778",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4375470222",
+   "dedupe_key": "2b78452194f72594",
+   "title": "Geotechnical Lead Engineer",
+   "company": "Westwood Professional Services",
+   "location": "Minnetonka, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4375470222",
+   "apply_url": "https://www.linkedin.com/jobs/view/4375470222",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4452622702",
+   "dedupe_key": "a7233fd04319de87",
+   "title": "Staff Geotechnical Engineer 2",
+   "company": "Haley & Aldrich",
+   "location": "Greater Seattle Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Haley & Aldrich",
+   "firm_category": "geotech_env",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4452622702",
+   "apply_url": "https://www.linkedin.com/jobs/view/4452622702",
+   "company_url": "https://www.linkedin.com/company/haley-&-aldrich",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4442782636",
+   "dedupe_key": "30eb825e1c21f3d3",
+   "title": "Staff Technician, Civil/Geotechnical Engineer or Geologist 2",
+   "company": "Haley & Aldrich",
+   "location": "Washington DC-Baltimore Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Haley & Aldrich",
+   "firm_category": "geotech_env",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4442782636",
+   "apply_url": "https://www.linkedin.com/jobs/view/4442782636",
+   "company_url": "https://www.linkedin.com/company/haley-&-aldrich",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4459959759",
+   "dedupe_key": "bf22f7246ae546ca",
+   "title": "CIVIL/STRUCTURAL ENGINEERING INTERN",
+   "company": "Wells",
+   "location": "Monroeville, AL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4459959759",
+   "apply_url": "https://www.linkedin.com/jobs/view/4459959759",
+   "company_url": "https://www.linkedin.com/company/wellsbuilds",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460057615",
+   "dedupe_key": "2d2690d6d05041fc",
+   "title": "Water/Wastewater Engineering Intern",
+   "company": "Ardurra",
+   "location": "Charlotte, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460057615",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460057615",
+   "company_url": "https://www.linkedin.com/company/ardurra",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486929761",
+   "dedupe_key": "0b515de2890ae269",
+   "title": "Project Manager - Civil Engineer (Site/Civil)",
+   "company": "Ardurra",
+   "location": "Flagstaff, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486929761",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486929761",
+   "company_url": "https://www.linkedin.com/company/ardurra",
+   "found_by": [
+    "geotechnical engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461353601",
+   "dedupe_key": "649546bd128a7cb0",
+   "title": "CAD Designer - Water/Wastewater",
+   "company": "Ardurra",
+   "location": "San Jose, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461353601",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461353601",
+   "company_url": "https://www.linkedin.com/company/ardurra",
+   "found_by": [
+    "civil designer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4479606349",
+   "dedupe_key": "0f068dd4e0317cfc",
+   "title": "Project Engineer",
+   "company": "DPR Construction",
+   "location": "Abilene, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "DPR Construction",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4479606349",
+   "apply_url": "https://www.linkedin.com/jobs/view/4479606349",
+   "company_url": "https://www.linkedin.com/company/dpr-construction-inc",
+   "found_by": [
+    "construction engineer",
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480171474",
+   "dedupe_key": "6431e4921ddbf5fa",
+   "title": "Geotechnical Project Engineer",
+   "company": "Westwood Professional Services",
+   "location": "Lansdale, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "geotechnical",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480171474",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480171474",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "construction engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4451551579",
+   "dedupe_key": "cecf291e8307e4c1",
+   "title": "CAD Tech - Survey",
+   "company": "Atwell, LLC",
+   "location": "Fort Myers, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Atwell",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4451551579",
+   "apply_url": "https://www.linkedin.com/jobs/view/4451551579",
+   "company_url": "https://www.linkedin.com/company/atwell-llc",
+   "found_by": [
+    "Atwell"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-52a4945d85a2cb8b",
+   "dedupe_key": "e65424ec6deec93a",
+   "title": "Power Distribution Engineering Technician",
+   "company": "Westwood Professional Services",
+   "location": "Lansdale, PA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=52a4945d85a2cb8b",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745636/Westwood-Professional-Services-Inc/Power-Distribution-Engineering-Technician?source=Indeed_Feed",
+   "company_url": "https://westwoodps.com",
+   "found_by": [
+    "Westwood Professional Services"
+   ],
+   "description_snippet": "Description: Westwood Professional Services, Inc. is seeking a Power Distribution Engineering Technician. The Power Distribution Engineering Technician (Field Support) will be responsible for conducting field inspections and staking requests while, at times, performing assignments associated with the design and engineering of overhead and underground facilities of various voltage levels. The Power Distribution Engineering Technician (Field Support) ensures compliance with safety code requirements, state and federal regulatory requirements, client procedures, and design standards. They will exe"
+  },
+  {
+   "id": "li-4415572290",
+   "dedupe_key": "90dda9f6d4731b07",
+   "title": "Sr. Project Manager, Service Lead (Civil, Municipal)",
+   "company": "Westwood Professional Services",
+   "location": "Appleton, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "municipal"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4415572290",
+   "apply_url": "https://www.linkedin.com/jobs/view/4415572290",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "Westwood Professional Services"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4453158009",
+   "dedupe_key": "b97f1204fc5af092",
+   "title": "Survey Project Manager",
+   "company": "Westwood Professional Services",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4453158009",
+   "apply_url": "https://www.linkedin.com/jobs/view/4453158009",
+   "company_url": "https://www.linkedin.com/company/westwood-professional-services",
+   "found_by": [
+    "Westwood Professional Services"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-9510cc7675b19f5f",
+   "dedupe_key": "bb008bf8f966bcde",
+   "title": "Distribution Engineer III",
+   "company": "Westwood Professional Services",
+   "location": "Lake Mary, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=9510cc7675b19f5f",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743638/Westwood-Professional-Services-Inc/Distribution-Engineer-III?source=Indeed_Feed",
+   "company_url": "https://westwoodps.com",
+   "found_by": [
+    "Westwood Professional Services"
+   ],
+   "description_snippet": "Description: Power Distribution Engineer III Westwood Professional Services , is seeking a Distribution Engineer III, responsible for the engineering and design of projects ranging from small, quick-turnaround assignments to large, complex power line systems spanning 120V to 34.5kV. With 3 to 5 years of relevant experience and a demonstrated ability to work with limited supervision, this role takes meaningful ownership of complex design challenges while actively contributing to the development of junior staff and the continuous improvement of the team's engineering practices. The Distribution "
+  },
+  {
+   "id": "in-c71f3b42032df772",
+   "dedupe_key": "421ae1bc43e5adc6",
+   "title": "Lead Distribution Engineer",
+   "company": "Westwood Professional Services",
+   "location": "Lake Mary, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=c71f3b42032df772",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743636/Westwood-Professional-Services-Inc/Lead-Distribution-Engineer?source=Indeed_Feed",
+   "company_url": "https://westwoodps.com",
+   "found_by": [
+    "Westwood Professional Services"
+   ],
+   "description_snippet": "Description: The Lead Power Distribution Engineer will be a part of the electric distribution design team and will be responsible for leading teams that are designing multiple projects ranging from small “quick turn-around” to large complex distribution lines. This position provides the opportunity to grow and directly apply your leadership experience/knowledge of distribution lines to assure the successful execution of a wide variety of projects. As a Lead Engineer you will guide younger engineers in the application of NESC, NEC, ASCE and other standards of engineering design and will conduct"
+  },
+  {
+   "id": "in-114235f0a3222615",
+   "dedupe_key": "90c10000addb40fd",
+   "title": "Engineer I",
+   "company": "Westwood Professional Services",
+   "location": "Sumner, WA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T12:02:21Z",
+   "last_seen": "2026-12-19T12:02:21Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=114235f0a3222615",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744317/Westwood-Professional-Services-Inc/Engineer-I?source=Indeed_Feed",
+   "company_url": "https://westwoodps.com",
+   "found_by": [
+    "Westwood Professional Services"
+   ],
+   "description_snippet": "Description: Westwood Professional Services, Inc . is seeking a Transmission Engineer I to join our team. The Transmission Engineer I is an entry-level member of the Transmission Engineering group, primarily responsible for developing and applying cost-effective engineering solutions to upgrade, expand, maintain, and automate overhead and underground power transmission line systems for clients across the United States. Working under the direct guidance of a Lead Engineer, this role ensures compliance with client procedures, design standards, and applicable state and federal regulatory and safe"
+  },
   {
    "id": "in-89609f3cc83a9986",
    "dedupe_key": "52ec15517f4b3280",
@@ -1541,19 +3341,22 @@
    "employer_type": "consulting_firm",
    "target_firm": "STV",
    "firm_category": "design",
-   "relevance": 8,
+   "relevance": 7,
    "salary": "$156k–$179k/yr",
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T06:11:20Z",
-   "last_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=ddb1faffae6f96b0",
    "apply_url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Jupiter-Florida/Florida-Water-Resources-Market-Sector-Lead_JR6717",
    "company_url": "http://www.stvinc.com/",
    "found_by": [
-    "STV engineering"
+    "STV engineering",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": "STV is seeking a Florida Water Resources Market Sector Lead to strengthen client relationships, lead complex water resources assignments, and expand our practice across Florida. The role combines hands-on project leadership with strategic market development, particularly for water management districts, municipalities, counties, and utilities. The lead will help deliver resilient stormwater, flood protection, pump station, reservoir, and water-control infrastructure while building an integrated pipeline of opportunities for STV’s multidisciplinary teams. Key responsibilities Lead Florida water "
   },
@@ -1770,7 +3573,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T06:11:20Z",
-   "last_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -1778,7 +3581,10 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502540930",
    "company_url": "https://www.linkedin.com/company/stv",
    "found_by": [
-    "STV engineering"
+    "STV engineering",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
    ],
    "description_snippet": null
   },
@@ -1994,7 +3800,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-19T06:11:20Z",
-   "last_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -2002,7 +3808,11 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4458496153",
    "company_url": "https://nl.linkedin.com/company/arcadis",
    "found_by": [
-    "Arcadis"
+    "Arcadis",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
@@ -9494,7 +11304,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T16:15:16Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -9526,7 +11336,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T16:15:16Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -10526,15 +12336,18 @@
    "salary": "$24–$34/hr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=8c56b63d50b2ff48",
    "apply_url": "https://jobs.arcadis.com/careers/job/563671533414673?domain=arcadis.com",
    "company_url": "https://www.arcadis.com",
    "found_by": [
-    "civil engineering intern"
+    "civil engineering intern",
+    "traffic engineer",
+    "transportation engineer"
    ],
    "description_snippet": "Job ID 45894 Date Posted 2026-12-18 Arcadis is the world's leading company delivering sustainable design, engineering, and consultancy solutions for natural and built assets. We are more than 34,000 people, in over 30 countries, dedicated to improving quality of life. Everyone has an important role to play. With the power of many curious minds, together we can solve the world’s most complex challenges and deliver more impact together. Role description: Arcadis is looking for Traffic and Transportation Engineering Intern to join our in various locations including Atlanta, GA. In this position, "
   },
@@ -12948,7 +14761,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -14853,9 +16666,10 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=9c37d5175de5263f",
    "apply_url": "https://careers.terracon.com/job/parma/senior-geotechnical-engineer/37184/104730265184",
@@ -15016,7 +16830,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -15050,7 +16864,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -16433,7 +18247,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -16466,7 +18280,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -16530,7 +18344,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -16592,7 +18406,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "indeed"
    ],
@@ -20526,7 +22340,7 @@
    "salary": null,
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-18T09:33:54Z",
-   "last_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -20534,7 +22348,12 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4493443443",
    "company_url": "https://www.linkedin.com/company/stv",
    "found_by": [
-    "STV engineering"
+    "STV engineering",
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
    ],
    "description_snippet": null
   },
@@ -24807,7 +26626,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T22:48:43Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "indeed"
    ],
@@ -28678,7 +30497,7 @@
    "salary": "$100k–$160k/yr",
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T18:26:17Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -32646,18 +34465,20 @@
    "employer_type": "consulting_firm",
    "target_firm": "Terracon",
    "firm_category": "geotech_env",
-   "relevance": 7,
+   "relevance": 6,
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T16:02:04Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=868642a1507360c3",
    "apply_url": "https://careers.terracon.com/job/nashville/field-engineer/37184/104718341152",
    "company_url": "http://www.terracon.com",
    "found_by": [
+    "construction engineer",
     "field engineer construction"
    ],
    "description_snippet": "General Responsibilities: Provide engineering and consulting services for a broad array of projects and clients. This may include performing and/or leading field investigations, engineering analysis, calculations, and recommendations, design and development of plans and specifications, observation and inspection, and the writing, preparation, and review of related reports for the services provided. Review drawings and construction to assure compliance with plans and specifications. Prepare proposals and cost estimates, track and evaluate project progress, budgets, and recommend changes. Resear"
@@ -43713,7 +45534,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T13:00:04Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -107708,7 +109529,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T05:52:36Z",
-   "last_seen": "2026-12-12T05:52:36Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
     "linkedin"
    ],
@@ -107716,7 +109537,10 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4499535186",
    "company_url": "https://www.linkedin.com/company/ae2s",
    "found_by": [
-    "land development engineer"
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
@@ -116413,13 +118237,14 @@
    "employer_type": "consulting_firm",
    "target_firm": "Atwell",
    "firm_category": "design",
-   "relevance": 7,
+   "relevance": 6,
    "salary": null,
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-15T07:01:52Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=97a8e6160e581d3d",
    "apply_url": "https://grnh.se/aqc73ien7us",
@@ -120092,19 +121917,21 @@
    "employer_type": "consulting_firm",
    "target_firm": "Langan",
    "firm_category": "design",
-   "relevance": 7,
+   "relevance": 6,
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=5ea16eea0ba7affc",
    "apply_url": "https://grnh.se/37blo1899us",
    "company_url": "http://www.langan.com",
    "found_by": [
-    "Langan"
+    "Langan",
+    "geotechnical engineer"
    ],
    "description_snippet": "Langan provides expert land development engineering and environmental consulting services for major developers, renewable energy producers, energy companies, corporations, healthcare systems, colleges/universities, and large infrastructure programs throughout the U.S. and around the world. Our employees collaborate seamlessly among 50+ offices and gain valuable hands-on experience that fosters career growth. Langan culture is entrepreneurial from advancing innovative technical solutions, to participating in robust training and knowledge sharing, to making progressive change within the communit"
   },
@@ -159439,19 +161266,22 @@
    "employer_type": "consulting_firm",
    "target_firm": "Langan",
    "firm_category": "design",
-   "relevance": 10,
+   "relevance": 9,
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=c8046c02273f1560",
    "apply_url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360800009",
    "company_url": "http://www.langan.com",
    "found_by": [
-    "stormwater engineer"
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": "Langan provides expert land development engineering and environmental consulting services for major developers, renewable energy producers, energy companies, corporations, healthcare systems, colleges/universities, and large infrastructure programs throughout the U.S. and around the world. Our employees collaborate seamlessly among 50+ offices and gain valuable hands-on experience that fosters career growth. Langan culture is entrepreneurial from advancing innovative technical solutions, to participating in robust training and knowledge sharing, to making progressive change within the communit"
   },
@@ -160059,19 +161889,21 @@
    "employer_type": "consulting_firm",
    "target_firm": "Langan",
    "firm_category": "design",
-   "relevance": 12,
+   "relevance": 11,
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-10T00:21:29Z",
+   "last_seen": "2026-12-19T12:02:21Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=bebd995ba5ae1a00",
    "apply_url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463097009",
    "company_url": "http://www.langan.com",
    "found_by": [
-    "geotechnical engineer"
+    "geotechnical engineer",
+    "land development engineer"
    ],
    "description_snippet": "Langan provides expert land development engineering and environmental consulting services for major developers, renewable energy producers, energy companies, corporations, healthcare systems, colleges/universities, and large infrastructure programs throughout the U.S. and around the world. Our employees collaborate seamlessly among 50+ offices and gain valuable hands-on experience that fosters career growth. Langan culture is entrepreneurial from advancing innovative technical solutions, to participating in robust training and knowledge sharing, to making progressive change within the communit"
   },
