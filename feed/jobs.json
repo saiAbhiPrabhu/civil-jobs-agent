@@ -1,50 +1,2897 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T15:09:58Z",
+ "generated_at": "2026-12-19T17:02:08Z",
  "last_run": {
-  "mode": "deep",
-  "ran_at": "2026-12-19T15:09:58Z",
-  "duration_seconds": 935.2,
-  "searches": 54,
-  "rows_scraped": 3162,
-  "rows_kept": 1238,
-  "rows_dropped": 1924,
-  "new_jobs": 375,
+  "mode": "hourly",
+  "ran_at": "2026-12-19T17:02:08Z",
+  "duration_seconds": 202.2,
+  "searches": 20,
+  "rows_scraped": 367,
+  "rows_kept": 185,
+  "rows_dropped": 182,
+  "new_jobs": 86,
   "pruned": 0,
-  "total_jobs": 6198,
+  "total_jobs": 6284,
   "errors_by_site": {
-   "linkedin": 39
+   "linkedin": 9
   },
   "sample_errors": [
-   {
-    "search": "civil engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "civil engineering intern",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "structural engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
    {
     "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "traffic engineer",
+    "search": "water resources engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "stormwater engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "engineer in training civil",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "civil designer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 6198,
+ "count": 6284,
  "jobs": [
+  {
+   "id": "li-4459574078",
+   "dedupe_key": "afacb88596c87646",
+   "title": "Senior Engineer - Water Resources",
+   "company": "Stratus®",
+   "location": "Cincinnati, OH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4459574078",
+   "apply_url": "https://www.linkedin.com/jobs/view/4459574078",
+   "company_url": "https://www.linkedin.com/company/stratusteam",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4406691357",
+   "dedupe_key": "a5b2637b470fffb9",
+   "title": "Civil Engineer - Project Construction Lead",
+   "company": "Ayres Associates",
+   "location": "Green Bay, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Ayres Associates",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4406691357",
+   "apply_url": "https://www.linkedin.com/jobs/view/4406691357",
+   "company_url": "https://www.linkedin.com/company/ayres-associates",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "field engineer construction",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4384274856",
+   "dedupe_key": "be92e8f7b135442f",
+   "title": "Senior Civil Engineer - Ports & Maritime (Houston, Dallas, Austin)",
+   "company": "Burns & McDonnell",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4384274856",
+   "apply_url": "https://www.linkedin.com/jobs/view/4384274856",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "civil engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4427092401",
+   "dedupe_key": "6a2605a8c44f71a7",
+   "title": "Municipal Engineering Project Engineer",
+   "company": "Benesch",
+   "location": "Augusta, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction",
+    "municipal"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4427092401",
+   "apply_url": "https://www.linkedin.com/jobs/view/4427092401",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480119458",
+   "dedupe_key": "c88713e886d90595",
+   "title": "Senior Water/Wastewater Engineer",
+   "company": "Waggoner Engineering",
+   "location": "Huntsville, AL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480119458",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480119458",
+   "company_url": "https://www.linkedin.com/company/waggoner-engineering",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488457405",
+   "dedupe_key": "b3f453c2a38789ba",
+   "title": "Structural Engineer - Cities & Places",
+   "company": "Jacobs",
+   "location": "Boise, ID, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488457405",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488457405",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461658563",
+   "dedupe_key": "e49261f2702780f3",
+   "title": "Assistant Civil Engineer - Environmental Services (Multiple Locations)",
+   "company": "Burns & McDonnell",
+   "location": "Raleigh, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461658563",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461658563",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4253974473",
+   "dedupe_key": "671378cec96f22f9",
+   "title": "Professional Engineer - Land Development - (Sarasota)",
+   "company": "CPH",
+   "location": "Sarasota, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4253974473",
+   "apply_url": "https://www.linkedin.com/jobs/view/4253974473",
+   "company_url": "https://www.linkedin.com/company/cphcorp",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488081542",
+   "dedupe_key": "1393dbcbc88fd028",
+   "title": "Senior Bridge Design Engineer",
+   "company": "EXP",
+   "location": "Tallahassee, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "EXP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488081542",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488081542",
+   "company_url": "https://ca.linkedin.com/company/exp-global-inc",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4246668200",
+   "dedupe_key": "2cb092cad2cf3b21",
+   "title": "Civil Engineer",
+   "company": "The Mannik & Smith Group, Inc.",
+   "location": "Canton, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4246668200",
+   "apply_url": "https://www.linkedin.com/jobs/view/4246668200",
+   "company_url": "https://www.linkedin.com/company/the-mannik-&-smith-group-inc-",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488079560",
+   "dedupe_key": "980a5f7da8ff8aef",
+   "title": "Senior Bridge Design Engineer",
+   "company": "EXP",
+   "location": "Fort Lauderdale, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "EXP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488079560",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488079560",
+   "company_url": "https://ca.linkedin.com/company/exp-global-inc",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4418162961",
+   "dedupe_key": "cc4a0df8a19a3b8f",
+   "title": "Senior Highway Engineer",
+   "company": "H&H",
+   "location": "Hamilton Township, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4418162961",
+   "apply_url": "https://www.linkedin.com/jobs/view/4418162961",
+   "company_url": "https://www.linkedin.com/company/hardestyhanover",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4373763484",
+   "dedupe_key": "f7f3734d59f92a07",
+   "title": "Principal Engineer Lead, Hydrology & Hydraulics - Mining & Dams",
+   "company": "BBA Consultants",
+   "location": "Lakewood, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4373763484",
+   "apply_url": "https://www.linkedin.com/jobs/view/4373763484",
+   "company_url": "https://ca.linkedin.com/company/bba_2",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488704110",
+   "dedupe_key": "e63e9ce387a39fd0",
+   "title": "Transportation Drainage Engineer and Team Leader",
+   "company": "Jacobs",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation",
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488704110",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488704110",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4441335508",
+   "dedupe_key": "4077a2653f844b36",
+   "title": "Field Engineer - TIC Marine and Heavy Civil",
+   "company": "TIC - The Industrial Company",
+   "location": "Savannah, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4441335508",
+   "apply_url": "https://www.linkedin.com/jobs/view/4441335508",
+   "company_url": "https://www.linkedin.com/company/tic-the-industrial-company",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "field engineer construction",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4442688743",
+   "dedupe_key": "01e7b75200fc7c21",
+   "title": "Project Engineer - Water/Wastewater",
+   "company": "Pape-Dawson",
+   "location": "McKinney, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "water",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4442688743",
+   "apply_url": "https://www.linkedin.com/jobs/view/4442688743",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4459981869",
+   "dedupe_key": "97da290a9f22a831",
+   "title": "Engineer in Training, Water Infrastructure",
+   "company": "Lockwood, Andrews & Newnam, Inc. (LAN)",
+   "location": "Fort Worth, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4459981869",
+   "apply_url": "https://www.linkedin.com/jobs/view/4459981869",
+   "company_url": "https://www.linkedin.com/company/lockwood-andrews-&-newnam-inc",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4479302645",
+   "dedupe_key": "184384b7988fb8d7",
+   "title": "Structural Engineer - Transportation Geotechnical and Tunneling",
+   "company": "WSP in the U.S.",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural",
+    "transportation",
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4479302645",
+   "apply_url": "https://www.linkedin.com/jobs/view/4479302645",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "geotechnical engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503375496",
+   "dedupe_key": "ba73185680252c6b",
+   "title": "Senior Structural Engineer",
+   "company": "Samoo Austin Inc",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503375496",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503375496",
+   "company_url": null,
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4441082128",
+   "dedupe_key": "e4c5481040bcf439",
+   "title": "Mid-Level Geotechnical/ Dam Engineer",
+   "company": "Schnabel Engineering",
+   "location": "Clifton Park, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Schnabel Engineering",
+   "firm_category": "geotech_env",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4441082128",
+   "apply_url": "https://www.linkedin.com/jobs/view/4441082128",
+   "company_url": "https://www.linkedin.com/company/schnabel-engineering",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488082198",
+   "dedupe_key": "8143926b758708ea",
+   "title": "Project Engineer II",
+   "company": "Mortenson",
+   "location": "Rayville, LA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488082198",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488082198",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "civil engineer",
+    "field engineer construction",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461323617",
+   "dedupe_key": "68d51b0db3f0f922",
+   "title": "Bridge Inspection Team Leader - Senior Structural Engineer",
+   "company": "WSP in the U.S.",
+   "location": "Glastonbury, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461323617",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461323617",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4427103238",
+   "dedupe_key": "10139e82fbe69062",
+   "title": "Transportation Engineering Leader",
+   "company": "Benesch",
+   "location": "Omaha, NE, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4427103238",
+   "apply_url": "https://www.linkedin.com/jobs/view/4427103238",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480168895",
+   "dedupe_key": "412032985bc4429b",
+   "title": "Structural Engineer",
+   "company": "SOCOTEC US",
+   "location": "Chicago, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480168895",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480168895",
+   "company_url": "https://www.linkedin.com/company/socotec-us",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488075461",
+   "dedupe_key": "4b0f2c96f3bd6f24",
+   "title": "Civil Engineer Intern - Water (Phoenix)",
+   "company": "Black & Veatch",
+   "location": "Phoenix, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Black & Veatch",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488075461",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488075461",
+   "company_url": "https://www.linkedin.com/company/black-and-veatch",
+   "found_by": [
+    "civil engineering intern",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460650468",
+   "dedupe_key": "915fd81e48cda25c",
+   "title": "Summer 2027 Internship - Civil Engineering",
+   "company": "Pape-Dawson",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460650468",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460650468",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "civil engineering intern",
+    "land development engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486389957",
+   "dedupe_key": "79a7e4ac8a9818df",
+   "title": "Civil Engineering Intern- Summer 2027",
+   "company": "WSP in the U.S.",
+   "location": "Tempe, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486389957",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486389957",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "civil engineering intern",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460659086",
+   "dedupe_key": "7d50ef0d1e215e99",
+   "title": "Civil Engineering Intern - Summer 2027",
+   "company": "WSP in the U.S.",
+   "location": "Brentwood, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460659086",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460659086",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4472098104",
+   "dedupe_key": "0b6369ef6a73ef7d",
+   "title": "Structural Engineering Internship",
+   "company": "Benesch",
+   "location": "Franklin, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4472098104",
+   "apply_url": "https://www.linkedin.com/jobs/view/4472098104",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462842844",
+   "dedupe_key": "00df796c298d53a6",
+   "title": "Municipal Engineering Internship",
+   "company": "Benesch",
+   "location": "Marquette, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "municipal"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462842844",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462842844",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "civil engineering intern",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4479152510",
+   "dedupe_key": "601cc1884708eb1a",
+   "title": "Structural Engineer Intern - Summer 2027",
+   "company": "Salas O'Brien",
+   "location": "Chesterfield, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "structural"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4479152510",
+   "apply_url": "https://www.linkedin.com/jobs/view/4479152510",
+   "company_url": "https://www.linkedin.com/company/salasobrien",
+   "found_by": [
+    "bridge engineer",
+    "civil engineering intern",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4477320999",
+   "dedupe_key": "79d91f1082634afa",
+   "title": "Traffic Engineering Intern - Summer 2027",
+   "company": "STV",
+   "location": "Charlotte, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4477320999",
+   "apply_url": "https://www.linkedin.com/jobs/view/4477320999",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480317744",
+   "dedupe_key": "c8b255f67e5e7a72",
+   "title": "Water Engineering Intern – Summer 2027",
+   "company": "Jacobs",
+   "location": "Tampa, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "water"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480317744",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480317744",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4449891150",
+   "dedupe_key": "e088a184481db4a6",
+   "title": "Heavy Civil Infrastructure Summer 2027 Internship",
+   "company": "Skanska",
+   "location": "Alexandria, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "contractor",
+   "target_firm": "Skanska",
+   "firm_category": "contractor",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4449891150",
+   "apply_url": "https://www.linkedin.com/jobs/view/4449891150",
+   "company_url": "https://se.linkedin.com/company/skanska",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460223828",
+   "dedupe_key": "c82812f26ef91773",
+   "title": "Civil Design Intern - Kiewit Power Engineering (Summer 2027)",
+   "company": "Kiewit",
+   "location": "Lenexa, KS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460223828",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460223828",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461995030",
+   "dedupe_key": "71b090a3a8fc6ae7",
+   "title": "Project Engineer Intern",
+   "company": "Swinerton",
+   "location": "San Francisco, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Swinerton",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461995030",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461995030",
+   "company_url": "https://www.linkedin.com/company/swinerton",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4450842087",
+   "dedupe_key": "34f6b0c751573cf6",
+   "title": "Geotechnical Summer 2027 Internship",
+   "company": "Skanska",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "contractor",
+   "target_firm": "Skanska",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4450842087",
+   "apply_url": "https://www.linkedin.com/jobs/view/4450842087",
+   "company_url": "https://se.linkedin.com/company/skanska",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462439376",
+   "dedupe_key": "7243f5668da03959",
+   "title": "Internship - Land Development",
+   "company": "Fuss & O'Neill",
+   "location": "Hartford, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462439376",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462439376",
+   "company_url": "https://www.linkedin.com/company/fuss-&-o'neill",
+   "found_by": [
+    "civil engineering intern",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4459556458",
+   "dedupe_key": "6c197ce00bf0595e",
+   "title": "2027 Civil Engineering & Construction Materials Testing 6-month Co-op (Lenexa)",
+   "company": "Braun Intertec Corporation",
+   "location": "Kansas City, KS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4459556458",
+   "apply_url": "https://www.linkedin.com/jobs/view/4459556458",
+   "company_url": "https://www.linkedin.com/company/braun-intertec-corporation",
+   "found_by": [
+    "bridge engineer",
+    "civil engineering intern",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4452666039",
+   "dedupe_key": "6ed4a26cdca9a5ba",
+   "title": "Roadway Engineer Intern",
+   "company": "Patel, Greene & Associates, LLC (PGA)",
+   "location": "North Port-Sarasota Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4452666039",
+   "apply_url": "https://www.linkedin.com/jobs/view/4452666039",
+   "company_url": "https://www.linkedin.com/company/patelgreene",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461659524",
+   "dedupe_key": "840557a07d65eb2d",
+   "title": "Project Controls Intern - Construction (Houston)",
+   "company": "Burns & McDonnell",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461659524",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461659524",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461654643",
+   "dedupe_key": "eae13b2904a829d4",
+   "title": "Project Management Intern - Construction (Minneapolis)",
+   "company": "Burns & McDonnell",
+   "location": "Minneapolis, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461654643",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461654643",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462449222",
+   "dedupe_key": "692f60ab84cb6396",
+   "title": "Land Survey Intern - 2027",
+   "company": "KPFF Consulting Engineers",
+   "location": "Portland, OR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "KPFF",
+   "firm_category": "structural",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462449222",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462449222",
+   "company_url": "https://www.linkedin.com/company/kpff-consulting-engineers",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462438416",
+   "dedupe_key": "3580d2f714b715ed",
+   "title": "Construction Management Intern – Summer 2027",
+   "company": "Jacobs",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "construction"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462438416",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462438416",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4442918417",
+   "dedupe_key": "656f38c0101f69c0",
+   "title": "Senior Structural Engineer - Equipment Engineering",
+   "company": "Kiewit",
+   "location": "The Woodlands, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4442918417",
+   "apply_url": "https://www.linkedin.com/jobs/view/4442918417",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4302093735",
+   "dedupe_key": "d3525929e4a4cdb3",
+   "title": "Lead Structural Engineer - Ports & Maritime",
+   "company": "Jacobs",
+   "location": "Richmond, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4302093735",
+   "apply_url": "https://www.linkedin.com/jobs/view/4302093735",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4454931189",
+   "dedupe_key": "91c624889920e854",
+   "title": "Structural Engineer",
+   "company": "Liberty Personnel Services, Inc.",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4454931189",
+   "apply_url": "https://www.linkedin.com/jobs/view/4454931189",
+   "company_url": "https://www.linkedin.com/company/liberty-personnel-services-inc",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480173537",
+   "dedupe_key": "140e34a09f8916ef",
+   "title": "Structural Engineer",
+   "company": "SOCOTEC US",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480173537",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480173537",
+   "company_url": "https://www.linkedin.com/company/socotec-us",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480303803",
+   "dedupe_key": "dfdc29928bc3ac70",
+   "title": "Senior Mechanical Engineer - Structural Engineer",
+   "company": "Raytheon",
+   "location": "Tucson, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480303803",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480303803",
+   "company_url": "https://www.linkedin.com/company/raytheon",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4471445117",
+   "dedupe_key": "077e75f577ef3c21",
+   "title": "Mechanical Engineer II – Structural Engineer",
+   "company": "Raytheon",
+   "location": "Huntsville, AL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4471445117",
+   "apply_url": "https://www.linkedin.com/jobs/view/4471445117",
+   "company_url": "https://www.linkedin.com/company/raytheon",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461646760",
+   "dedupe_key": "76798a7cebb46f57",
+   "title": "Assistant Structural Engineer - Consumer & Life Solutions (Minneapolis)",
+   "company": "Burns & McDonnell",
+   "location": "Minneapolis, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461646760",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461646760",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Magnusson Klemencic Associates",
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460995475",
+   "dedupe_key": "25a4f9a69f55b977",
+   "title": "Assistant Structural Engineer -  Power (Kansas City)",
+   "company": "Burns & McDonnell",
+   "location": "Kansas City, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460995475",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460995475",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Magnusson Klemencic Associates",
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486926866",
+   "dedupe_key": "16919f0c2f12e5f2",
+   "title": "Sr. Structural Designer - Power Engineering",
+   "company": "Kiewit",
+   "location": "Detroit, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486926866",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486926866",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4496019572",
+   "dedupe_key": "c38f16b80057f522",
+   "title": "Structural Dynamics Engineer",
+   "company": "Amentum",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4496019572",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496019572",
+   "company_url": "https://www.linkedin.com/company/amentumcorp",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4415736782",
+   "dedupe_key": "8d79bf6ced754fb8",
+   "title": "Forensic Structural Engineer II, St. Louis",
+   "company": "Salas O'Brien",
+   "location": "Missouri, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4415736782",
+   "apply_url": "https://www.linkedin.com/jobs/view/4415736782",
+   "company_url": "https://www.linkedin.com/company/salasobrien",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460632234",
+   "dedupe_key": "8861a7da46eb0431",
+   "title": "Rail Bridge Construction Manager (Chicago)",
+   "company": "Hatch",
+   "location": "Chicago, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460632234",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460632234",
+   "company_url": "https://ca.linkedin.com/company/hatch",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4443581842",
+   "dedupe_key": "ef4a9702a620bcc2",
+   "title": "Roadway Project Engineer/Task Manager",
+   "company": "Jacobs",
+   "location": "Appleton, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4443581842",
+   "apply_url": "https://www.linkedin.com/jobs/view/4443581842",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480582280",
+   "dedupe_key": "60047e85b038b779",
+   "title": "Traffic Highway Safety Engineer/Deputy Project Manager",
+   "company": "Jacobs",
+   "location": "Columbus, OH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480582280",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480582280",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4422719276",
+   "dedupe_key": "f7e5f81f62443ec9",
+   "title": "Senior Highway-Roadway Project Manager",
+   "company": "STV",
+   "location": "Tulsa, OK, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4422719276",
+   "apply_url": "https://www.linkedin.com/jobs/view/4422719276",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "bridge engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4415675055",
+   "dedupe_key": "7d4bd0562d938c4e",
+   "title": "Senior Technical Manager, Traffic Engineering",
+   "company": "WSP in the U.S.",
+   "location": "Lawrenceville, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4415675055",
+   "apply_url": "https://www.linkedin.com/jobs/view/4415675055",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502592608",
+   "dedupe_key": "37ece038e25c723a",
+   "title": "Traffic Engineering Manager",
+   "company": "City of Pasco",
+   "location": "Pasco, WA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502592608",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502592608",
+   "company_url": "https://www.linkedin.com/company/city-of-pasco",
+   "found_by": [
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4427110012",
+   "dedupe_key": "e7a245f1d0c10be4",
+   "title": "Transportation Project Manager (Civil)",
+   "company": "Benesch",
+   "location": "Greater Boston",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4427110012",
+   "apply_url": "https://www.linkedin.com/jobs/view/4427110012",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "bridge engineer",
+    "land development engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460652396",
+   "dedupe_key": "f66fbc11d18a841b",
+   "title": "Summer 2027 Internship - Civil Engineering",
+   "company": "Pape-Dawson",
+   "location": "San Antonio, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460652396",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460652396",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480559016",
+   "dedupe_key": "d3f61de23be1972e",
+   "title": "Principal Geotechnical Engineer",
+   "company": "Terraphase Engineering Inc.",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480559016",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480559016",
+   "company_url": "https://www.linkedin.com/company/terraphase-engineering-inc-",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461657625",
+   "dedupe_key": "5817da2ee9b6ad24",
+   "title": "Assistant Geotechnical Engineer (Phoenix)",
+   "company": "Burns & McDonnell",
+   "location": "Phoenix, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461657625",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461657625",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4469360527",
+   "dedupe_key": "5ac42201037fa7ff",
+   "title": "Geotechnical Project Engineer",
+   "company": "Stratus®",
+   "location": "Poughkeepsie, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "geotechnical",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4469360527",
+   "apply_url": "https://www.linkedin.com/jobs/view/4469360527",
+   "company_url": "https://www.linkedin.com/company/stratusteam",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4479156009",
+   "dedupe_key": "25bb3bd44a8c9d1f",
+   "title": "Cortez - Senior Hydrologist/Hydrogeologist",
+   "company": "Nevada Gold Mines",
+   "location": "Elko, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4479156009",
+   "apply_url": "https://www.linkedin.com/jobs/view/4479156009",
+   "company_url": "https://www.linkedin.com/company/nevadagoldmines",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4371283220",
+   "dedupe_key": "7763af4079d611b8",
+   "title": "Construction Superintendent - Geotechnical",
+   "company": "Beaver Excavating Company",
+   "location": "Canton, OH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4371283220",
+   "apply_url": "https://www.linkedin.com/jobs/view/4371283220",
+   "company_url": "https://www.linkedin.com/company/the-beaver-excavating-co-",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461670186",
+   "dedupe_key": "c86c6fb0e81c5249",
+   "title": "Assistant Civil Engineer - Environmental Services (Multiple Locations)",
+   "company": "Burns & McDonnell",
+   "location": "Roanoke, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461670186",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461670186",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "civil designer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4264618633",
+   "dedupe_key": "057cffad81433014",
+   "title": "Land Development Project Manager: 4888",
+   "company": "Halff",
+   "location": "Duluth, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Halff",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4264618633",
+   "apply_url": "https://www.linkedin.com/jobs/view/4264618633",
+   "company_url": "https://www.linkedin.com/company/halff",
+   "found_by": [
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503376470",
+   "dedupe_key": "2fb286119e0fb57b",
+   "title": "Junior Civil Engineer",
+   "company": "Dutchess County Government",
+   "location": "New York City Metropolitan Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503376470",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503376470",
+   "company_url": "https://www.linkedin.com/company/dutchess-county-government",
+   "found_by": [
+    "civil designer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487342586",
+   "dedupe_key": "17fb660b95533846",
+   "title": "Project Manager- Water Resources",
+   "company": "RICK",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487342586",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487342586",
+   "company_url": "https://www.linkedin.com/company/rick-engineering-company",
+   "found_by": [
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488070877",
+   "dedupe_key": "44bfbea304fce193",
+   "title": "Senior Bridge Design Engineer",
+   "company": "EXP",
+   "location": "Coral Gables, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "EXP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488070877",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488070877",
+   "company_url": "https://ca.linkedin.com/company/exp-global-inc",
+   "found_by": [
+    "bridge engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4375094774",
+   "dedupe_key": "19251ed0736df5b8",
+   "title": "Senior Alternative Delivery Manager (Highway/Bridge) (FL)",
+   "company": "Jacobs",
+   "location": "Fort Lauderdale, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4375094774",
+   "apply_url": "https://www.linkedin.com/jobs/view/4375094774",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "bridge engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4436114529",
+   "dedupe_key": "02524f0954668cd1",
+   "title": "Senior Alternative Delivery Manager (Highway/Bridge) (Carolinas)",
+   "company": "Jacobs",
+   "location": "Raleigh, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4436114529",
+   "apply_url": "https://www.linkedin.com/jobs/view/4436114529",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "bridge engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487364233",
+   "dedupe_key": "bcafd718478dcc1c",
+   "title": "Staff Civil Designer - Oil, Gas & Chemical (Houston)",
+   "company": "Burns & McDonnell",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487364233",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487364233",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "civil designer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488057188",
+   "dedupe_key": "2d90c7d0756b0ddf",
+   "title": "Senior Transportation Designer (OpenRoads Designer / MicroStation)",
+   "company": "Jacobs",
+   "location": "Bellevue, WA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488057188",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488057188",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "civil designer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486925947",
+   "dedupe_key": "053d847e114d5839",
+   "title": "Mid-Level Structural Designer - Power Engineering",
+   "company": "Kiewit",
+   "location": "Detroit, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486925947",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486925947",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "civil designer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460961020",
+   "dedupe_key": "a3b3b07b5312dcd8",
+   "title": "Kiewit Building Group - Field Engineer (Entry-Level)",
+   "company": "Kiewit",
+   "location": "Abilene, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460961020",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460961020",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460947118",
+   "dedupe_key": "263a9f91f3042ba3",
+   "title": "Kiewit Building Group - Field Engineer (Entry-Level)",
+   "company": "Kiewit",
+   "location": "Omaha, NE, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460947118",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460947118",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4449893143",
+   "dedupe_key": "2bbf6bccca72bf6e",
+   "title": "New Grad Field Engineer I (Heavy Civil Construction)",
+   "company": "Skanska",
+   "location": "District of Columbia, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Skanska",
+   "firm_category": "contractor",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4449893143",
+   "apply_url": "https://www.linkedin.com/jobs/view/4449893143",
+   "company_url": "https://se.linkedin.com/company/skanska",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4440180555",
+   "dedupe_key": "5875bd95ef7555b0",
+   "title": "Field Engineer",
+   "company": "Skanska",
+   "location": "Atlanta, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Skanska",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4440180555",
+   "apply_url": "https://www.linkedin.com/jobs/view/4440180555",
+   "company_url": "https://se.linkedin.com/company/skanska",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4442210998",
+   "dedupe_key": "0d27d1b82483c197",
+   "title": "Senior Inspector",
+   "company": "WSP in the U.S.",
+   "location": "Chelmsford, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4442210998",
+   "apply_url": "https://www.linkedin.com/jobs/view/4442210998",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487367175",
+   "dedupe_key": "b47c861f13c3eef0",
+   "title": "Field Engineering Technologist",
+   "company": "WSP in the U.S.",
+   "location": "Boise, ID, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487367175",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487367175",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4469764342",
+   "dedupe_key": "6bd04d0102c86ed3",
+   "title": "Electrical or Mechanical Inspector",
+   "company": "STV",
+   "location": "Hartford, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4469764342",
+   "apply_url": "https://www.linkedin.com/jobs/view/4469764342",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4469763393",
+   "dedupe_key": "43db0af500f5d421",
+   "title": "Senior Resident Engineer / Construction Manager",
+   "company": "STV",
+   "location": "Chicago, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T17:02:08Z",
+   "last_seen": "2026-12-19T17:02:08Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4469763393",
+   "apply_url": "https://www.linkedin.com/jobs/view/4469763393",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-cb4ace67cc8b1111",
    "dedupe_key": "502ebc5aafde6b32",
@@ -1353,7 +4200,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
@@ -1361,6 +4208,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4415720027",
    "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
    "found_by": [
+    "Magnusson Klemencic Associates",
     "structural engineer"
    ],
    "description_snippet": null
@@ -2465,7 +5313,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
@@ -2473,7 +5321,9 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4459555451",
    "company_url": "https://www.linkedin.com/company/braun-intertec-corporation",
    "found_by": [
-    "geotechnical engineer"
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer"
    ],
    "description_snippet": null
   },
@@ -3173,7 +6023,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
@@ -4233,7 +7083,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
@@ -4241,7 +7091,9 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4470987714",
    "company_url": "https://www.linkedin.com/company/kpff-consulting-engineers",
    "found_by": [
-    "civil engineering intern"
+    "civil engineering intern",
+    "geotechnical engineer",
+    "traffic engineer"
    ],
    "description_snippet": null
   },
@@ -20910,7 +23762,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-18T20:33:10Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
@@ -20918,6 +23770,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502988188",
    "company_url": "https://www.linkedin.com/company/tic-the-industrial-company",
    "found_by": [
+    "DCI Engineers",
     "bridge engineer",
     "construction engineer",
     "engineer in training civil"
@@ -21660,7 +24513,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
@@ -21692,7 +24545,7 @@
    "salary": "$35–$42/hr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "indeed"
    ],
@@ -100550,11 +103403,11 @@
    "employer_type": "consulting_firm",
    "target_firm": "AECOM",
    "firm_category": "design",
-   "relevance": 10,
+   "relevance": 9,
    "salary": "$78k–$110k/yr",
    "date_posted": "2026-12-14",
    "first_seen": "2026-12-14T17:24:06Z",
-   "last_seen": "2026-12-17T16:02:04Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -100564,6 +103417,7 @@
    "company_url": "https://www.linkedin.com/company/aecom",
    "found_by": [
     "AECOM",
+    "DCI Engineers",
     "civil designer",
     "civil engineer",
     "engineer in training civil",
@@ -127122,7 +129976,7 @@
    "salary": null,
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-12T02:49:58Z",
-   "last_seen": "2026-12-12T02:49:58Z",
+   "last_seen": "2026-12-19T17:02:08Z",
    "sources": [
     "linkedin"
    ],
