@@ -1,497 +1,125 @@
 {
- "generated_at": "2026-12-19T00:29:21Z",
- "count": 84,
+ "generated_at": "2026-12-19T06:11:20Z",
+ "count": 65,
  "jobs": [
   {
-   "id": "in-6e085e616d61220e",
-   "dedupe_key": "e7b9e82674d3ce49",
-   "title": "Civil Design Engineer - Renewable Energy",
-   "company": "McCarthy Building",
-   "location": "Las Vegas, NV, USA",
+   "id": "in-89609f3cc83a9986",
+   "dedupe_key": "52ec15517f4b3280",
+   "title": "Project Manager",
+   "company": "Westwood Professional Services",
+   "location": "Scottsdale, AZ, USA",
    "is_remote": false,
    "job_type": "fulltime",
-   "level": "unspecified",
+   "level": "senior",
    "disciplines": [
-    "general_civil"
+    "land_development"
    ],
    "season": null,
-   "employer_type": "contractor",
-   "target_firm": "McCarthy Building Companies",
-   "firm_category": "contractor",
-   "relevance": 9,
+   "employer_type": "consulting_firm",
+   "target_firm": "Westwood Professional Services",
+   "firm_category": "design",
+   "relevance": 5,
    "salary": null,
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "indeed",
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=89609f3cc83a9986",
+   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745043/Westwood-Professional-Services-Inc/Project-Manager?source=Indeed_Feed",
+   "company_url": "https://westwoodps.com",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer"
+   ],
+   "description_snippet": "Description: Project Manager - Land Development Westwood Professional Services, Inc. Westwood Professional Services, Inc. is seeking an ambitious and talented professional to join our team in Scottsdale, Arizona as a Project Manager. This is an opportunity to join Westwood’s highly experienced and dynamic team dedicated to providing high-level professional services to our clients. Our ideal candidate will have 8+ years of civil engineering design and project management experience supporting design projects. This position is responsible for complex engineering design tasks as well as marketing,"
+  },
+  {
+   "id": "li-4504312401",
+   "dedupe_key": "b7ca484ab8490c2e",
+   "title": "Senior Water Resources Engineer",
+   "company": "Stanley Consultants",
+   "location": "Minneapolis, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.indeed.com/viewjob?jk=6e085e616d61220e",
-   "apply_url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oW5fBfwB&loc=Cn5oVfwv&s=Indeed",
-   "company_url": "http://www.mccarthy.com",
+   "job_url": "https://www.linkedin.com/jobs/view/4504312401",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504312401",
+   "company_url": "https://www.linkedin.com/company/stanleyconsultants",
    "found_by": [
-    "civil designer",
-    "civil engineer"
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
-   "description_snippet": "POSITION SUMMARY McCarthy is seeking a qualified applicant to fill a full-time Civil Design Engineer position within our Renewable Energy group. A successful Civil Design Engineer will create site plans and exhibits using AutoCAD Civil 3D to support the project team. The preferred applicant will have a strong work ethic and a desire to learn and grow in their career. RESPONSIBILITIES Create conceptual site plans and supporting documents using Civil 3D Produce preliminary engineering documents and related material for estimating purposes. Ensure proper dimensions of components and equipment thr"
+   "description_snippet": null
   },
   {
-   "id": "in-1adf9cbe9acd6eca",
-   "dedupe_key": "0b43d97b5de881e6",
-   "title": "Junior Civil Engineer",
-   "company": "County of Dutchess",
-   "location": "Poughkeepsie, NY, USA",
+   "id": "li-4504316190",
+   "dedupe_key": "b3e5de6886e7edbf",
+   "title": "Senior Water Resources Engineer",
+   "company": "Stanley Consultants",
+   "location": "Muscatine, IA, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "entry",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": "$79k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=1adf9cbe9acd6eca",
-   "apply_url": "https://dutchess-portal.mycivilservice.com/main/show_announcement/1640",
-   "company_url": "https://www.indeed.com/cmp/County-of-Dutchess",
-   "found_by": [
-    "bridge engineer",
-    "civil engineer",
-    "engineer in training civil",
-    "field engineer construction"
-   ],
-   "description_snippet": "Dutchess County Department of Public Works – Engineering 2027 Salary: $78,854 This is a provisional position pending a future civil service examination. This is an entry level position in the professional civil engineering series that culminates in titles requiring licensure as a Professional Engineer. Incumbents perform a wide variety of tasks, creatively applying established engineering methods and theories, in areas including highway design, drainage system design, simple bridge design, surveying, computations of quantities and right of way easements. The work is typically performed as part"
-  },
-  {
-   "id": "in-1498d745c885ed24",
-   "dedupe_key": "b06d124dc111d72b",
-   "title": "Civil Engineer I - Berkshire County",
-   "company": "Commonwealth of Massachusetts",
-   "location": "Lenox, MA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "entry",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": "$77k–$107k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=1498d745c885ed24",
-   "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600081N&tz=GMT-06%3A00&tzname=America%2FChicago",
-   "company_url": "https://www.mass.gov/",
-   "found_by": [
-    "bridge engineer",
-    "civil engineer",
-    "field engineer construction",
-    "traffic engineer"
-   ],
-   "description_snippet": "Position Summar y Do you want to use your engineering skills to make a difference in the Commonwealth? Civil, mechanical and environmental engineers who have a passion for transportation are needed for numerous entry level positions throughout the organization. At MassDOT we have positions that require candidates to be on construction sites and others that are in an office setting. Our entry level Civil Engineers perform a variety of tasks including preparing and/or reviewing plans, specifications, and cost estimates for MassDOT projects; preparing and/or reviewing reports, studies and analyzi"
-  },
-  {
-   "id": "in-01a1706f2eb0dd85",
-   "dedupe_key": "e45e6f7c57cfbb75",
-   "title": "Assistant to the District Movable Bridge Engineer (Civil Engineer I)",
-   "company": "Commonwealth of Massachusetts",
-   "location": "Taunton, MA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "entry",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 10,
-   "salary": "$77k–$107k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=01a1706f2eb0dd85",
-   "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008IP&tz=GMT-06%3A00&tzname=America%2FChicago",
-   "company_url": "https://www.mass.gov/",
-   "found_by": [
-    "bridge engineer",
-    "civil engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": "Position Summary Incumbents of positions in this series inspect the construction of highways, buildings, bridges, dams, water or sewage systems, tunnels, and waterways for conformance with plans and specifications; conduct tests on construction materials; survey construction sites; maintain records of construction operations; and perform related work as required. The basic purpose of this work is to oversee the construction practices used on various sites, and to enforce compliance with plans, specifications and all applicable laws, rules, regulations, policies, and procedures. Duties and Resp"
-  },
-  {
-   "id": "in-1556743fadb5d5ab",
-   "dedupe_key": "ed045b8333e17c27",
-   "title": "Civil Engineer I - Permits (Civil Engineer I)",
-   "company": "Commonwealth of Massachusetts",
-   "location": "Taunton, MA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "entry",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": "$77k–$107k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=1556743fadb5d5ab",
-   "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008HV&tz=GMT-06%3A00&tzname=America%2FChicago",
-   "company_url": "https://www.mass.gov/",
-   "found_by": [
-    "civil engineer"
-   ],
-   "description_snippet": "Position Summary Do you want to use your engineering skills to make a difference in the Commonwealth? Civil, mechanical and environmental engineers who have a passion for transportation are needed for numerous entry level positions throughout the organization. Our entry level Civil Engineers perform a variety of tasks including preparing and/or reviewing plans, specifications, and cost estimates for MassDOT projects; preparing and/or reviewing reports, studies and analyzing data; performing calculations relating to engineering problems; and performing engineering surveys. Duties and Responsibi"
-  },
-  {
-   "id": "in-ebf4eb22a445995b",
-   "dedupe_key": "5621086fb3a62667",
-   "title": "Civil Engineer II - Construction or Maintenance",
-   "company": "Commonwealth of Massachusetts",
-   "location": "Northampton, MA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 9,
-   "salary": "$86k–$121k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=ebf4eb22a445995b",
-   "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007QV&tz=GMT-06%3A00&tzname=America%2FChicago",
-   "company_url": "https://www.mass.gov/",
-   "found_by": [
-    "bridge engineer",
-    "civil engineer",
-    "construction engineer",
-    "engineer in training civil",
-    "field engineer construction",
-    "traffic engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": "Position Summary – Construction Perform all functions of Assistant to Resident Engineer on contracts with scopes of work that includes activities such as interstate resurfacing, roadway reconstruction, bridge rehabilitation, and bridge replacement. Perform all functions of Resident Engineer on contracts with scopes of work that includes activities such as rural roadway reconstruction, complex traffic signal betterment, and intersection reconstruction. Inspect or monitor inspection by subordinate personnel of construction operations to ensure conformance to contract provisions, contract plans, "
-  },
-  {
-   "id": "in-51823b50be82db79",
-   "dedupe_key": "2ccedc1485fd6077",
-   "title": "Construction Area/Resident Engineer (Civil Engineer IV)",
-   "company": "Commonwealth of Massachusetts",
-   "location": "Boston, MA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
    "level": "senior",
    "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 10,
-   "salary": "$103k–$146k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=51823b50be82db79",
-   "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008J1&tz=GMT-06%3A00&tzname=America%2FChicago",
-   "company_url": "https://www.mass.gov/",
-   "found_by": [
-    "bridge engineer",
-    "civil engineer",
-    "construction engineer",
-    "engineer in training civil",
-    "field engineer construction",
-    "traffic engineer"
-   ],
-   "description_snippet": "Position Summary Incumbents of positions in this series prepare or review plans, designs, specifications and cost estimates for engineering projects; prepare and/or review reports, studies and analytical data; perform calculations relating to engineering problems; perform engineering surveys; inspect construction and/or maintenance work; and perform related work as required. The basic purpose of this work is to perform professional engineering duties in such areas as highways, bridges, buildings and facilities all in accordance with sound engineering principles, applicable laws, regulations an"
-  },
-  {
-   "id": "in-2cf5950404afb7fd",
-   "dedupe_key": "3b920e3501c5db21",
-   "title": "Senior Civil Engineer- Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "Omaha, NE, USA",
-   "is_remote": true,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
-   "relevance": 10,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=2cf5950404afb7fd",
-   "apply_url": "https://grnh.se/2seidq2k8us",
-   "company_url": "https://www.indeed.com/cmp/Olsson",
-   "found_by": [
-    "civil engineer"
-   ],
-   "description_snippet": "Company Description ----------------------- We are Olsson. We engineer and design solutions that improve the world around us. As a company, we promise to always be responsive, transparent, and focused on results – for our people, our clients, and our company. We're a people-centric firm, so it's no surprise our greatest asset is our people. The impact this creates is an environment that encourages our people to grow and be creative with their talents. This approach builds a culture that is uniquely Olsson. It allows us to grow our people as we grow our business. This, in turn, creates a lastin"
-  },
-  {
-   "id": "in-398b58302395ce41",
-   "dedupe_key": "aed1e9d6039b9b80",
-   "title": "Senior Structural Engineer",
-   "company": "McGinnis & Associates Consulting Engineering",
-   "location": "St. Louis, MO, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "structural"
+    "water"
    ],
    "season": null,
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 9,
-   "salary": "$90k–$120k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=398b58302395ce41",
-   "apply_url": "https://www.indeed.com/viewjob?jk=398b58302395ce41",
-   "company_url": "https://www.indeed.com/cmp/Mcginnis-&-Associates-Consulting-Engineering",
-   "found_by": [
-    "civil engineer",
-    "structural engineer"
-   ],
-   "description_snippet": "About Us McGinnis & Associates has been a St. Louis structural engineering firm since 1983. We're a small team that's growing, and we serve industrial and manufacturing clients, steel fabricators, contractors, and more and more architects on commercial work. We're adding an experienced, licensed engineer who wants real responsibility, close work with the team, and a voice in where the firm goes next. The Role You'll take projects from first sketches through sealed documents. Our engineers don't sit behind a wall of approvals. You'll talk directly with clients, make engineering decisions, and s"
-  },
-  {
-   "id": "in-1dc87b842253884e",
-   "dedupe_key": "ad620e4e80a44fdc",
-   "title": "Project Structural Engineer - Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "Omaha, NE, USA",
-   "is_remote": true,
-   "job_type": "fulltime",
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
-   "relevance": 12,
+   "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "indeed"
+    "linkedin"
    ],
-   "job_url": "https://www.indeed.com/viewjob?jk=1dc87b842253884e",
-   "apply_url": "https://grnh.se/qm8r64xq8us",
-   "company_url": "https://www.indeed.com/cmp/Olsson",
+   "job_url": "https://www.linkedin.com/jobs/view/4504316190",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504316190",
+   "company_url": "https://www.linkedin.com/company/stanleyconsultants",
    "found_by": [
     "civil engineer",
-    "engineer in training civil",
-    "structural engineer"
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
-   "description_snippet": "Company Description ----------------------- We are Olsson. We engineer and design solutions that improve the world around us. As a company, we promise to always be responsive, transparent, and focused on results – for our people, our clients, and our company. We're a people-centric firm, so it's no surprise our greatest asset is our people. The impact this creates is an environment that encourages our people to grow and be creative with their talents. This approach builds a culture that is uniquely Olsson. It allows us to grow our people as we grow our business. This, in turn, creates a lastin"
+   "description_snippet": null
   },
   {
-   "id": "in-f6cdeb93eed03252",
-   "dedupe_key": "dbc94d89b0d49454",
-   "title": "SIMON | Bridge Project Manager",
-   "company": "Simon",
-   "location": "North Platte, NE, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 9,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=f6cdeb93eed03252",
-   "apply_url": "https://colas.jobs.hr.cloud.sap/job/NORTH-PLATTE-SIMON-Bridge-Project-Manager-NE-69103/1380631157/?feedId=416957&utm_source=Indeed&utm_campaign=Colas_Indeed",
-   "company_url": "https://simonteam.com/",
-   "found_by": [
-    "bridge engineer",
-    "civil engineer",
-    "engineer in training civil"
-   ],
-   "description_snippet": "Simon is a subsidiary of Colas USA with operations throughout Colorado, Nebraska, South Dakota, and Wyoming. We specialize in aggregate, asphalt, and ready-mix concrete materials production, with expert teams providing high-quality asphalt paving, concrete, bridge, and utility construction services. Through strong local ties backed by global resources, we focus on quality and value to deliver the best products and services for our clients. What we do is bigger than construction – it is about connecting communities, building new roads to the future, and keeping the spirit of the pioneers alive "
-  },
-  {
-   "id": "in-1de2387b852e6314",
-   "dedupe_key": "9a6daa4e129c3c3c",
-   "title": "Construction Technology Project Manager I",
-   "company": "Granite Construction",
-   "location": "Nampa, ID, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Granite Construction",
-   "firm_category": "contractor",
-   "relevance": 7,
-   "salary": "$96k–$159k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=1de2387b852e6314",
-   "apply_url": "https://granite.wd1.myworkdayjobs.com/careers/job/Kennewick-Washington/Construction-Technology-Project-Manager-I_R0000008616",
-   "company_url": "https://www.graniteconstruction.com/",
-   "found_by": [
-    "Granite Construction",
-    "civil engineer"
-   ],
-   "description_snippet": "Building a career at Granite may be the most valuable thing you could do... Find your dream job today, and be part of something great. Our most powerful partnership is the one we have with our employees. Our people are our most valued asset and the foundation of Granite’s century-old success. We’re building more than infrastructure; we are building your future. General Summary This position is responsible for planning, implementing, and managing regional and group new construction and construction material technology, to ensure integration of engineering technology is leveraged throughout the "
-  },
-  {
-   "id": "li-4504162910",
-   "dedupe_key": "8d7a59d3754e245a",
-   "title": "Senior Engineer - Transportation & Public Works (Civil Service)",
-   "company": "City of Dallas",
+   "id": "li-4503336292",
+   "dedupe_key": "ec42aa00638fa04c",
+   "title": "Civil Engineer V / Project Manager - Public Works",
+   "company": "Ardurra",
    "location": "Dallas, TX, USA",
    "is_remote": false,
    "job_type": null,
    "level": "senior",
    "disciplines": [
-    "transportation",
     "municipal"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 9,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504162910",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504162910",
-   "company_url": "https://www.linkedin.com/company/city-of-dallas",
-   "found_by": [
-    "civil engineer",
-    "transportation engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504192478",
-   "dedupe_key": "2727df676a545c5b",
-   "title": "Senior Water Project Engineer",
-   "company": "Mott MacDonald",
-   "location": "New Orleans, LA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "water",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Mott MacDonald",
-   "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504192478",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504192478",
-   "company_url": "https://uk.linkedin.com/company/mott-macdonald",
-   "found_by": [
-    "civil engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4491025138",
-   "dedupe_key": "ceeb8b31bf6a079d",
-   "title": "Engineer - TrusSteel (Civil/Structural)",
-   "company": "Alpine, an ITW Company",
-   "location": "Arkansas, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
    ],
    "season": null,
    "employer_type": "other",
@@ -500,295 +128,60 @@
    "relevance": 8,
    "salary": null,
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4491025138",
-   "apply_url": "https://www.linkedin.com/jobs/view/4491025138",
-   "company_url": "https://www.linkedin.com/company/alpineitw",
+   "job_url": "https://www.linkedin.com/jobs/view/4503336292",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503336292",
+   "company_url": "https://www.linkedin.com/company/ardurra",
    "found_by": [
     "civil engineer",
-    "engineer in training civil",
-    "structural engineer"
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4502575565",
-   "dedupe_key": "9d4b18d318c001b2",
-   "title": "Project Manager / Civil Engineer (Tucson, AZ)",
-   "company": "Ardurra",
-   "location": "Tucson, AZ, USA",
+   "id": "li-4503326756",
+   "dedupe_key": "72509ea4334c51f3",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "Sheboygan, WI, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "senior",
+   "level": "unspecified",
    "disciplines": [
-    "general_civil"
+    "construction"
    ],
    "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "SEH",
+   "firm_category": "design",
    "relevance": 6,
    "salary": null,
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502575565",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502575565",
-   "company_url": "https://www.linkedin.com/company/ardurra",
+   "job_url": "https://www.linkedin.com/jobs/view/4503326756",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503326756",
+   "company_url": "https://www.linkedin.com/company/seh",
    "found_by": [
     "civil engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4503310468",
-   "dedupe_key": "9b70ed0169e3000d",
-   "title": "Civil Project Engineer P.E.",
-   "company": "Crafton Tull",
-   "location": "Hot Springs, AR, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503310468",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503310468",
-   "company_url": "https://www.linkedin.com/company/crafton-tull",
-   "found_by": [
-    "civil engineer",
-    "transportation engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502991969",
-   "dedupe_key": "d0d2c256e52a712b",
-   "title": "Entry Level Civil Engineer- Municipal (May 2027 Graduate)",
-   "company": "French & Parrello Associates",
-   "location": "Wall Township, NJ, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "entry",
-   "disciplines": [
-    "municipal"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502991969",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502991969",
-   "company_url": "https://www.linkedin.com/company/fpaengineers",
-   "found_by": [
-    "civil engineer",
-    "engineer in training civil",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502994887",
-   "dedupe_key": "29831f6c3d1fda28",
-   "title": "Project Engineer - Civil/Site",
-   "company": "French & Parrello Associates",
-   "location": "Hackettstown, NJ, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502994887",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502994887",
-   "company_url": "https://www.linkedin.com/company/fpaengineers",
-   "found_by": [
-    "civil engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504190021",
-   "dedupe_key": "20025e92e52cb3da",
-   "title": "Civil Engineering - Project Engineer",
-   "company": "R&R Engineers-Surveyors, Inc.",
-   "location": "Denver, CO, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504190021",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504190021",
-   "company_url": "https://www.linkedin.com/company/r&r-engineers-surveyors-inc-",
-   "found_by": [
-    "civil designer",
-    "civil engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4503310111",
-   "dedupe_key": "dd9af00401c1dce2",
-   "title": "Professional Civil Engineer (PE)",
-   "company": "Tract",
-   "location": "Denver, CO, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503310111",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503310111",
-   "company_url": "https://www.linkedin.com/company/tractinfra",
-   "found_by": [
-    "civil designer",
-    "civil engineer",
-    "transportation engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504300012",
-   "dedupe_key": "453481facea1aea2",
-   "title": "Civil Engineer",
-   "company": "LS Solutions",
-   "location": "Twin Falls, ID, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504300012",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504300012",
-   "company_url": "https://www.linkedin.com/company/ls-solutions-inc",
-   "found_by": [
-    "civil engineer",
-    "transportation engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504191093",
-   "dedupe_key": "bc2694c0079eca09",
-   "title": "Civil Engineer",
-   "company": "KU Resources, Inc.",
-   "location": "Johnstown, PA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504191093",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504191093",
-   "company_url": "https://www.linkedin.com/company/ku-resources-inc.",
-   "found_by": [
-    "civil engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504192301",
-   "dedupe_key": "fa5b589809bdad5c",
-   "title": "Senior Civil Engineer – Transportation and Pavement",
-   "company": "LS Solutions",
-   "location": "Plainfield, CT, USA",
+   "id": "li-4504306708",
+   "dedupe_key": "6b7f2e22ae2c200f",
+   "title": "Transportation Engineer III - Reclamation Engineer PE (61035573)",
+   "company": "State of South Carolina",
+   "location": "Columbia, SC, USA",
    "is_remote": false,
    "job_type": null,
    "level": "senior",
@@ -796,460 +189,288 @@
     "transportation"
    ],
    "season": null,
-   "employer_type": "other",
+   "employer_type": "public_agency",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504192301",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504192301",
-   "company_url": "https://www.linkedin.com/company/ls-solutions-inc",
-   "found_by": [
-    "civil engineer",
-    "transportation engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504171543",
-   "dedupe_key": "1142a2ff65a16cbb",
-   "title": "Civil Engineer",
-   "company": "Booz Allen Hamilton",
-   "location": "San Antonio, TX, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504171543",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504171543",
-   "company_url": "https://www.linkedin.com/company/booz-allen-hamilton",
-   "found_by": [
-    "civil engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504170591",
-   "dedupe_key": "c1c9c8271fb15f89",
-   "title": "Senior Civil Engineer- Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
    "relevance": 9,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504170591",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504170591",
-   "company_url": "https://www.linkedin.com/company/weareolsson",
-   "found_by": [
-    "civil engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504181151",
-   "dedupe_key": "ce9059e67435d7b3",
-   "title": "Heavy Civil - Project Engineer | San Antonio",
-   "company": "Michael Page",
-   "location": "San Antonio, TX, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504181151",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504181151",
-   "company_url": "https://uk.linkedin.com/company/michael-page",
-   "found_by": [
-    "civil engineer",
-    "field engineer construction",
-    "transportation engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502581041",
-   "dedupe_key": "5c1b0c08e914b543",
-   "title": "Civil Design Engineer - Renewable Energy",
-   "company": "McCarthy Building Companies, Inc.",
-   "location": "Kansas City, MO, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "McCarthy Building Companies",
-   "firm_category": "contractor",
-   "relevance": 9,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502581041",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502581041",
-   "company_url": "https://www.linkedin.com/company/mccarthy-building-companies-inc",
-   "found_by": [
-    "civil engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502582141",
-   "dedupe_key": "5d2b2fd8a8b95dbe",
-   "title": "Senior Structural Engineer / Technical Lead",
-   "company": "JMT",
-   "location": "Charleston, South Carolina Metropolitan Area",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Johnson Mirmiran & Thompson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502582141",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502582141",
-   "company_url": "https://www.linkedin.com/company/johnson-mirmiran-&-thompson",
-   "found_by": [
-    "civil engineer",
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502564810",
-   "dedupe_key": "97c1e38e41893a3d",
-   "title": "Structural Project Engineer",
-   "company": "JMT",
-   "location": "Charleston, South Carolina Metropolitan Area",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "structural",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Johnson Mirmiran & Thompson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502564810",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502564810",
-   "company_url": "https://www.linkedin.com/company/johnson-mirmiran-&-thompson",
-   "found_by": [
-    "civil engineer",
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504170895",
-   "dedupe_key": "b993c7dffcb92bdc",
-   "title": "Intermediate Geotechnical Engineer",
-   "company": "KGS Group",
-   "location": "Granite Bay, CA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "geotechnical"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504170895",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504170895",
-   "company_url": "https://ca.linkedin.com/company/kgs-group",
-   "found_by": [
-    "civil engineer",
-    "geotechnical engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "in-c84aa1c1b3d4f7ab",
-   "dedupe_key": "838efc973852434e",
-   "title": "Structural Analyst II (Fluid Systems) – New Glenn Third Stage (GS3), Fixed Term",
-   "company": "Blue Origin",
-   "location": "Seattle, WA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": "$91k–$139k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=c84aa1c1b3d4f7ab",
-   "apply_url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Structural-Analyst-II--Fluid-Systems----New-Glenn-Third-Stage--GS3---Fixed-Term_R76711",
-   "company_url": "https://www.blueorigin.com",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": "Application close date: Applications will be accepted on an ongoing basis until the requisition is closed. At Blue Origin, we envision millions of people living and working in space for the benefit of Earth. We’re working to develop reusable, safe, and low-cost space vehicles and systems within a culture of safety, collaboration, and inclusion. Join our team of problem solvers as we add new chapters to the history of spaceflight! This role supports the development and operations of New Glenn, a single-configuration, heavy-lift orbital launch vehicle capable of routinely carrying people and pay"
-  },
-  {
-   "id": "li-4504190616",
-   "dedupe_key": "924efb58d521266b",
-   "title": "Structural Engineer V",
-   "company": "Trinzic",
-   "location": "Pasadena, CA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504190616",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504190616",
-   "company_url": "https://www.linkedin.com/company/trinzic-global",
+   "job_url": "https://www.linkedin.com/jobs/view/4504306708",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504306708",
+   "company_url": "https://www.linkedin.com/company/state-of-south-carolina",
    "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502590000",
-   "dedupe_key": "5dfdeafeca121b94",
-   "title": "Structural Analyst II (Fluid Systems) – New Glenn Third Stage (GS3), Fixed Term",
-   "company": "Blue Origin",
-   "location": "Denver, CO, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 7,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502590000",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502590000",
-   "company_url": "https://www.linkedin.com/company/blue-origin",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504184701",
-   "dedupe_key": "eed55e49110a77e3",
-   "title": "Structural Analysis Engineer I",
-   "company": "Sierra Space",
-   "location": "Broomfield, CO, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "entry",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504184701",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504184701",
-   "company_url": "https://www.linkedin.com/company/sierraspace",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502991975",
-   "dedupe_key": "12d535c0314bf74c",
-   "title": "Structural Project Engineer - Telecommunications",
-   "company": "French & Parrello Associates",
-   "location": "Wall Township, NJ, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "structural",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502991975",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502991975",
-   "company_url": "https://www.linkedin.com/company/fpaengineers",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4503309240",
-   "dedupe_key": "3a85c68186c6f653",
-   "title": "Project Engineer - Bridge Department",
-   "company": "French & Parrello Associates",
-   "location": "Wall Township, NJ, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "structural",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503309240",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503309240",
-   "company_url": "https://www.linkedin.com/company/fpaengineers",
-   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer",
     "structural engineer",
     "transportation engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4475703530",
-   "dedupe_key": "6693efbc70b001d1",
-   "title": "Lead Structural Engineer",
-   "company": "Liberty Personnel Services, Inc.",
-   "location": "Houston, TX, USA",
+   "id": "li-4503342107",
+   "dedupe_key": "e253e3d56d36baea",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "Appleton, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "SEH",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503342107",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503342107",
+   "company_url": "https://www.linkedin.com/company/seh",
+   "found_by": [
+    "civil engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504318152",
+   "dedupe_key": "e02a5269a3b05e4b",
+   "title": "Transportation Engineering Associate I (61036006)",
+   "company": "State of South Carolina",
+   "location": "Columbia, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504318152",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504318152",
+   "company_url": "https://www.linkedin.com/company/state-of-south-carolina",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "land development engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503349456",
+   "dedupe_key": "ffaf636db5115090",
+   "title": "Principal Water Resources & Restoration Engineer",
+   "company": "ICF",
+   "location": "Sacramento, CA, USA",
    "is_remote": false,
    "job_type": null,
    "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$108k–$184k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503349456",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503349456",
+   "company_url": "https://www.linkedin.com/company/icf-international",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": "Description Principal Water Resources & Restoration Engineer California Water Sector / Technical Leadership & Practice Growth Location: California You’ll be joining ICF at a pivotal point in the growth of our water resources engineering capabilities. Rather than building a client base from scratch, you’ll work alongside established California water-sector leaders and multidisciplinary project teams. You’ll have a meaningful role in shaping the engineering services we offer, developing our project pipeline, and identifying the people and resources needed to grow the practice. Our team brings to"
+  },
+  {
+   "id": "li-4503343298",
+   "dedupe_key": "7f79185b039db9a0",
+   "title": "Engineer In Training",
+   "company": "gpac",
+   "location": "Amherst, NH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503343298",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503343298",
+   "company_url": "https://www.linkedin.com/company/gogpac",
+   "found_by": [
+    "civil engineer",
+    "civil engineering intern",
+    "engineer in training civil",
+    "geotechnical engineer",
+    "land development engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503336702",
+   "dedupe_key": "b7e360b88ee84fee",
+   "title": "Civil Engineer",
+   "company": "US Army Corps of Engineers",
+   "location": "Vicksburg, MS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503336702",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503336702",
+   "company_url": "https://www.linkedin.com/company/us-army-corps-of-engineers",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "geotechnical engineer",
+    "land development engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503338386",
+   "dedupe_key": "ef2d815ea4e55d98",
+   "title": "Geotechnical Engineer (Entry-Level)",
+   "company": "Shannon & Wilson",
+   "location": "Salt Lake City, UT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503338386",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503338386",
+   "company_url": "https://www.linkedin.com/company/shannon-&-wilson-inc-",
+   "found_by": [
+    "civil engineer",
+    "civil engineering intern",
+    "engineer in training civil",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503338358",
+   "dedupe_key": "39f7eb3ae8e6fd87",
+   "title": "Geotechnical Project Engineer",
+   "company": "Actalent",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "geotechnical",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503338358",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503338358",
+   "company_url": "https://www.linkedin.com/company/actalentservices",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504326119",
+   "dedupe_key": "2a439c31b468138b",
+   "title": "Structural Engineer",
+   "company": "Western Partitions, Inc.",
+   "location": "USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
    "disciplines": [
     "structural"
    ],
@@ -1259,26 +480,29 @@
    "firm_category": null,
    "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4475703530",
-   "apply_url": "https://www.linkedin.com/jobs/view/4475703530",
-   "company_url": "https://www.linkedin.com/company/liberty-personnel-services-inc",
+   "job_url": "https://www.linkedin.com/jobs/view/4504326119",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504326119",
+   "company_url": "https://www.linkedin.com/company/wpibuilds",
    "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "engineer in training civil",
     "structural engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4504180369",
-   "dedupe_key": "2173d78ddbba18fc",
-   "title": "Project Structural Engineer - Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "USA",
+   "id": "li-4503308507",
+   "dedupe_key": "7c9280b0824916dd",
+   "title": "Structural Engineer Or Designer",
+   "company": "AAI Engineering",
+   "location": "Beaverton, OR, USA",
    "is_remote": false,
    "job_type": null,
    "level": "unspecified",
@@ -1286,63 +510,141 @@
     "structural"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
-   "relevance": 11,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504180369",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504180369",
-   "company_url": "https://www.linkedin.com/company/weareolsson",
+   "job_url": "https://www.linkedin.com/jobs/view/4503308507",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503308507",
+   "company_url": "https://www.linkedin.com/company/aai-engineering",
    "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "engineer in training civil",
     "structural engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4504167733",
-   "dedupe_key": "298e49887e39aca7",
-   "title": "Structural Engineer-Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "USA",
+   "id": "li-4504328089",
+   "dedupe_key": "0c7e0c73c2ab9952",
+   "title": "Civil Project Manager / Engineer",
+   "company": "ULNYP",
+   "location": "Omaha, NE, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "unspecified",
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504328089",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504328089",
+   "company_url": "https://www.linkedin.com/company/urban-league-of-nebraska-young-professionals",
+   "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503341131",
+   "dedupe_key": "4d03be24b037d4b9",
+   "title": "Civil Design Intern",
+   "company": "Thomas & Hutton",
+   "location": "Savannah, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "intern",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thomas & Hutton",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503341131",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503341131",
+   "company_url": "https://www.linkedin.com/company/thomas-&-hutton",
+   "found_by": [
+    "civil engineering intern",
+    "engineer in training civil",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-f801b123b029712d",
+   "dedupe_key": "cfeaa09b3b12033a",
+   "title": "Structural Engineer III",
+   "company": "Sierra Nevada Corporation",
+   "location": "Lone Tree, CO, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
    "disciplines": [
     "structural"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$114k–$157k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504167733",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504167733",
-   "company_url": "https://www.linkedin.com/company/weareolsson",
+   "job_url": "https://www.indeed.com/viewjob?jk=f801b123b029712d",
+   "apply_url": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/Structural-Engineer-III_R0031589",
+   "company_url": "https://www.sncorp.com",
    "found_by": [
+    "engineer in training civil",
+    "field engineer construction",
     "structural engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "The ISR (Intelligence, Surveillance & Reconnaissance), Aviation, and Security (IAS) business area is a leader in ISR and aviation, it is a leading prime manned and unmanned aircraft systems integrator for innovative, high-performance ISR and aviation systems. Its end-to-end Command, Control, Computers, Communications and Intelligence, Surveillance & Reconnaissance (C4ISR) capabilities encompass design, integration, test, certification, ground/flight training and complete logistics support. IAS tailors solutions to customer cost, performance, and schedule requirements and designs to consistentl"
   },
   {
-   "id": "li-4504172949",
-   "dedupe_key": "8ea12068843187c9",
-   "title": "Engineer I, Structural Analysis (R5164)",
-   "company": "Shield",
-   "location": "Seattle, WA, USA",
+   "id": "li-4504321487",
+   "dedupe_key": "9a97f5703aa3bb9f",
+   "title": "Staff Engineer Structural",
+   "company": "Northrop Grumman",
+   "location": "San Diego, CA, USA",
    "is_remote": false,
    "job_type": null,
    "level": "entry",
@@ -1355,155 +657,157 @@
    "firm_category": null,
    "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504172949",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504172949",
-   "company_url": "https://www.linkedin.com/company/shield-ai",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504181926",
-   "dedupe_key": "39dc683c568e3bff",
-   "title": "Structural Engineer",
-   "company": "LS Solutions",
-   "location": "Dallas, TX, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504181926",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504181926",
-   "company_url": "https://www.linkedin.com/company/ls-solutions-inc",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504187493",
-   "dedupe_key": "13180d8d3795767c",
-   "title": "Substation Structural Designer",
-   "company": "LS Solutions",
-   "location": "Richmond, VA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504187493",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504187493",
-   "company_url": "https://www.linkedin.com/company/ls-solutions-inc",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "in-de42c8539422dbaa",
-   "dedupe_key": "afe37879d8ac3a6f",
-   "title": "Transportation Engineer - III",
-   "company": "Texas Department of Transportation",
-   "location": "Austin, TX, USA",
-   "is_remote": false,
-   "job_type": "parttime, fulltime",
-   "level": "unspecified",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 10,
-   "salary": "$91k–$110k/yr",
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "indeed"
+    "linkedin"
    ],
-   "job_url": "https://www.indeed.com/viewjob?jk=de42c8539422dbaa",
-   "apply_url": "https://www.indeed.com/viewjob?jk=de42c8539422dbaa",
-   "company_url": "https://www.txdot.gov",
+   "job_url": "https://www.linkedin.com/jobs/view/4504321487",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504321487",
+   "company_url": "https://www.linkedin.com/company/northrop-grumman-corporation",
    "found_by": [
-    "transportation engineer"
+    "structural engineer"
    ],
-   "description_snippet": "Job Overview As a Transportation Engineer - III, you’ll advance transportation infrastructure projects from planning and system design through construction. You’ll apply transportation engineering expertise to develop practical highway and roadway solutions, coordinate project delivery, and help teams meet applicable Department of Transportation (DOT) and state transportation regulations. Your impact: By delivering well-coordinated, compliant designs, you help agencies and communities move people and goods more safely and efficiently. Responsibilities Develop highway designs, transportation pl"
+   "description_snippet": null
   },
   {
-   "id": "in-ba733055fa63a3a5",
-   "dedupe_key": "6b84ca9382b57575",
-   "title": "Transportation Engineer Manager",
-   "company": "State of Arizona",
-   "location": "Phoenix, AZ, USA",
+   "id": "li-4504315733",
+   "dedupe_key": "aec670f2d11b11d5",
+   "title": "Structural Analysis Engineer",
+   "company": "Northrop Grumman",
+   "location": "Redondo Beach, CA, USA",
    "is_remote": false,
-   "job_type": "fulltime",
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504315733",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504315733",
+   "company_url": "https://www.linkedin.com/company/northrop-grumman-corporation",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503347010",
+   "dedupe_key": "e0a2a6756d58377f",
+   "title": "Senior Structural Engineer",
+   "company": "Actalent",
+   "location": "Omaha, NE, USA",
+   "is_remote": false,
+   "job_type": null,
    "level": "senior",
    "disciplines": [
-    "transportation"
+    "structural"
    ],
    "season": null,
-   "employer_type": "public_agency",
+   "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 10,
-   "salary": "$107k–$117k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "indeed"
+    "linkedin"
    ],
-   "job_url": "https://www.indeed.com/viewjob?jk=ba733055fa63a3a5",
-   "apply_url": "https://www.azstatejobs.gov/jobs/transportation-engineer-manager-phoenix-arizona-united-states-51a60f25-3288-40f6-bd43-ff422a63f8df",
-   "company_url": "http://www.az.gov",
+   "job_url": "https://www.linkedin.com/jobs/view/4503347010",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503347010",
+   "company_url": "https://www.linkedin.com/company/actalentservices",
    "found_by": [
-    "engineer in training civil",
-    "transportation engineer"
+    "bridge engineer",
+    "structural engineer"
    ],
-   "description_snippet": "545702 PHOENIX DEPT OF TRANSPORTATION Full-time Closing at: Dec 28 2026 - 23:55 MST DEPT OF TRANSPORTATION ========================== Be a part of an innovative and collaborative team driving a safer transportation system for Arizona. ---------------------------------------------------------------------------------------------------------- Transportation Engineer Manager Job Location: Engineering Surveys 1001 N. Black Canyon Hwy Phoenix, AZ 85009 Posting Details: Salary: $107,199.98 - $117,199.98 Anticipated Salary: $112,199.98 Grade: 29 Closing Date: December 28, 2026 Job Summary: Under the g"
+   "description_snippet": null
   },
   {
-   "id": "li-4503317240",
-   "dedupe_key": "be63cad781a2c94b",
-   "title": "Transportation Engineer 1, (Capital Programs In-House Design Section), PN 20054033",
-   "company": "State of Ohio",
-   "location": "Akron, OH, USA",
+   "id": "li-4474626959",
+   "dedupe_key": "d4d6bab74f6bdebf",
+   "title": "Structural Steel Drafter",
+   "company": "Teichert",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4474626959",
+   "apply_url": "https://www.linkedin.com/jobs/view/4474626959",
+   "company_url": "https://www.linkedin.com/company/teichert",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503328642",
+   "dedupe_key": "bc45611b52b00e56",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "La Crosse, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "SEH",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503328642",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503328642",
+   "company_url": "https://www.linkedin.com/company/seh",
+   "found_by": [
+    "construction engineer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504316209",
+   "dedupe_key": "a8114e3c926bc61f",
+   "title": "Transportation Planner 1 - AMATS Coordinator (PCN 250396)",
+   "company": "State of Alaska",
+   "location": "Anchorage, AK, USA",
    "is_remote": false,
    "job_type": null,
    "level": "entry",
@@ -1517,1240 +821,1339 @@
    "relevance": 9,
    "salary": null,
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503317240",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503317240",
-   "company_url": "https://www.linkedin.com/company/state-of-ohio",
+   "job_url": "https://www.linkedin.com/jobs/view/4504316209",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504316209",
+   "company_url": "https://www.linkedin.com/company/state-of-alaska",
    "found_by": [
-    "engineer in training civil",
     "transportation engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4504183595",
-   "dedupe_key": "72b629e521644aa9",
-   "title": "Traffic Designer I",
-   "company": "Benesch",
+   "id": "li-4503325970",
+   "dedupe_key": "166de751f5d22ba6",
+   "title": "Senior Civil Engineer",
+   "company": "Actalent",
+   "location": "Omaha, NE, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503325970",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503325970",
+   "company_url": "https://www.linkedin.com/company/actalentservices",
+   "found_by": [
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499447274",
+   "dedupe_key": "2465d7f8ff619e16",
+   "title": "Highway Maintenance Coordinator",
+   "company": "Oregon Department of Transportation",
+   "location": "Bend, OR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499447274",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499447274",
+   "company_url": "https://www.linkedin.com/company/oregon-department-of-transportation",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504321141",
+   "dedupe_key": "b72a4efa386dd22f",
+   "title": "Water/Wastewater Conveyance Technical Leader/Senior Project Manager",
+   "company": "AECOM",
+   "location": "Orange, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504321141",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504321141",
+   "company_url": "https://www.linkedin.com/company/aecom",
+   "found_by": [
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504301988",
+   "dedupe_key": "b8670ef9c959ad39",
+   "title": "Stormwater Program Manager",
+   "company": "National Association of Clean Water Agencies (NACWA)",
+   "location": "Harrisburg, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504301988",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504301988",
+   "company_url": "https://www.linkedin.com/company/nacwa",
+   "found_by": [
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503789914",
+   "dedupe_key": "411c92eff89c1006",
+   "title": "Lead Water and Wastewater Operator",
+   "company": "Woodard & Curran",
+   "location": "Palmetto, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503789914",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503789914",
+   "company_url": "https://www.linkedin.com/company/woodard-&-curran",
+   "found_by": [
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504329223",
+   "dedupe_key": "13349beec249288b",
+   "title": "Assistant Plant Manager - Wastewater Treatment",
+   "company": "Veolia",
+   "location": "Naugatuck, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504329223",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504329223",
+   "company_url": "https://fr.linkedin.com/company/veolia-environnement",
+   "found_by": [
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502491153",
+   "dedupe_key": "eaf401fcf8410059",
+   "title": "Senior Geotechnical Engineer (Engineer of Record)",
+   "company": "AECOM",
+   "location": "Phoenix, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502491153",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502491153",
+   "company_url": "https://www.linkedin.com/company/aecom",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503344139",
+   "dedupe_key": "3769625e6920a24e",
+   "title": "Geotechnical Engineer",
+   "company": "Actalent",
+   "location": "Des Moines, IA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503344139",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503344139",
+   "company_url": "https://www.linkedin.com/company/actalentservices",
+   "found_by": [
+    "engineer in training civil",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503344074",
+   "dedupe_key": "115601e1b6a1a19e",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "Rice Lake, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "SEH",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503344074",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503344074",
+   "company_url": "https://www.linkedin.com/company/seh",
+   "found_by": [
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-bc8d7e6f41915ff8",
+   "dedupe_key": "deb3ab29c0d327ff",
+   "title": "Transportation Planner 1 - AMATS Coordinator",
+   "company": "State of Alaska",
+   "location": "Anchorage, AK, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$7k/mo",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=bc8d7e6f41915ff8",
+   "apply_url": "https://www.governmentjobs.com/careers/alaska/jobs/5562830/transportation-planner-1-amats-coordinator-pcn-250396",
+   "company_url": "https://www.alaska.gov/",
+   "found_by": [
+    "engineer in training civil"
+   ],
+   "description_snippet": "ATTENTION! STATE OF ALASKA EMPLOYEES ONLY! This job class uses Competency Based minimum qualifications (MQs). Please read the Competency Based MQ instructions below to learn more. The Department of Transportation and Public Facilities, Division of Project Delivery is recruiting for a Transportation Planner 1 - AMATS Coordinator in Anchorage, to Keep Alaska Moving! What You Will Be Doing: This is an exciting planning position in the Anchorage Field Office working under the direct guidance of Senior Transportation Planners. This position serves as our primary coordinator with the Anchorage Metro"
+  },
+  {
+   "id": "in-4e61038f4d8ea1c9",
+   "dedupe_key": "47ccb365734cdda9",
+   "title": "Lead Inspector Capital Projects",
+   "company": "City Of Redmond, Washington",
+   "location": "Redmond, WA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 5,
+   "salary": "$104k–$141k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=4e61038f4d8ea1c9",
+   "apply_url": "https://www.governmentjobs.com/careers/redmondwa/jobs/5578451/lead-inspector-capital-projects",
+   "company_url": "https://www.redmond.gov/",
+   "found_by": [
+    "engineer in training civil",
+    "field engineer construction"
+   ],
+   "description_snippet": "JOIN REDMOND! ----------------- The City of Redmond is a thriving, culturally diverse community, and home to over 80,000 residents. Redmond is the hub of an array of commerce and industry ranging from technology, aerospace, and gaming to biomedical and innovation start-ups. In this role, you will represent the city, and our values of service, integrity, accountability, belonging and stewardship. Construction Inspector Leads are responsible for verifying a project's compliance with engineering standards and construction practices and ensuring that infrastructure projects are built according to "
+  },
+  {
+   "id": "li-4504319135",
+   "dedupe_key": "7345c1dfbfeccab1",
+   "title": "Transportation Engineering Associate I (61033596)",
+   "company": "State of South Carolina",
+   "location": "Sumter, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504319135",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504319135",
+   "company_url": "https://www.linkedin.com/company/state-of-south-carolina",
+   "found_by": [
+    "construction engineer",
+    "engineer in training civil"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503335411",
+   "dedupe_key": "a42faba0e75c35c7",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "Wisconsin, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "SEH",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503335411",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503335411",
+   "company_url": "https://www.linkedin.com/company/seh",
+   "found_by": [
+    "engineer in training civil"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503337364",
+   "dedupe_key": "2a6b851df36d530e",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "Delafield, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "SEH",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503337364",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503337364",
+   "company_url": "https://www.linkedin.com/company/seh",
+   "found_by": [
+    "engineer in training civil"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4501106077",
+   "dedupe_key": "86071ffd24759328",
+   "title": "Engineer-In-Training 1 - Control Systems",
+   "company": "Stanley Consultants",
    "location": "Denver, CO, USA",
    "is_remote": false,
    "job_type": null,
    "level": "entry",
-   "disciplines": [
-    "transportation"
-   ],
+   "disciplines": [],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Benesch",
-   "firm_category": "design",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
    "relevance": 6,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504183595",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504183595",
-   "company_url": "https://www.linkedin.com/company/benesch",
+   "job_url": "https://www.linkedin.com/jobs/view/4501106077",
+   "apply_url": "https://www.linkedin.com/jobs/view/4501106077",
+   "company_url": "https://www.linkedin.com/company/stanleyconsultants",
    "found_by": [
-    "civil designer",
-    "engineer in training civil",
-    "transportation engineer"
+    "engineer in training civil"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4504189250",
-   "dedupe_key": "7f3366f973c3f20c",
-   "title": "Traffic Designer I",
-   "company": "Benesch",
-   "location": "Johnstown, CO, USA",
+   "id": "in-34dcdc7296c435d5",
+   "dedupe_key": "f69f54457aff17b7",
+   "title": "Project Engineer - QA/QC",
+   "company": "DPR Construction",
+   "location": "Rayville, LA, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "entry",
+   "level": "mid",
    "disciplines": [
-    "transportation"
+    "construction"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Benesch",
-   "firm_category": "design",
+   "employer_type": "contractor",
+   "target_firm": "DPR Construction",
+   "firm_category": "contractor",
    "relevance": 6,
    "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504189250",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504189250",
-   "company_url": "https://www.linkedin.com/company/benesch",
+   "job_url": "https://www.indeed.com/viewjob?jk=34dcdc7296c435d5",
+   "apply_url": "https://careers.dpr.com/careers/job/1443155226284",
+   "company_url": "http://www.dpr.com",
    "found_by": [
-    "transportation engineer"
+    "construction engineer",
+    "field engineer construction"
    ],
-   "description_snippet": null
+   "description_snippet": "At DPR, roles and responsibilities are more than describing a job title—they are a commitment to building great things together. The job description(s) below defines core responsibilities and the scope of the role and is a starting point. Every employee is expected to lead from where they are, take ownership of outcomes, and always act in the best interest of the team, customer, project and organization. As a purpose-driven organization on a journey to be most admired, we rely on trust, shared leadership, open communication, disciplined action and a deep respect for the individual to drive exc"
   },
   {
-   "id": "li-4502994756",
-   "dedupe_key": "1d47e1860acebd8c",
-   "title": "Senior Traffic Engineer",
-   "company": "AECOM",
-   "location": "Omaha, NE, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "AECOM",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502994756",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502994756",
-   "company_url": "https://www.linkedin.com/company/aecom",
-   "found_by": [
-    "transportation engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502996718",
-   "dedupe_key": "6b2001b07f89d99a",
-   "title": "Senior Traffic Engineer",
-   "company": "AECOM",
-   "location": "Des Moines, IA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "AECOM",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502996718",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502996718",
-   "company_url": "https://www.linkedin.com/company/aecom",
-   "found_by": [
-    "transportation engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504159869",
-   "dedupe_key": "8b027be4e94ee6d8",
-   "title": "Mid-Level Drinking Water & Reuse Treatment Engineer",
-   "company": "Jacobs",
-   "location": "Honolulu, HI, USA",
+   "id": "li-4503327631",
+   "dedupe_key": "de0bec451307661e",
+   "title": "Construction Services Engineer",
+   "company": "SEH",
+   "location": "Chippewa Falls, WI, USA",
    "is_remote": false,
    "job_type": null,
    "level": "unspecified",
    "disciplines": [
-    "water"
+    "construction"
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
+   "target_firm": "SEH",
    "firm_category": "design",
    "relevance": 6,
    "salary": null,
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504159869",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504159869",
-   "company_url": "https://www.linkedin.com/company/jacobs",
+   "job_url": "https://www.linkedin.com/jobs/view/4503327631",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503327631",
+   "company_url": "https://www.linkedin.com/company/seh",
    "found_by": [
-    "water resources engineer"
+    "construction engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4504160749",
-   "dedupe_key": "324bad479cea8128",
-   "title": "Mid-Level Drinking Water & Reuse Treatment Engineer",
-   "company": "Jacobs",
-   "location": "Bellevue, WA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
+   "id": "in-a450ffcc1ed89ddf",
+   "dedupe_key": "f1ed76d201dd5bf1",
+   "title": "Project Manager III – Substation Engineering",
+   "company": "Olsson",
+   "location": "Fort Worth, TX, USA",
+   "is_remote": true,
+   "job_type": "fulltime",
+   "level": "senior",
    "disciplines": [
-    "water"
+    "structural"
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
+   "target_firm": "Olsson",
    "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
+   "relevance": 5,
+   "salary": "$116k–$196k/yr",
    "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504160749",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504160749",
-   "company_url": "https://www.linkedin.com/company/jacobs",
+   "job_url": "https://www.indeed.com/viewjob?jk=a450ffcc1ed89ddf",
+   "apply_url": "https://grnh.se/xhlp1rew8us",
+   "company_url": "https://www.indeed.com/cmp/Olsson",
    "found_by": [
-    "water resources engineer"
+    "field engineer construction"
    ],
-   "description_snippet": null
+   "description_snippet": "Company Description ----------------------- We are Olsson. We engineer and design solutions that improve the world around us. As a company, we promise to always be responsive, transparent, and focused on results – for our people, our clients, and our company. We're a people-centric firm, so it's no surprise our greatest asset is our people. The impact this creates is an environment that encourages our people to grow and be creative with their talents. This approach builds a culture that is uniquely Olsson. It allows us to grow our people as we grow our business. This, in turn, creates a lastin"
   },
   {
-   "id": "li-4440622344",
-   "dedupe_key": "78ec0b8422a77ae8",
-   "title": "Dam Safety Engineer IV Hydrology and Hydraulics (Virtual Opportunity)",
-   "company": "Managed Business Solutions",
-   "location": "Lakewood, CO, USA",
+   "id": "in-4b07d793e5c16358",
+   "dedupe_key": "7d3106a034a0d1df",
+   "title": "Senior Sediment Remediation Engineer",
+   "company": "Arcadis",
+   "location": "Highlands Ranch, CO, USA",
    "is_remote": false,
-   "job_type": null,
+   "job_type": "fulltime",
    "level": "senior",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4440622344",
-   "apply_url": "https://www.linkedin.com/jobs/view/4440622344",
-   "company_url": "https://www.linkedin.com/company/managed-business-solutions",
-   "found_by": [
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504199044",
-   "dedupe_key": "fc2d24fccbdfbea7",
-   "title": "Stormwater Drainage Design Engineer",
-   "company": "LS Solutions",
-   "location": "Franklin, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504199044",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504199044",
-   "company_url": "https://www.linkedin.com/company/ls-solutions-inc",
-   "found_by": [
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504186207",
-   "dedupe_key": "0890e0b163f779f9",
-   "title": "Chief Drainage Engineer",
-   "company": "Patel, Greene & Associates, LLC (PGA)",
-   "location": "Miami-Fort Lauderdale Area",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504186207",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504186207",
-   "company_url": "https://www.linkedin.com/company/patelgreene",
-   "found_by": [
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504172619",
-   "dedupe_key": "fcdc0ba643ca9a1d",
-   "title": "Chief Drainage Engineer",
-   "company": "Patel, Greene & Associates, LLC (PGA)",
-   "location": "North Port-Sarasota Area",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504172619",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504172619",
-   "company_url": "https://www.linkedin.com/company/patelgreene",
-   "found_by": [
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502999595",
-   "dedupe_key": "c95a5044fa6072b0",
-   "title": "Environmental Engineer",
-   "company": "AECOM",
-   "location": "Omaha, NE, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
    "disciplines": [
     "environmental"
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "AECOM",
+   "target_firm": "Arcadis",
    "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "relevance": 7,
+   "salary": "$113k–$169k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502999595",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502999595",
-   "company_url": "https://www.linkedin.com/company/aecom",
+   "job_url": "https://www.indeed.com/viewjob?jk=4b07d793e5c16358",
+   "apply_url": "https://jobs.arcadis.com/careers/job/563671533647348?domain=arcadis.com",
+   "company_url": "https://www.arcadis.com",
    "found_by": [
-    "water resources engineer"
+    "Arcadis"
    ],
-   "description_snippet": null
+   "description_snippet": "Job ID 46850 Date Posted 2026-12-18 Arcadis is the world's leading company delivering sustainable design, engineering, and consultancy solutions for natural and built assets. We are more than 34,000 people, in over 30 countries, dedicated to improving quality of life. Everyone has an important role to play. With the power of many curious minds, together we can solve the world’s most complex challenges and deliver more impact together. Role description: Arcadis is seeking an experienced Sediment Remediation Engineer to join our team of sediment practitioners and support nationwide waterfront pr"
   },
   {
-   "id": "li-4504167574",
-   "dedupe_key": "0c5597d0565cde01",
-   "title": "Civil Engineer",
-   "company": "Actalent",
-   "location": "Miami, FL, USA",
+   "id": "in-af82a5855413a5e0",
+   "dedupe_key": "3eba6511d25be0b7",
+   "title": "Project Manager - Construction",
+   "company": "Arcadis",
+   "location": "Springfield, MA, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504167574",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504167574",
-   "company_url": "https://www.linkedin.com/company/actalentservices",
-   "found_by": [
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "in-d243f477297b9716",
-   "dedupe_key": "e2b2caca727591f0",
-   "title": "Project Engineer/Scientist - Environmental Permitting & Compliance",
-   "company": "Langan Engineering and Environmental Services",
-   "location": "Columbus, OH, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "mid",
+   "level": "senior",
    "disciplines": [
     "construction"
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "Langan",
+   "target_firm": "Arcadis",
    "firm_category": "design",
    "relevance": 7,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "salary": "$131k–$158k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
     "indeed"
    ],
-   "job_url": "https://www.indeed.com/viewjob?jk=d243f477297b9716",
-   "apply_url": "https://grnh.se/cfs3nj0d9us",
-   "company_url": "http://www.langan.com",
+   "job_url": "https://www.indeed.com/viewjob?jk=af82a5855413a5e0",
+   "apply_url": "https://jobs.arcadis.com/careers/job/563671533646384?domain=arcadis.com",
+   "company_url": "https://www.arcadis.com",
    "found_by": [
-    "stormwater engineer"
+    "Arcadis"
    ],
-   "description_snippet": "Langan provides expert land development engineering and environmental consulting services for major developers, renewable energy producers, energy companies, corporations, healthcare systems, colleges/universities, and large infrastructure programs throughout the U.S. and around the world. Our employees collaborate seamlessly among 50+ offices and gain valuable hands-on experience that fosters career growth. Langan culture is entrepreneurial from advancing innovative technical solutions, to participating in robust training and knowledge sharing, to making progressive change within the communit"
+   "description_snippet": "Job ID 46827 Date Posted 2026-12-18 Arcadis is the world's leading company delivering sustainable design, engineering, and consultancy solutions for natural and built assets. We are more than 34,000 people, in over 30 countries, dedicated to improving quality of life. Everyone has an important role to play. With the power of many curious minds, together we can solve the world’s most complex challenges and deliver more impact together. Role description: The position will deal with facility Infrastructure and Capital Improvements, Construction Modernization, Expansion and Renovations, Equipment "
   },
   {
-   "id": "li-4504303212",
-   "dedupe_key": "ff7b0c7aa58dff18",
-   "title": "Engineering Design Manager, Geotechnical, Central Building Engineering",
-   "company": "Amazon",
-   "location": "Arlington, VA, USA",
+   "id": "li-4468596237",
+   "dedupe_key": "227ffb1efe8340ab",
+   "title": "Staff Industrial Water Wastewater Process Engineer",
+   "company": "Arcadis",
+   "location": "Raleigh, NC, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "geotechnical"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504303212",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504303212",
-   "company_url": "https://www.linkedin.com/company/amazon",
-   "found_by": [
-    "geotechnical engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504306067",
-   "dedupe_key": "dfda3a52e5bdf5d1",
-   "title": "Engineering Design Manager, Geotechnical, Central Building Engineering",
-   "company": "Amazon",
-   "location": "New York, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "geotechnical"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504306067",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504306067",
-   "company_url": "https://www.linkedin.com/company/amazon",
-   "found_by": [
-    "geotechnical engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "in-5f669700091276c2",
-   "dedupe_key": "4056a8f19d68f695",
-   "title": "Assistant Project Manager – Terminal Development Program",
-   "company": "Freese and Nichols",
-   "location": "San Antonio, TX, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Freese and Nichols",
-   "firm_category": "design",
-   "relevance": 5,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=5f669700091276c2",
-   "apply_url": "https://freese.wd1.myworkdayjobs.com/en-US/Freese_Nichols_External/job/San-Antonio-Texas/Assistant-Project-Manager---Terminal-Development-Program_JR104082",
-   "company_url": "http://www.freese.com",
-   "found_by": [
-    "bridge engineer",
-    "field engineer construction"
-   ],
-   "description_snippet": "Freese and Nichols is seeking an Assistant Project Manager in San Antonio, Texas , to support all phases of project delivery, from setup through closeout, for the San Antonio International Airport (SAT) Terminal Development Program. As Assistant Project Manager, you will support the Project Manager in administering construction contracts and coordinating delivery across large-scale horizontal, utility, civil, and terminal capital projects. While the Project Manager provides strategic oversight, you will take ownership of day-to-day project operations, documentation, cost and schedule tracking,"
-  },
-  {
-   "id": "in-e386bd898ce422f7",
-   "dedupe_key": "c6c198434a9f2e3b",
-   "title": "Contract Controls Manager (Austin, TX) – Austin Bridge & Road",
-   "company": "AUSTIN BRIDGE & ROAD",
-   "location": "Austin, TX, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Austin Industries",
-   "firm_category": "contractor",
-   "relevance": 7,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=e386bd898ce422f7",
-   "apply_url": "https://recruiting2.ultipro.com/AUS1003AUIN/JobBoard/611d5a38-76c4-4f66-a55f-2bc012d98024/OpportunityDetail?opportunityId=5926ad49-d460-40f4-b52b-7c42596384a6&postingId=8e77fc1d-cfe9-4bdf-8cbe-d0eb729903a4",
-   "company_url": "https://www.indeed.com/cmp/Austin-Bridge-&-Road",
-   "found_by": [
-    "engineer in training civil"
-   ],
-   "description_snippet": "Austin Industries is one of the nation’s largest, most diversified U.S.-based construction companies. With more than 8,000 employee-owners, Austin Industries provides nearly every type of civil, commercial and industrial construction services through the expertise of our operating companies: Austin Bridge & Road, Austin Commercial and Austin Industrial. Austin Bridge & Road has an outstanding opportunity for a Contract Controls Manager in Austin, Texas . The Contract Controls Manager will be embedded with the project team for a large, complex highway construction project and will provide day-t"
-  },
-  {
-   "id": "li-4504163885",
-   "dedupe_key": "6375c8015992cad6",
-   "title": "Associate Structural Engineer-Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504163885",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504163885",
-   "company_url": "https://www.linkedin.com/company/weareolsson",
-   "found_by": [
-    "engineer in training civil"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502302829",
-   "dedupe_key": "858c6f06d99f0f29",
-   "title": "Civil Engineering Technician",
-   "company": "Bolton & Menk, Inc.",
-   "location": "Sarasota, FL, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502302829",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502302829",
-   "company_url": "https://www.linkedin.com/company/bolton-&-menk",
-   "found_by": [
-    "civil designer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504302038",
-   "dedupe_key": "72735387baef28af",
-   "title": "Civil Designer",
-   "company": "LS Solutions",
-   "location": "Portland, OR, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504302038",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504302038",
-   "company_url": "https://www.linkedin.com/company/ls-solutions-inc",
-   "found_by": [
-    "civil designer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4475708410",
-   "dedupe_key": "ac085864d5179c46",
-   "title": "Structural CAD Designer",
-   "company": "Liberty Personnel Services, Inc.",
-   "location": "Houston, TX, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4475708410",
-   "apply_url": "https://www.linkedin.com/jobs/view/4475708410",
-   "company_url": "https://www.linkedin.com/company/liberty-personnel-services-inc",
-   "found_by": [
-    "civil designer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4502995790",
-   "dedupe_key": "28b27d734ecfaae5",
-   "title": "Civil/Site CAD Drafter",
-   "company": "French & Parrello Associates",
-   "location": "Hackettstown, NJ, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4502995790",
-   "apply_url": "https://www.linkedin.com/jobs/view/4502995790",
-   "company_url": "https://www.linkedin.com/company/fpaengineers",
-   "found_by": [
-    "civil designer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504173466",
-   "dedupe_key": "67e1a8856dd31407",
-   "title": "Civil CAD Technician- Federal Engineering & Design",
-   "company": "Olsson",
-   "location": "USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Olsson",
-   "firm_category": "design",
-   "relevance": 9,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504173466",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504173466",
-   "company_url": "https://www.linkedin.com/company/weareolsson",
-   "found_by": [
-    "civil designer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4480152073",
-   "dedupe_key": "5f5f0beeed041b56",
-   "title": "Structural Design Engineer",
-   "company": "CCA Professional Recruiting",
-   "location": "USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4480152073",
-   "apply_url": "https://www.linkedin.com/jobs/view/4480152073",
-   "company_url": "https://www.linkedin.com/company/capital-consulting-associates-cca-",
-   "found_by": [
-    "civil designer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "in-7c862f401126a4c9",
-   "dedupe_key": "c7e0cfb890add656",
-   "title": "Civil Design Engineer - Renewable Energy",
-   "company": "McCarthy Building",
-   "location": "Houston, TX, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "McCarthy Building Companies",
-   "firm_category": "contractor",
-   "relevance": 10,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=7c862f401126a4c9",
-   "apply_url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oW5fBfwB&loc=Ck4oVfwr&s=Indeed",
-   "company_url": "http://www.mccarthy.com",
-   "found_by": [
-    "construction engineer"
-   ],
-   "description_snippet": "POSITION SUMMARY McCarthy is seeking a qualified applicant to fill a full-time Civil Design Engineer position within our Renewable Energy group. A successful Civil Design Engineer will create site plans and exhibits using AutoCAD Civil 3D to support the project team. The preferred applicant will have a strong work ethic and a desire to learn and grow in their career. RESPONSIBILITIES Create conceptual site plans and supporting documents using Civil 3D Produce preliminary engineering documents and related material for estimating purposes. Ensure proper dimensions of components and equipment thr"
-  },
-  {
-   "id": "in-e92e7568e1c5c8ef",
-   "dedupe_key": "f054921a8cd66f24",
-   "title": "Electrical Engineer",
-   "company": "Tetra Tech",
-   "location": "AZ, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
    "level": "unspecified",
    "disciplines": [
     "water"
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "Tetra Tech",
+   "target_firm": "Arcadis",
    "firm_category": "design",
-   "relevance": 5,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=e92e7568e1c5c8ef",
-   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/electrical-engineer-58555",
-   "company_url": "https://www.tetratech.com/",
-   "found_by": [
-    "field engineer construction"
-   ],
-   "description_snippet": "The Opportunity: Tetra Tech is adding an Electrical Engineer to our engineering team based in Phoenix or Tucson, Arizona. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the world’s most complex challenges. Our industry-leading experts in engineering and consulting are committed to driving positive change in communities around the world. For over 50 years, we have been at the forefront of innovation and sustainability. Today we stand as a market leader, offering cutting-edge solutions in water, environment, energy, and international development. Our work has improved more t"
-  },
-  {
-   "id": "li-4503307665",
-   "dedupe_key": "56e8b891e412c00b",
-   "title": "Sr Field Engineer",
-   "company": "DPR Construction",
-   "location": "Rayville, LA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "DPR Construction",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503307665",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503307665",
-   "company_url": "https://www.linkedin.com/company/dpr-construction-inc",
-   "found_by": [
-    "field engineer construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4503325040",
-   "dedupe_key": "65787db2e66c9191",
-   "title": "Project Engineer",
-   "company": "DPR Construction",
-   "location": "Phoenix, AZ, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "DPR Construction",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503325040",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503325040",
-   "company_url": "https://www.linkedin.com/company/dpr-construction-inc",
-   "found_by": [
-    "field engineer construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4503314445",
-   "dedupe_key": "db318f7c70501fc4",
-   "title": "Electrical Field Engineer - Power Construction",
-   "company": "Kiewit",
-   "location": "Greater Alexandria, Louisiana",
-   "is_remote": false,
-   "job_type": null,
-   "level": "entry",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Kiewit",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503314445",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503314445",
-   "company_url": "https://www.linkedin.com/company/kiewit",
-   "found_by": [
-    "field engineer construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4503306703",
-   "dedupe_key": "4677f8cc46b35ece",
-   "title": "Electrical Field Engineer - Power Construction",
-   "company": "Kiewit",
-   "location": "Shreveport, LA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "entry",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Kiewit",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-19",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503306703",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503306703",
-   "company_url": "https://www.linkedin.com/company/kiewit",
-   "found_by": [
-    "field engineer construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504192070",
-   "dedupe_key": "89922eaba190698a",
-   "title": "Senior Commissioning Engineer I - Data Center Construction",
-   "company": "Mortenson",
-   "location": "Miami, TX, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Mortenson",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504192070",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504192070",
-   "company_url": "https://www.linkedin.com/company/mortenson",
-   "found_by": [
-    "field engineer construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4462023423",
-   "dedupe_key": "7bd25cf9fcdcdfff",
-   "title": "Project Engineer",
-   "company": "Clark Construction Group",
-   "location": "Reno, NV, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Clark Construction",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4462023423",
-   "apply_url": "https://www.linkedin.com/jobs/view/4462023423",
-   "company_url": "https://www.linkedin.com/company/clarkconstructiongroup",
-   "found_by": [
-    "Clark Construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4455527951",
-   "dedupe_key": "53a3b46ca5ae6708",
-   "title": "Estimator",
-   "company": "Clark Construction Group",
-   "location": "Walnut Creek, CA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Clark Construction",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-17",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4455527951",
-   "apply_url": "https://www.linkedin.com/jobs/view/4455527951",
-   "company_url": "https://www.linkedin.com/company/clarkconstructiongroup",
-   "found_by": [
-    "Clark Construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "in-7e7cb5b078a8b065",
-   "dedupe_key": "f35fc221a3d90b11",
-   "title": "Heavy Civil Superintendent I",
-   "company": "Granite Construction",
-   "location": "Anchorage, AK, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Granite Construction",
-   "firm_category": "contractor",
-   "relevance": 7,
-   "salary": "$101k–$152k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=7e7cb5b078a8b065",
-   "apply_url": "https://granite.wd1.myworkdayjobs.com/careers/job/Anchorage-Alaska/Superintendent-I_R0000008563",
-   "company_url": "https://www.graniteconstruction.com/",
-   "found_by": [
-    "Granite Construction"
-   ],
-   "description_snippet": "Building a career at Granite may be the most valuable thing you could do... Find your dream job today, and be part of something great. Our most powerful partnership is the one we have with our employees. Our people are our most valued asset and the foundation of Granite’s century-old success. We’re building more than infrastructure; we are building your future. General Summary This position is responsible for providing on-site “functional” (i.e. structures, concrete, underground, etc.) supervision of a project. Essential Job Accountabilities Comprehend and administer a safety program that prov"
-  },
-  {
-   "id": "in-6b61f3e93e8ada31",
-   "dedupe_key": "9932c8318eb9c9e9",
-   "title": "Estimator II",
-   "company": "Granite Construction",
-   "location": "Everett, WA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "unspecified",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Granite Construction",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": "$101k–$152k/yr",
-   "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
-   "sources": [
-    "indeed",
-    "linkedin"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=6b61f3e93e8ada31",
-   "apply_url": "https://granite.wd1.myworkdayjobs.com/careers/job/Everett-Washington/Estimator-II_R0000008635",
-   "company_url": "https://www.graniteconstruction.com/",
-   "found_by": [
-    "Granite Construction"
-   ],
-   "description_snippet": "Building a career at Granite may be the most valuable thing you could do... Find your dream job today, and be part of something great. Our most powerful partnership is the one we have with our employees. Our people are our most valued asset and the foundation of Granite’s century-old success. We’re building more than infrastructure; we are building your future. General Summary This position is responsible for developing detailed and accurate cost estimates for projects as assigned by the local estimating manager. Essential Job Accountabilities Analyze project plans and specifications to ensure"
-  },
-  {
-   "id": "in-0f32fbdd0d39b519",
-   "dedupe_key": "eeef3f98775ce627",
-   "title": "Heavy Civil Construction Project Manager",
-   "company": "Granite Construction",
-   "location": "Everson, WA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Granite Construction",
-   "firm_category": "contractor",
    "relevance": 11,
-   "salary": "$106k–$159k/yr",
+   "salary": null,
    "date_posted": "2026-12-18",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "indeed",
     "linkedin"
    ],
-   "job_url": "https://www.indeed.com/viewjob?jk=0f32fbdd0d39b519",
-   "apply_url": "https://granite.wd1.myworkdayjobs.com/careers/job/Everson-Washington/Heavy-Civil-Construction-Project-Manager_R0000008636-1",
-   "company_url": "https://www.graniteconstruction.com/",
+   "job_url": "https://www.linkedin.com/jobs/view/4468596237",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468596237",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
    "found_by": [
-    "Granite Construction"
+    "Arcadis"
    ],
-   "description_snippet": "Building a career at Granite may be the most valuable thing you could do... Find your dream job today, and be part of something great. Our most powerful partnership is the one we have with our employees. Our people are our most valued asset and the foundation of Granite’s century-old success. We’re building more than infrastructure; we are building your future. General Summary This position is responsible for the overall direction, completion, and financial outcome of construction projects up to $15 million in size. Essential Job Accountabilities Perform accurate project revenue and cost finan"
+   "description_snippet": null
   },
   {
-   "id": "li-4450932828",
-   "dedupe_key": "a611143b909f1179",
-   "title": "Estimator II",
-   "company": "Granite Construction",
-   "location": "Metropolitan Fresno",
+   "id": "li-4486224535",
+   "dedupe_key": "62fa66bbc0a5773c",
+   "title": "Project Industrial Water Wastewater Process Engineer",
+   "company": "Arcadis",
+   "location": "Raleigh, NC, USA",
    "is_remote": false,
    "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486224535",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486224535",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468901036",
+   "dedupe_key": "4196cd77652ee4fa",
+   "title": "Senior Industrial Water Wastewater Process Engineer",
+   "company": "Arcadis",
+   "location": "Atlanta, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468901036",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468901036",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468903016",
+   "dedupe_key": "3eae52e2a75634fc",
+   "title": "Project Industrial Water Wastewater Process Engineer",
+   "company": "Arcadis",
+   "location": "Philadelphia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468903016",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468903016",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468589868",
+   "dedupe_key": "1d1b42f9d0366ca6",
+   "title": "Industrial Water Wastewater Process Engineer",
+   "company": "Arcadis",
+   "location": "Raleigh, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468589868",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468589868",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468597208",
+   "dedupe_key": "74a26c5755e8f6e2",
+   "title": "Project Industrial Water Wastewater Process Engineer",
+   "company": "Arcadis",
+   "location": "Irvine, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468597208",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468597208",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4458496153",
+   "dedupe_key": "6c0a490920c12ff5",
+   "title": "Senior Sediment Remediation Engineer",
+   "company": "Arcadis",
+   "location": "Novi, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "environmental"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4458496153",
+   "apply_url": "https://www.linkedin.com/jobs/view/4458496153",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4459516896",
+   "dedupe_key": "72462c02c3d1d85e",
+   "title": "Roadway Engineer - Mississippi",
+   "company": "Arcadis",
+   "location": "Jackson, MS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4459516896",
+   "apply_url": "https://www.linkedin.com/jobs/view/4459516896",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4476455084",
+   "dedupe_key": "6b96ac49e8b4c390",
+   "title": "Senior Civil Engineer",
+   "company": "Arcadis",
+   "location": "Indianapolis, IN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Arcadis",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4476455084",
+   "apply_url": "https://www.linkedin.com/jobs/view/4476455084",
+   "company_url": "https://nl.linkedin.com/company/arcadis",
+   "found_by": [
+    "Arcadis"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-ddb1faffae6f96b0",
+   "dedupe_key": "a5597308812c65c3",
+   "title": "Florida Water Resources Market Sector Lead",
+   "company": "STV Group",
+   "location": "Jupiter, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 8,
+   "salary": "$156k–$179k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=ddb1faffae6f96b0",
+   "apply_url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Jupiter-Florida/Florida-Water-Resources-Market-Sector-Lead_JR6717",
+   "company_url": "http://www.stvinc.com/",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": "STV is seeking a Florida Water Resources Market Sector Lead to strengthen client relationships, lead complex water resources assignments, and expand our practice across Florida. The role combines hands-on project leadership with strategic market development, particularly for water management districts, municipalities, counties, and utilities. The lead will help deliver resilient stormwater, flood protection, pump station, reservoir, and water-control infrastructure while building an integrated pipeline of opportunities for STV’s multidisciplinary teams. Key responsibilities Lead Florida water "
+  },
+  {
+   "id": "li-4502540930",
+   "dedupe_key": "551eadfa5dc9e999",
+   "title": "Roadway Engineering Specialist",
+   "company": "STV",
+   "location": "Lawrence, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502540930",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502540930",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4468987140",
+   "dedupe_key": "7b46a03228030adc",
+   "title": "Drainage Design Specialist",
+   "company": "STV",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4468987140",
+   "apply_url": "https://www.linkedin.com/jobs/view/4468987140",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4441066161",
+   "dedupe_key": "e97c4df586dd6fb0",
+   "title": "Lead Water Resources Engineer/Project Manager",
+   "company": "STV",
+   "location": "Owings Mills, MD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4441066161",
+   "apply_url": "https://www.linkedin.com/jobs/view/4441066161",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4441062329",
+   "dedupe_key": "983d611f0189550e",
+   "title": "Lead Water Resources Engineer/Project Manager",
+   "company": "STV",
+   "location": "Greater Richmond Region",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4441062329",
+   "apply_url": "https://www.linkedin.com/jobs/view/4441062329",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4420751770",
+   "dedupe_key": "6a4804fed24cd914",
+   "title": "Structural Engineering Specialist",
+   "company": "STV",
+   "location": "Philadelphia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4420751770",
+   "apply_url": "https://www.linkedin.com/jobs/view/4420751770",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4420751771",
+   "dedupe_key": "dac54e98b0bf7c14",
+   "title": "Structural Engineering Specialist",
+   "company": "STV",
+   "location": "Douglassville, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4420751771",
+   "apply_url": "https://www.linkedin.com/jobs/view/4420751771",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485042056",
+   "dedupe_key": "ca1332751879dd17",
+   "title": "Roadway Engineering Specialist",
+   "company": "STV",
+   "location": "Lexington, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485042056",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485042056",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4485031538",
+   "dedupe_key": "064555575bf0db01",
+   "title": "Roadway Engineering Specialist",
+   "company": "STV",
+   "location": "Louisville, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-17",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4485031538",
+   "apply_url": "https://www.linkedin.com/jobs/view/4485031538",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "STV engineering"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-89c462363fa89ca4",
+   "dedupe_key": "c8d5139ce1d0b073",
+   "title": "CEI Inspector",
+   "company": "Mott MacDonald",
+   "location": "Pensacola, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
    "level": "unspecified",
    "disciplines": [
     "construction"
    ],
    "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Granite Construction",
-   "firm_category": "contractor",
-   "relevance": 6,
+   "employer_type": "consulting_firm",
+   "target_firm": "Mott MacDonald",
+   "firm_category": "design",
+   "relevance": 7,
    "salary": null,
-   "date_posted": "2026-12-17",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4450932828",
-   "apply_url": "https://www.linkedin.com/jobs/view/4450932828",
-   "company_url": "https://www.linkedin.com/company/granite-construction",
+   "job_url": "https://www.indeed.com/viewjob?jk=89c462363fa89ca4",
+   "apply_url": "https://www.mottmac.com/en-gb/careers/explore-our-careers/cei-inspector-18795/",
+   "company_url": "http://www.mottmac.com/careers",
    "found_by": [
-    "Granite Construction"
+    "Mott MacDonald"
    ],
-   "description_snippet": null
+   "description_snippet": "Location Pensacola, Florida, United States Country United States Contract type Regular (US only) Work pattern Full Time Market Transport Discipline Surveying inspection and field services Job ref 18795 Recruiter contact Leigha Tipley Apply now At Mott MacDonald, we are driven by purpose and powered by brilliant people. As a trusted engineering, management, and development consultancy, we work with clients to solve complex challenges and deliver sustainable outcomes that make a meaningful difference for the communities we serve. When you join us as an experienced professional, you will bring yo"
   },
   {
-   "id": "li-4503909262",
-   "dedupe_key": "26bbe6efa95c0e72",
-   "title": "Senior Estimator (North Texas) - Austin Commercial",
-   "company": "Austin Industries",
-   "location": "Dallas, TX, USA",
+   "id": "in-1ec213d3242de267",
+   "dedupe_key": "dc3184a0847baf9f",
+   "title": "Senior CEI Inspector",
+   "company": "Mott MacDonald",
+   "location": "Pensacola, FL, USA",
    "is_remote": false,
-   "job_type": null,
+   "job_type": "fulltime",
    "level": "senior",
    "disciplines": [
     "construction"
    ],
    "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Austin Industries",
-   "firm_category": "contractor",
-   "relevance": 6,
+   "employer_type": "consulting_firm",
+   "target_firm": "Mott MacDonald",
+   "firm_category": "design",
+   "relevance": 7,
    "salary": null,
-   "date_posted": "2026-12-17",
-   "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
    "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=1ec213d3242de267",
+   "apply_url": "https://www.mottmac.com/en-gb/careers/explore-our-careers/senior-cei-inspector-18797/",
+   "company_url": "http://www.mottmac.com/careers",
+   "found_by": [
+    "Mott MacDonald"
+   ],
+   "description_snippet": "Location Pensacola, Florida, United States Country United States Contract type Regular (US only) Work pattern Full Time Market Transport Discipline Surveying inspection and field services Job ref 18797 Recruiter contact Leigha Tipley Apply now At Mott MacDonald, we are driven by purpose and powered by brilliant people. As a trusted engineering, management, and development consultancy, we work with clients to solve complex challenges and deliver sustainable outcomes that make a meaningful difference for the communities we serve. When you join us as an experienced professional, you will bring yo"
+  },
+  {
+   "id": "in-ade87a8a35b5f6e5",
+   "dedupe_key": "7b504c483552f99e",
+   "title": "Senior Project Manager Ports Coastal and Offshore",
+   "company": "Mott MacDonald",
+   "location": "Seattle, WA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Mott MacDonald",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": "$156k–$190k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T06:11:20Z",
+   "last_seen": "2026-12-19T06:11:20Z",
+   "sources": [
+    "indeed",
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4503909262",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503909262",
-   "company_url": "https://www.linkedin.com/company/austin-industries",
+   "job_url": "https://www.indeed.com/viewjob?jk=ade87a8a35b5f6e5",
+   "apply_url": "https://www.mottmac.com/en-gb/careers/explore-our-careers/senior-project-manager-ports-coastal-and-offshore-18873/",
+   "company_url": "http://www.mottmac.com/careers",
    "found_by": [
-    "Austin Industries"
+    "Mott MacDonald"
    ],
-   "description_snippet": null
+   "description_snippet": "Location Seattle, Washington, United States Country United States Contract type Regular (US only) Work pattern Full Time Market Transport Discipline Maritime Job ref 18873 Recruiter contact Adrienne Grego Apply now At Mott MacDonald, we are driven by purpose and powered by brilliant people. As a trusted engineering, management, and development consultancy, we work with clients to solve complex challenges and deliver sustainable outcomes that make a meaningful difference for the communities we serve. When you join us as an experienced professional, you will bring your expertise to work that mat"
   }
  ]
 }
