@@ -1,14 +1,14 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-19T17:02:08Z",
- "duration_seconds": 202.2,
+ "ran_at": "2026-12-19T20:15:41Z",
+ "duration_seconds": 202.7,
  "searches": 20,
- "rows_scraped": 367,
- "rows_kept": 185,
- "rows_dropped": 182,
- "new_jobs": 86,
+ "rows_scraped": 396,
+ "rows_kept": 88,
+ "rows_dropped": 308,
+ "new_jobs": 23,
  "pruned": 0,
- "total_jobs": 6284,
+ "total_jobs": 6307,
  "errors_by_site": {
   "linkedin": 9
  },
@@ -19,12 +19,12 @@
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "water resources engineer",
+   "search": "stormwater engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "stormwater engineer",
+   "search": "bridge engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
@@ -34,7 +34,7 @@
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "civil designer",
+   "search": "field engineer construction",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
