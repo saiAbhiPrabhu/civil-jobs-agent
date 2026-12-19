@@ -1,50 +1,420 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T20:15:41Z",
+ "generated_at": "2026-12-19T23:05:35Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-19T20:15:41Z",
-  "duration_seconds": 202.7,
+  "ran_at": "2026-12-19T23:05:35Z",
+  "duration_seconds": 146.3,
   "searches": 20,
-  "rows_scraped": 396,
-  "rows_kept": 88,
-  "rows_dropped": 308,
-  "new_jobs": 23,
+  "rows_scraped": 238,
+  "rows_kept": 48,
+  "rows_dropped": 190,
+  "new_jobs": 11,
   "pruned": 0,
-  "total_jobs": 6307,
+  "total_jobs": 6318,
   "errors_by_site": {
-   "linkedin": 9
+   "linkedin": 11
   },
   "sample_errors": [
+   {
+    "search": "civil engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "civil engineering intern",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
    {
     "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "stormwater engineer",
+    "search": "geotechnical engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "bridge engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "engineer in training civil",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "field engineer construction",
+    "search": "land development engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 6307,
+ "count": 6318,
  "jobs": [
+  {
+   "id": "li-4503381602",
+   "dedupe_key": "41235091707911f2",
+   "title": "Civil Engineer",
+   "company": "Elite Executive Solutions LLC",
+   "location": "Portland, OR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503381602",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503381602",
+   "company_url": "https://www.linkedin.com/company/elite-executive-solutions-llc",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504374768",
+   "dedupe_key": "33e69f66905000b5",
+   "title": "Civil Engineer in Training",
+   "company": "Stoeppelwerth & Associates Inc.",
+   "location": "Fishers, IN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504374768",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504374768",
+   "company_url": "https://www.linkedin.com/company/stoeppelwerth-&-associates-inc.",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499052366",
+   "dedupe_key": "df603fdb6cb66fb7",
+   "title": "Senior Structural Engineer",
+   "company": "LaBeau Collective Talent Partners",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499052366",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499052366",
+   "company_url": "https://www.linkedin.com/company/labeau-collective-talent-partners",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502801354",
+   "dedupe_key": "f9f8d61e42264e06",
+   "title": "Wastewater Project Manager",
+   "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
+   "location": "Rapid City, SD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502801354",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502801354",
+   "company_url": "https://www.linkedin.com/company/ae2s",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-838e5d9f115c63e3",
+   "dedupe_key": "b353dbf0d2faf3df",
+   "title": "Field Engineer",
+   "company": "Balfour Beatty",
+   "location": "Rincon, GA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Balfour Beatty",
+   "firm_category": "contractor",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=838e5d9f115c63e3",
+   "apply_url": "https://jobs.dayforcehcm.com/en-US/balfourbeatty/CANDIDATEPORTALBUILDINGCIVILS/jobs/9285",
+   "company_url": "https://www.balfourbeattycareers.com",
+   "found_by": [
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction"
+   ],
+   "description_snippet": "Become Part of Our Team As an industry leader Balfour Beatty offers employees a comprehensive benefits package with competitive salaries and more including: Medical, Dental, Vision and Life Insurance Health Savings Account 401(k) with company match Flexible Spending Accounts (Dependent & Medical Reimbursement) Vacation Time Sick Time Holidays Position Summary: The primary role of the Field Engineer is to assist the Project Engineer and Superintendent with the planning and daily execution of the project. Responsible for maintaining certain aspects of the project schedule as assigned by the Proj"
+  },
+  {
+   "id": "li-4427092390",
+   "dedupe_key": "6c28100fa084ca23",
+   "title": "Bridge Inspection Team Leader",
+   "company": "Benesch",
+   "location": "Greater Boston",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4427092390",
+   "apply_url": "https://www.linkedin.com/jobs/view/4427092390",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "Brasfield & Gorrie"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4483558066",
+   "dedupe_key": "1bc5e594a77b8512",
+   "title": "Senior Estimator",
+   "company": "PCL Construction",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "PCL Construction",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4483558066",
+   "apply_url": "https://www.linkedin.com/jobs/view/4483558066",
+   "company_url": "https://ca.linkedin.com/company/pcl-construction",
+   "found_by": [
+    "PCL Construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4374672216",
+   "dedupe_key": "8303934fea9ef400",
+   "title": "Senior Estimator",
+   "company": "Swinerton",
+   "location": "Santa Ana, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Swinerton",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4374672216",
+   "apply_url": "https://www.linkedin.com/jobs/view/4374672216",
+   "company_url": "https://www.linkedin.com/company/swinerton",
+   "found_by": [
+    "Swinerton"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4374616991",
+   "dedupe_key": "173c206b48875fdf",
+   "title": "Estimator",
+   "company": "Swinerton",
+   "location": "Santa Ana, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Swinerton",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4374616991",
+   "apply_url": "https://www.linkedin.com/jobs/view/4374616991",
+   "company_url": "https://www.linkedin.com/company/swinerton",
+   "found_by": [
+    "Swinerton"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4415105372",
+   "dedupe_key": "4c7f3797cb205cb0",
+   "title": "Drywall Estimator",
+   "company": "Swinerton",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Swinerton",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4415105372",
+   "apply_url": "https://www.linkedin.com/jobs/view/4415105372",
+   "company_url": "https://www.linkedin.com/company/swinerton",
+   "found_by": [
+    "Swinerton"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4443013107",
+   "dedupe_key": "5d1768427b636e82",
+   "title": "Project Manager - Structures / Bridges",
+   "company": "Benesch",
+   "location": "Cincinnati, OH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Benesch",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-19T23:05:35Z",
+   "last_seen": "2026-12-19T23:05:35Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4443013107",
+   "apply_url": "https://www.linkedin.com/jobs/view/4443013107",
+   "company_url": "https://www.linkedin.com/company/benesch",
+   "found_by": [
+    "Brasfield & Gorrie"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-204be290bdf4a364",
    "dedupe_key": "6c2133795b5fca38",
@@ -11861,7 +12231,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "indeed"
    ],
@@ -12829,7 +13199,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "linkedin"
    ],
@@ -12861,7 +13231,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "linkedin"
    ],
@@ -17369,7 +17739,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T12:02:21Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "linkedin"
    ],
@@ -18979,7 +19349,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T06:11:20Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -20327,7 +20697,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -20362,7 +20732,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -22095,14 +22465,16 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=e386bd898ce422f7",
    "apply_url": "https://recruiting2.ultipro.com/AUS1003AUIN/JobBoard/611d5a38-76c4-4f66-a55f-2bc012d98024/OpportunityDetail?opportunityId=5926ad49-d460-40f4-b52b-7c42596384a6&postingId=8e77fc1d-cfe9-4bdf-8cbe-d0eb729903a4",
    "company_url": "https://www.indeed.com/cmp/Austin-Bridge-&-Road",
    "found_by": [
+    "Brasfield & Gorrie",
     "engineer in training civil"
    ],
    "description_snippet": "Austin Industries is one of the nation’s largest, most diversified U.S.-based construction companies. With more than 8,000 employee-owners, Austin Industries provides nearly every type of civil, commercial and industrial construction services through the expertise of our operating companies: Austin Bridge & Road, Austin Commercial and Austin Industrial. Austin Bridge & Road has an outstanding opportunity for a Contract Controls Manager in Austin, Texas . The Contract Controls Manager will be embedded with the project team for a large, complex highway construction project and will provide day-t"
@@ -24710,14 +25082,16 @@
    "salary": "$102k–$126k/yr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=3869ff3c5f027057",
    "apply_url": "https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15372&lang=en_US&jobPipeline=Indeed",
    "company_url": "http://www.pcl.com",
    "found_by": [
+    "PCL Construction",
     "construction engineer",
     "engineer in training civil"
    ],
@@ -43178,7 +43552,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T22:48:43Z",
-   "last_seen": "2026-12-17T22:48:43Z",
+   "last_seen": "2026-12-19T23:05:35Z",
    "sources": [
     "linkedin"
    ],
@@ -43186,7 +43560,13 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4491960144",
    "company_url": "https://www.linkedin.com/company/urban-infraconstruction-llc",
    "found_by": [
-    "field engineer construction"
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
