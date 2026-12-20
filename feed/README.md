@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-20T01:55:33Z UTC** · 6349 open roles tracked · 31 new in the last run.
+Updated **2026-12-20T08:08:24Z UTC** · 6352 open roles tracked · 3 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,13 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | IMEG | Civil Engineering New Graduate / Bettendorf, IA | Bettendorf, IA, USA | general civil | 2026-12-18 09:33 | [Apply](https://www.linkedin.com/jobs/view/4486543385) |
 | 🎯 HDR | Bridge EIT / Designer | Rocky Hill, CT, USA | structural | 2026-12-18 09:33 | [Apply](https://www.linkedin.com/jobs/view/4374062679) |
 
-## 🧱 Other levels (5115)
+## 🧱 Other levels (5118)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| DEPCOM Power, Inc | Project Engineer Manager, Civil | Atlanta, GA, USA | construction | 2026-12-20 08:08 | [Apply](https://www.linkedin.com/jobs/view/4502805911) |
+| DEPCOM Power, Inc | Project Engineer Manager, Civil | Katy, TX, USA | construction | 2026-12-20 08:08 | [Apply](https://www.linkedin.com/jobs/view/4502823117) |
+| 🎯 JMT | Traffic Project Manager | Greater Orlando | transportation | 2026-12-20 08:08 | [Apply](https://www.linkedin.com/jobs/view/4485553776) |
 | 🏛️ City of Tallahassee | Senior Civil Engineer | Tallahassee, FL, USA | general civil | 2026-12-20 01:55 | [Apply](https://cotjobs.psft.talgov.com/psc/aplyonl/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=183678&PostingSeq=1) |
 | Speath Engineering | Civil Engineer | Fort Myers, FL, USA | general civil | 2026-12-20 01:55 | [Apply](https://www.indeed.com/viewjob?jk=e83f2533e93f84dd) |
 | Positive Energy, LLC. | Lead Civil & Commercial Excavation Manager | Troy, MI, USA | general civil | 2026-12-20 01:55 | [Apply](https://www.linkedin.com/jobs/view/4503391463) |
@@ -465,12 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | Atlas | Senior Bridge Engineer | Duluth, GA, USA | structural | 2026-12-19 15:09 | [Apply](https://www.linkedin.com/jobs/view/4486992412) |
 | 🏛️ State of South Carolina | Transportation Engineer III - Reclamation Engineer PE (61035573) | SC, USA | transportation | 2026-12-19 15:09 | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5583986/transportation-engineer-iii-reclamation-engineer-pe-61035573) |
 | CSR Engineering | Civil Transportation Engineer in Tennessee | Pleasant View, TN, USA | transportation | 2026-12-19 15:09 | [Apply](https://csrengineering.bamboohr.com/careers/25?source=indeed&src=indeed&postedDate=2024-10-21) |
-| French & Parrello | Transportation Engineering Project Manager | Township of Wall, NJ, USA | transportation | 2026-12-19 15:09 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&ccId=19000101_000001&jobId=637252&source=IN&lang=en_US) |
-| Keller Associates, Inc. | Transportation/Civil Project Engineer EI | Pocatello, ID, USA | transportation, construction | 2026-12-19 15:09 | [Apply](https://kellerassociates.bamboohr.com/careers/421?source=indeed&src=indeed&postedDate=2026-08-10) |
-| French & Parrello | Senior Transportation Engineering Project Manager | Township of Wall, NJ, USA | transportation | 2026-12-19 15:09 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bab2611-6eca-4dda-bd57-f4dea7b477ff&ccId=19000101_000001&jobId=637253&source=IN&lang=en_US) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 5 failed searches
+- linkedin: 10 failed searches
 
 </details>

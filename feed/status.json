@@ -1,40 +1,40 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-20T01:55:33Z",
- "duration_seconds": 137.8,
+ "ran_at": "2026-12-20T08:08:24Z",
+ "duration_seconds": 123.3,
  "searches": 20,
- "rows_scraped": 298,
- "rows_kept": 74,
- "rows_dropped": 224,
- "new_jobs": 31,
+ "rows_scraped": 165,
+ "rows_kept": 12,
+ "rows_dropped": 153,
+ "new_jobs": 3,
  "pruned": 0,
- "total_jobs": 6349,
+ "total_jobs": 6352,
  "errors_by_site": {
-  "linkedin": 5
+  "linkedin": 10
  },
  "sample_errors": [
   {
-   "search": "Stantec",
+   "search": "water resources engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "Kimley-Horn",
+   "search": "bridge engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "HDR Inc",
+   "search": "engineer in training civil",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "Tetra Tech",
+   "search": "field engineer construction",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "Burns & McDonnell",
+   "search": "HR Green",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
