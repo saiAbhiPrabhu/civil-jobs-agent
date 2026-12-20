@@ -1,40 +1,35 @@
 {
- "mode": "deep",
- "ran_at": "2026-12-20T15:26:46Z",
- "duration_seconds": 998.5,
- "searches": 54,
- "rows_scraped": 2957,
- "rows_kept": 1258,
- "rows_dropped": 1699,
- "new_jobs": 283,
+ "mode": "hourly",
+ "ran_at": "2026-12-20T19:19:50Z",
+ "duration_seconds": 254.4,
+ "searches": 20,
+ "rows_scraped": 507,
+ "rows_kept": 211,
+ "rows_dropped": 296,
+ "new_jobs": 52,
  "pruned": 0,
- "total_jobs": 6712,
+ "total_jobs": 6764,
  "errors_by_site": {
-  "linkedin": 42
+  "linkedin": 4
  },
  "sample_errors": [
-  {
-   "search": "civil engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "civil engineering intern",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
   {
    "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "traffic engineer",
+   "search": "engineer in training civil",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "water resources engineer",
+   "search": "construction engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "Hensel Phelps",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
