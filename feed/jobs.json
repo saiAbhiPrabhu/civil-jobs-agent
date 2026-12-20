@@ -1,50 +1,1050 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T23:05:35Z",
+ "generated_at": "2026-12-20T01:55:33Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-19T23:05:35Z",
-  "duration_seconds": 146.3,
+  "ran_at": "2026-12-20T01:55:33Z",
+  "duration_seconds": 137.8,
   "searches": 20,
-  "rows_scraped": 238,
-  "rows_kept": 48,
-  "rows_dropped": 190,
-  "new_jobs": 11,
+  "rows_scraped": 298,
+  "rows_kept": 74,
+  "rows_dropped": 224,
+  "new_jobs": 31,
   "pruned": 0,
-  "total_jobs": 6318,
+  "total_jobs": 6349,
   "errors_by_site": {
-   "linkedin": 11
+   "linkedin": 5
   },
   "sample_errors": [
    {
-    "search": "civil engineer",
+    "search": "Stantec",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "civil engineering intern",
+    "search": "Kimley-Horn",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "transportation engineer",
+    "search": "HDR Inc",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "geotechnical engineer",
+    "search": "Tetra Tech",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "land development engineer",
+    "search": "Burns & McDonnell",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 6318,
+ "count": 6349,
  "jobs": [
+  {
+   "id": "in-a1985ae09b8e4c46",
+   "dedupe_key": "a43563400802c72d",
+   "title": "Senior Civil Engineer",
+   "company": "City of Tallahassee",
+   "location": "Tallahassee, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": "$62/hr",
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=a1985ae09b8e4c46",
+   "apply_url": "https://cotjobs.psft.talgov.com/psc/aplyonl/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=183678&PostingSeq=1",
+   "company_url": "http://www.talgov.com",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": "Job Specifications ---------------------- SENIOR CIVIL ENGINEER ========================= City Classification: Program Engineer P1 Underground Utilities & Public Infrastructure | Public Infrastructure Engineering ABOUT THE CITY OF TALLAHASSEE --------------------------------- Tallahassee, a diverse community of nearly 200,000 residents, is the state capital and home to Florida A&M University, Florida State University, and Tallahassee State College. It is known for its national forest, freshwater lakes, and abundant parks and recreational activities. Located in the north-central portion of the "
+  },
+  {
+   "id": "in-e83f2533e93f84dd",
+   "dedupe_key": "9a0da5789c5cb014",
+   "title": "Civil Engineer",
+   "company": "Speath Engineering",
+   "location": "Fort Myers, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": "$80k–$110k/yr",
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=e83f2533e93f84dd",
+   "apply_url": "https://www.indeed.com/viewjob?jk=e83f2533e93f84dd",
+   "company_url": "http://speathengineering.com/",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Speath Engineering is in need of a Civil Engineer in our Fort Myers Office. Tied of the same old routine? Have you been pigeonholed into doing only one specific type of task or one type of project? Looking for new challenges and opportunities to be part of a vast variety of projects? Want more responsibility and to take the lead on exciting projects? Come talk with us! We are looking for someone to take a key position to help develop, operate, and grow our Fort Myers office team on our existing team backbone. POSITION: Works directly with the Principal Engineer, Staff Engineers, and Engineerin"
+  },
+  {
+   "id": "li-4503391463",
+   "dedupe_key": "485e2105abdeab50",
+   "title": "Lead Civil & Commercial Excavation Manager",
+   "company": "Positive Energy, LLC.",
+   "location": "Troy, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503391463",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503391463",
+   "company_url": "https://www.linkedin.com/company/we-are-positive-energy",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "geotechnical engineer",
+    "land development engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502807305",
+   "dedupe_key": "26f6f48eece40553",
+   "title": "Senior Structural Engineer",
+   "company": "Lectrus Holding Corp",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502807305",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502807305",
+   "company_url": "https://www.linkedin.com/company/lectrus-holding-corp",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-b371db4d15b25bfc",
+   "dedupe_key": "45418c348fb72290",
+   "title": "Transportation Engineering Technician Trainee - Randolph Co.",
+   "company": "State of West Virginia",
+   "location": "WV, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=b371db4d15b25bfc",
+   "apply_url": "https://www.governmentjobs.com/careers/wv/jobs/5584277/transportation-engineering-technician-trainee-randolph-co",
+   "company_url": "https://www.wv.gov",
+   "found_by": [
+    "construction engineer",
+    "field engineer construction",
+    "transportation engineer"
+   ],
+   "description_snippet": "Nature of Work ------------------ \\ \\ Disclaimer - this position will be considered classified-exempt and at will. \\ \\ No experience? No problem. We'll train you. Do you enjoy working outdoors, solving practical problems and seeing your work make a real difference? The West Virginia Division of Highways, District 8, is hiring a Transportation Engineering Technician Trainee to join its Utility Inspection Crew at District 8 Headquarters in Elkins, WV. In this entry-level role, you'll work alongside experienced crew members and learn how utility placement and relocation are planned, reviewed and "
+  },
+  {
+   "id": "li-4504372925",
+   "dedupe_key": "b7147e99dfe3c1be",
+   "title": "Structural Engineer",
+   "company": "AdvanSix",
+   "location": "Hopewell, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504372925",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504372925",
+   "company_url": "https://www.linkedin.com/company/advansix",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "geotechnical engineer",
+    "land development engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-683e9a89ecfb61da",
+   "dedupe_key": "8c0d5e46e1b1e706",
+   "title": "Early Career Mechanical Engineering- Summer 2027",
+   "company": "WSP",
+   "location": "Lawrenceville, NJ, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [],
+   "season": "Summer 2027",
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$73k–$98k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=683e9a89ecfb61da",
+   "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101518",
+   "company_url": "https://www.indeed.com/cmp/Wsp",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": "This Opportunity -------------------- WSP is currently initiating a search for a Full-Time Early Career Mechanical Engineer for our Lawrenceville, NJ office starting in Summer of 2027 . Be involved in projects with our Property & Buildings Team and be a part of a growing organization that meets our clients' objectives and solves their challenges. Takes part in providing local technical assistance for the design, development, building, testing, and inspecting of mechanical systems on infrastructure, building, and construction projects in the public and private sector. Tasks may include basic as"
+  },
+  {
+   "id": "in-b043f0f5b1dfcbec",
+   "dedupe_key": "6d9fce504f401f0a",
+   "title": "Senior Designer",
+   "company": "WSP",
+   "location": "Minneapolis, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=b043f0f5b1dfcbec",
+   "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101608",
+   "company_url": "https://www.indeed.com/cmp/Wsp",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": "This Opportunity -------------------- WSP USA has an exciting career opportunity for a Senior Designer to join our team in Minneapolis, MN . We are seeking an experienced, self-motivated professional with strong technical design capabilities, excellent communication skills, and a collaborative approach to project delivery. The Senior Designer will support a variety of engineering and industrial projects, working alongside multidisciplinary teams to develop detailed design drawings, 3D models, equipment layouts, piping plans, and construction documents. This role will involve collaborating clos"
+  },
+  {
+   "id": "in-e1d8c8d8049caef5",
+   "dedupe_key": "a277f4b590cc077e",
+   "title": "Senior Electrical Engineer",
+   "company": "WSP",
+   "location": "Arlington, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$145k–$212k/yr",
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=e1d8c8d8049caef5",
+   "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101593",
+   "company_url": "https://www.indeed.com/cmp/Wsp",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": "This Opportunity WSP is currently initiating a search for a Senior Electrical Engineer. While Arlington, VA is our preferred location, we will consider other WSP CONUS locations, including New York, NY; Pittsburgh, PA; San Antonio, TX; Huntsville, AL; Denver, CO; San Diego, CA; Tacoma, WA; Virginia Beach, VA; and Meridian, ID . Join the WSP USA Solutions Inc. team and contribute to a growing organization dedicated to delivering innovative solutions that help clients achieve their objectives and overcome complex challenges. Your Impact Determine well-defined methods for collecting, compiling, a"
+  },
+  {
+   "id": "in-ee0e5e83dadf8084",
+   "dedupe_key": "84da97ef787634ce",
+   "title": "Process Engineer",
+   "company": "Stantec",
+   "location": "Berkley, MI, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=ee0e5e83dadf8084",
+   "apply_url": "https://rr.jobsyn.org/26A1CD198A6D4236AE0E49D7D03CC75B1554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "Stantec’s Buildings team is on a mission to become the world’s leading integrated design practice. Our architects, engineers, interior designers, consultants, sustainability specialists, and technologists are passionate about the power of design. Our collaborative culture and our innovative, sustainable approach to projects help us create buildings that matter to our world. Together, we are enhancing the quality of life globally through design. Join us and design your place with Stantec. The process engineering group at Stantec, located in Berkely / Detroit, MI, works on various industrial pro"
+  },
+  {
+   "id": "in-eff8be80f1978e96",
+   "dedupe_key": "bd31bba9f9ca8ff4",
+   "title": "Senior Process Engineer",
+   "company": "Stantec",
+   "location": "Berkley, MI, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=eff8be80f1978e96",
+   "apply_url": "https://rr.jobsyn.org/DD40031494B44016ACE9F2ED7DB187E21554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "Stantec’s Buildings team is on a mission to become the world’s leading integrated design practice. Our architects, engineers, interior designers, consultants, sustainability specialists, and technologists are passionate about the power of design. Our collaborative culture and our innovative, sustainable approach to projects help us create buildings that matter to our world. Together, we are enhancing the quality of life globally through design. Join us and design your place with Stantec. The Berkely/Detroit, MI based process group at Stantec is consistently working on a wide variety of excitin"
+  },
+  {
+   "id": "li-4487366964",
+   "dedupe_key": "c274e8fbd181f76c",
+   "title": "Senior Water/Wastewater Project Manager",
+   "company": "HDR",
+   "location": "Albany, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487366964",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487366964",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460051644",
+   "dedupe_key": "4f032430f8ba334a",
+   "title": "Site Civil Team Lead",
+   "company": "HDR",
+   "location": "Round Rock, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460051644",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460051644",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4470308863",
+   "dedupe_key": "ead07e2c01da99f6",
+   "title": "Senior Instrument & Controls Engineer - Aviation & Federal",
+   "company": "Burns & McDonnell",
+   "location": "Kansas City, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4470308863",
+   "apply_url": "https://www.linkedin.com/jobs/view/4470308863",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Burns & McDonnell"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-81d9210292e921d2",
+   "dedupe_key": "e1227b4895bca9b9",
+   "title": "Early Career Plumbing Engineer - Buildings",
+   "company": "WSP",
+   "location": "Kansas City, MO, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$64k–$88k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=81d9210292e921d2",
+   "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101514",
+   "company_url": "https://www.indeed.com/cmp/Wsp",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": "This Opportunity WSP is currently initiating a search for a full-time Early Career Plumbing Engineer for our Kansas City, MO office. Be involved in projects with our Property & Buildings Team and be part of a growing organization that meets our clients' objectives and solves their challenges. This is an excellent opportunity for a recent graduate or early career engineering professional interested in developing their technical expertise in plumbing systems design for commercial, institutional, healthcare, educational, and other building projects. The selected candidate will work alongside expe"
+  },
+  {
+   "id": "in-f916749bc9098bae",
+   "dedupe_key": "c8def93f2b8d186a",
+   "title": "Data Center Mechanical Engineer, Assistant",
+   "company": "WSP",
+   "location": "Atlanta, GA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$68k–$94k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=f916749bc9098bae",
+   "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101595",
+   "company_url": "https://www.indeed.com/cmp/Wsp",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": "This Opportunity -------------------- WSP is currently initiating a search for a Full-Time Data Center Mechanical Engineer, Assistant for our Atlanta, GA office. Be involved in projects with our Property & Buildings Team and be a part of a growing organization that meets our clients' objectives and solves their challenges. Take part in providing local technical assistance for the design, development, building, testing, and inspecting of mechanical systems on infrastructure, building, and construction projects in the public and private sector. Tasks may include basic assistance with the researc"
+  },
+  {
+   "id": "li-4480153490",
+   "dedupe_key": "2a2c6c528a7acd55",
+   "title": "Assistant Vice President, Geotechnical Engineer",
+   "company": "WSP in the U.S.",
+   "location": "Louisville, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480153490",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480153490",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4486773544",
+   "dedupe_key": "cbd0460d9dca2792",
+   "title": "Transmission Line Project Engineer (Southeast) -Remote",
+   "company": "WSP in the U.S.",
+   "location": "Charlotte, NC, USA",
+   "is_remote": true,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486773544",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486773544",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4478803217",
+   "dedupe_key": "be8c5e3174f6d551",
+   "title": "Wastewater Treatment Plant Technician",
+   "company": "WSP in the U.S.",
+   "location": "Lakewood, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4478803217",
+   "apply_url": "https://www.linkedin.com/jobs/view/4478803217",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-2b1d1da6e9d30378",
+   "dedupe_key": "c5c1fbc30cff5964",
+   "title": "Senior Project Planner/Scheduler",
+   "company": "Stantec",
+   "location": "Cincinnati, OH, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=2b1d1da6e9d30378",
+   "apply_url": "https://rr.jobsyn.org/5DED1807D5114767A5E72573024309011554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "When you care deeply about the work you do, it’s rewarding to see it through from concept to completion. We partner with clients to provide both program management and construction management to strategize, plan, and implement projects that drive organizations forward. From hospitals and airports to university campuses, mass transit systems, water treatment facilities, mines, and wind farms, we've successfully managed thousands of projects. Joining our team, turning visionary ideas into reality, will shape your future—and the future of your community. We are strategizing, planning, and impleme"
+  },
+  {
+   "id": "in-556e53a4cc464f9a",
+   "dedupe_key": "66a4620062b873e1",
+   "title": "Plumbing Project Engineer-Mission Critical Facilities",
+   "company": "Stantec",
+   "location": "Chicago, IL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": "$103k–$149k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=556e53a4cc464f9a",
+   "apply_url": "https://rr.jobsyn.org/EA3D1D974E0B4E32B04BF48D5B979F4C1554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "Stantec’s Buildings team is on a mission to become the world’s leading integrated design practice. Our architects, engineers, interior designers, consultants, sustainability specialists, and technologists are passionate about the power of design. Our collaborative culture and our innovative, sustainable approach to projects help us create buildings that matter to our world. Together, we are enhancing the quality of life globally through design. Join us and design your place with Stantec. Your Opportunity The Plumbing Project Engineer performs basic technical and project management duties under"
+  },
+  {
+   "id": "in-d7681571bbea29e6",
+   "dedupe_key": "0080f4efb1a7b435",
+   "title": "Senior Plumbing Designer",
+   "company": "Stantec",
+   "location": "Stamford, CT, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$110k–$208k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=d7681571bbea29e6",
+   "apply_url": "https://rr.jobsyn.org/37564599A2504AD3A27D67B93603A7E71554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "Your Key Responsibilities Works in conjunction with the project design team from conceptual design through construction documents on the design of sanitary, vent, storm, domestic water distribution systems, purified water systems, medical gas systems, laboratory gas systems, natural gas systems, and basic fire protection systems. Specific to the design of these systems, the ideal candidate must be able to design, size, select, schedule, and specify the plumbing and fire sprinkler system components and equipment. Produces plumbing and fire sprinkler design documents using Revit and other releva"
+  },
+  {
+   "id": "in-4e2a7285b3c0bb2a",
+   "dedupe_key": "eed872a7e4c43bc1",
+   "title": "Plumbing Designer",
+   "company": "Stantec",
+   "location": "Stamford, CT, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$94k–$171k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=4e2a7285b3c0bb2a",
+   "apply_url": "https://rr.jobsyn.org/CCD35B10661841118E4AB2614B1293411554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "Stantec’s Buildings team is on a mission to become the world’s leading integrated design practice. Our architects, engineers, interior designers, consultants, sustainability specialists, and technologists are passionate about the power of design. Our collaborative culture and our innovative, sustainable approach to projects help us create buildings that matter to our world. Together, we are enhancing the quality of life globally through design. Join us and design your place with Stantec. Key Responsibilities Work in conjunction with the design team from conceptual design through construction d"
+  },
+  {
+   "id": "li-4486784708",
+   "dedupe_key": "e02358aa06d1e066",
+   "title": "Electrical EIT/Designer",
+   "company": "HDR",
+   "location": "Arlington, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4486784708",
+   "apply_url": "https://www.linkedin.com/jobs/view/4486784708",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502985354",
+   "dedupe_key": "3b3e364518adba76",
+   "title": "Transmission Line Project Engineer *",
+   "company": "HDR",
+   "location": "Wilmington, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502985354",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502985354",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-5ede3e9aedde9c4f",
+   "dedupe_key": "6f2c3d8c5209e9e5",
+   "title": "Environmental Scientist",
+   "company": "Tetra Tech",
+   "location": "Jacksonville, FL, USA",
+   "is_remote": false,
+   "job_type": "parttime",
+   "level": "unspecified",
+   "disciplines": [
+    "environmental"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=5ede3e9aedde9c4f",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/environmental-scientist-58558",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: Tetra Tech is seeking a part-time Environmental Scientist to support water quality modeling, environmental data analysis, and watershed management projects. This remote position will focus on applying statistical and geospatial tools to evaluate water quality conditions and support environmental restoration initiatives. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the world's most complex challenges. Our industry-leading experts in engineering and consulting are committed to driving positive change in communities around the world. For 60 years, we have b"
+  },
+  {
+   "id": "in-05306205ac05a106",
+   "dedupe_key": "3aa569a83082f5da",
+   "title": "Electrical Designer",
+   "company": "Tetra Tech",
+   "location": "AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=05306205ac05a106",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/electrical-designer-58556",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: Tetra Tech is adding an Electrical Designer to our engineering team based in Phoenix or Tucson, Arizona. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the world’s most complex challenges. Our industry-leading experts in engineering and consulting are committed to driving positive change in communities around the world. For over 50 years, we have been at the forefront of innovation and sustainability. Today we stand as a market leader, offering cutting-edge solutions in water, environment, energy, and international development. Our work has improved more t"
+  },
+  {
+   "id": "in-65aec7256b3cedbd",
+   "dedupe_key": "a6fd0ee9455a0d75",
+   "title": "Mechanical Project Engineer",
+   "company": "Tetra Tech",
+   "location": "AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=65aec7256b3cedbd",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/mechanical-project-engineer-58553",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: Tetra Tech is adding a Mechanical Project Engineer to our engineering team based in Arizona. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the world’s most complex challenges. Our industry-leading experts in engineering and consulting are committed to driving positive change in communities around the world. For over 50 years, we have been at the forefront of innovation and sustainability. Today we stand as a market leader, offering cutting-edge solutions in water, environment, energy, and international development. Our work has improved more than 625 mill"
+  },
+  {
+   "id": "in-202f77b4b13844d0",
+   "dedupe_key": "06fae98a384abf5a",
+   "title": "Electrical Designer",
+   "company": "Tetra Tech",
+   "location": "Salt Lake City, UT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=202f77b4b13844d0",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/electrical-designer-58546",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: Tetra Tech is adding a Senior Electrical Designer to our engineering team. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the world’s most complex challenges. Our industry-leading experts in engineering and consulting are committed to driving positive change in communities around the world. For over 50 years, we have been at the forefront of innovation and sustainability. Today we stand as a market leader, offering cutting-edge solutions in water, environment, energy, and international development. Our work has improved more than 625 million lives around t"
+  },
+  {
+   "id": "in-04d52120f0c39bfc",
+   "dedupe_key": "bf6033d01358d421",
+   "title": "Civil Engineer",
+   "company": "Tetra Tech",
+   "location": "Portland, OR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 10,
+   "salary": "$86k–$99k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=04d52120f0c39bfc",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/civil-engineer-58549",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: Tetra Tech is adding a Civil Engineer, EIT, to our water team based in Portland, Oregon. The successful candidate will provide engineering support to our water/wastewater group. This role contributes to the planning, design, permitting, and construction support of public utility systems while supporting senior engineers and project managers in delivering high-quality, compliant, and sustainable solutions. Essential Job Functions: The following duties are considered essential to the role. Reasonable accommodations may be made to enable individuals with disabilities to perform t"
+  },
+  {
+   "id": "in-1322c59fac86201f",
+   "dedupe_key": "c1e150d561bdf99b",
+   "title": "Computational Fluid Dynamic Engineer – Mission Critical",
+   "company": "Burns & McDonnell",
+   "location": "New Haven, CT, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$110k–$240k/yr",
+   "date_posted": "2026-12-18",
+   "first_seen": "2026-12-20T01:55:33Z",
+   "last_seen": "2026-12-20T01:55:33Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=1322c59fac86201f",
+   "apply_url": "https://rr.jobsyn.org/7B1ACDF998024D7EB0B35148A28E843A1554",
+   "company_url": "http://www.burnsmcd.com/careers",
+   "found_by": [
+    "Burns & McDonnell"
+   ],
+   "description_snippet": "Description Burns & McDonnell is a company comprised of more than 14,000 engineers, architects, construction professionals, scientists, consultants, and entrepreneurs with offices across the country and throughout the world. Burns & McDonnell’s Mission Critical team was ranked 2 by the ENR in 2023. We have exciting opportunities for those interested in growing their careers in one of the most fast-paced, innovative sectors of high-tech building design and construction. Project focus would be mission-critical data center projects. This opportunity hires directly into our Mission Critical team a"
+  },
   {
    "id": "li-4503381602",
    "dedupe_key": "41235091707911f2",
@@ -5195,7 +6195,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "linkedin"
    ],
@@ -5203,6 +6203,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4451427146",
    "company_url": "https://www.linkedin.com/company/hdr",
    "found_by": [
+    "HDR Inc",
     "structural engineer"
    ],
    "description_snippet": null
@@ -5782,7 +6783,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -5790,6 +6791,7 @@
    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101609",
    "company_url": "https://www.indeed.com/cmp/Wsp",
    "found_by": [
+    "WSP",
     "land development engineer",
     "traffic engineer",
     "water resources engineer"
@@ -22691,7 +23693,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -22699,6 +23701,7 @@
    "apply_url": "https://tetratech.referrals.selectminds.com/jobs/electrical-engineer-58555",
    "company_url": "https://www.tetratech.com/",
    "found_by": [
+    "Tetra Tech",
     "field engineer construction"
    ],
    "description_snippet": "The Opportunity: Tetra Tech is adding an Electrical Engineer to our engineering team based in Phoenix or Tucson, Arizona. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the world’s most complex challenges. Our industry-leading experts in engineering and consulting are committed to driving positive change in communities around the world. For over 50 years, we have been at the forefront of innovation and sustainability. Today we stand as a market leader, offering cutting-edge solutions in water, environment, energy, and international development. Our work has improved more t"
@@ -23225,7 +24228,7 @@
    "salary": "$101k–$157k/yr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -23233,6 +24236,7 @@
    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101516",
    "company_url": "https://www.indeed.com/cmp/Wsp",
    "found_by": [
+    "WSP",
     "bridge engineer",
     "civil engineer",
     "structural engineer"
@@ -23328,7 +24332,7 @@
    "salary": "$130k–$195k/yr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -23336,6 +24340,7 @@
    "apply_url": "https://rr.jobsyn.org/089AAC1CE1B04D6CB775120588D3FFE31554",
    "company_url": "https://www.stantec.com",
    "found_by": [
+    "Stantec",
     "civil engineer",
     "engineer in training civil",
     "water resources engineer"
@@ -24624,7 +25629,7 @@
    "salary": "$135k–$200k/yr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-18T20:33:10Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -24632,6 +25637,7 @@
    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101301",
    "company_url": "https://www.indeed.com/cmp/Wsp",
    "found_by": [
+    "WSP",
     "bridge engineer",
     "engineer in training civil"
    ],
@@ -24657,7 +25663,7 @@
    "salary": "$47k–$66k/yr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T20:33:10Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -24665,6 +25671,7 @@
    "apply_url": "https://rr.jobsyn.org/80D4657FAF1249A09B68FF4C130D81FD1554",
    "company_url": "https://www.stantec.com",
    "found_by": [
+    "Stantec",
     "bridge engineer",
     "field engineer construction"
    ],
@@ -26552,7 +27559,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T16:15:16Z",
-   "last_seen": "2026-12-18T16:15:16Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "linkedin"
    ],
@@ -26560,6 +27567,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4460660090",
    "company_url": "https://www.linkedin.com/company/wspusa",
    "found_by": [
+    "WSP",
     "traffic engineer"
    ],
    "description_snippet": null
@@ -30544,7 +31552,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -30552,6 +31560,7 @@
    "apply_url": "https://rr.jobsyn.org/C7BEEC948CD7469CBEEF436F6D2DE6831554",
    "company_url": "https://www.stantec.com",
    "found_by": [
+    "Stantec",
     "civil designer"
    ],
    "description_snippet": "Stantec’s Buildings team is on a mission to become the world’s leading integrated design practice. Our architects, engineers, interior designers, consultants, sustainability specialists, and technologists are passionate about the power of design. Our collaborative culture and our innovative, sustainable approach to projects help us create buildings that matter to our world. Together, we are enhancing the quality of life globally through design. Join us and design your place with Stantec. Your Opportunity Stantec is seeking an experienced BIM Technician to join our Alaska team and support the d"
@@ -37156,7 +38165,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-18T09:33:54Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -37165,6 +38174,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4503917982",
    "company_url": "https://www.linkedin.com/company/wspusa",
    "found_by": [
+    "WSP",
     "civil engineer",
     "traffic engineer",
     "transportation engineer",
@@ -56181,7 +57191,7 @@
    "salary": "$126k–$190k/yr",
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-17T16:02:04Z",
-   "last_seen": "2026-12-17T16:02:04Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed"
    ],
@@ -78418,7 +79428,7 @@
    "salary": "$88k–$155k/yr",
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-16T04:31:19Z",
-   "last_seen": "2026-12-19T15:09:58Z",
+   "last_seen": "2026-12-20T01:55:33Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -78428,7 +79438,9 @@
    "company_url": "https://www.parsons.com",
    "found_by": [
     "bridge engineer",
+    "civil designer",
     "civil engineer",
+    "construction engineer",
     "structural engineer",
     "transportation engineer"
    ],
