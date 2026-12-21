@@ -1,28 +1,33 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T23:33:38Z",
+ "generated_at": "2026-12-21T05:37:39Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-20T23:33:38Z",
-  "duration_seconds": 193.1,
+  "ran_at": "2026-12-21T05:37:39Z",
+  "duration_seconds": 206.3,
   "searches": 20,
-  "rows_scraped": 352,
-  "rows_kept": 166,
-  "rows_dropped": 186,
-  "new_jobs": 38,
+  "rows_scraped": 328,
+  "rows_kept": 90,
+  "rows_dropped": 238,
+  "new_jobs": 21,
   "pruned": 0,
-  "total_jobs": 6802,
+  "total_jobs": 6823,
   "errors_by_site": {
-   "linkedin": 7
+   "linkedin": 9
   },
   "sample_errors": [
+   {
+    "search": "civil engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
    {
     "search": "structural engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "traffic engineer",
+    "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
@@ -32,19 +37,741 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "engineer in training civil",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "field engineer construction",
+    "search": "geotechnical engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 6802,
+ "count": 6823,
  "jobs": [
+  {
+   "id": "li-4504570004",
+   "dedupe_key": "e3779b19fffdc64a",
+   "title": "Senior Structural Engineer",
+   "company": "Jobsought",
+   "location": "Reston, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504570004",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504570004",
+   "company_url": "https://www.linkedin.com/company/jobsought",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "land development engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503629810",
+   "dedupe_key": "e2cd127c8fa53a80",
+   "title": "Structural Restoration Consultant/Engineer",
+   "company": "Walker Consultants",
+   "location": "Rockville, MD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503629810",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503629810",
+   "company_url": "https://www.linkedin.com/company/walker-consultants",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "construction engineer",
+    "field engineer construction",
+    "geotechnical engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503633823",
+   "dedupe_key": "df144bfe68ebba9b",
+   "title": "Structural Restoration Engineer",
+   "company": "Lerch Bates Inc.",
+   "location": "Baltimore, MD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503633823",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503633823",
+   "company_url": "https://www.linkedin.com/company/lerch-bates-inc.",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503634811",
+   "dedupe_key": "0350192b3a934660",
+   "title": "Structural Forensics Consultant (Licensed PE)",
+   "company": "Lerch Bates Inc.",
+   "location": "Golden, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503634811",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503634811",
+   "company_url": "https://www.linkedin.com/company/lerch-bates-inc.",
+   "found_by": [
+    "bridge engineer",
+    "geotechnical engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504569020",
+   "dedupe_key": "acfae4a75d29b7d3",
+   "title": "Structural Designer",
+   "company": "Jobsought",
+   "location": "Reston, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504569020",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504569020",
+   "company_url": "https://www.linkedin.com/company/jobsought",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "land development engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504558343",
+   "dedupe_key": "add90826e64beb53",
+   "title": "Senior Civil Engineer",
+   "company": "SRK Consulting",
+   "location": "Tucson, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504558343",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504558343",
+   "company_url": "https://ca.linkedin.com/company/srk-consulting",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504550752",
+   "dedupe_key": "35b50ab52d53de60",
+   "title": "Mid- to Senior-Level Engineer (Civil, Geotechnical, Environmental)",
+   "company": "SRK Consulting",
+   "location": "Reno, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504550752",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504550752",
+   "company_url": "https://ca.linkedin.com/company/srk-consulting",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503638567",
+   "dedupe_key": "7fde07bfc4e7ba6f",
+   "title": "Senior Civil Engineer",
+   "company": "AECOM",
+   "location": "Honolulu, HI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503638567",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503638567",
+   "company_url": "https://www.linkedin.com/company/aecom",
+   "found_by": [
+    "civil designer",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4496653779",
+   "dedupe_key": "ba60e8e793d352f5",
+   "title": "Senior Structural Engineer - Existing Structures",
+   "company": "Walker Consultants",
+   "location": "New Haven, CT, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4496653779",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496653779",
+   "company_url": "https://www.linkedin.com/company/walker-consultants",
+   "found_by": [
+    "bridge engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503637557",
+   "dedupe_key": "15ed78907890b7fa",
+   "title": "Civil Engineer - Aviation (runway / taxiway)",
+   "company": "AECOM",
+   "location": "Honolulu, HI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503637557",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503637557",
+   "company_url": "https://www.linkedin.com/company/aecom",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "construction engineer",
+    "field engineer construction",
+    "land development engineer",
+    "stormwater engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4502853371",
+   "dedupe_key": "700895d81909fe58",
+   "title": "Senior Roadway Engineer-Project Manager",
+   "company": "STV",
+   "location": "Richmond, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4502853371",
+   "apply_url": "https://www.linkedin.com/jobs/view/4502853371",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "construction engineer",
+    "land development engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504561292",
+   "dedupe_key": "59b8250300375d08",
+   "title": "Traffic Signal Technician",
+   "company": "Inframark",
+   "location": "Tifton, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504561292",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504561292",
+   "company_url": "https://www.linkedin.com/company/inframark",
+   "found_by": [
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503649025",
+   "dedupe_key": "39f6c90fb74355d3",
+   "title": "Sr Civil Engineer",
+   "company": "AECOM",
+   "location": "Honolulu, HI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503649025",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503649025",
+   "company_url": "https://www.linkedin.com/company/aecom",
+   "found_by": [
+    "civil designer",
+    "construction engineer",
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4483493898",
+   "dedupe_key": "0e4986b884574ed5",
+   "title": "Senior Water Resources Engineer",
+   "company": "Teck Resources Limited",
+   "location": "Red Dog Mine, AK, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4483493898",
+   "apply_url": "https://www.linkedin.com/jobs/view/4483493898",
+   "company_url": "https://ca.linkedin.com/company/teck-resources-limited",
+   "found_by": [
+    "civil designer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504542918",
+   "dedupe_key": "9a8c55f0700af895",
+   "title": "Civil/Environmental/Geotechnical Engineer",
+   "company": "SRK Consulting",
+   "location": "Elko, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504542918",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504542918",
+   "company_url": "https://ca.linkedin.com/company/srk-consulting",
+   "found_by": [
+    "civil designer",
+    "construction engineer",
+    "field engineer construction",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504552637",
+   "dedupe_key": "bed806bc6f01dc53",
+   "title": "Civil/Environmental/Geotechnical Engineer",
+   "company": "SRK Consulting",
+   "location": "Anchorage, AK, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504552637",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504552637",
+   "company_url": "https://ca.linkedin.com/company/srk-consulting",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "construction engineer",
+    "field engineer construction",
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4503646325",
+   "dedupe_key": "ee0006e02e2cb90c",
+   "title": "Senior Structural Engineer",
+   "company": "Jobgether",
+   "location": "USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4503646325",
+   "apply_url": "https://www.linkedin.com/jobs/view/4503646325",
+   "company_url": "https://be.linkedin.com/company/jobgether",
+   "found_by": [
+    "bridge engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504562042",
+   "dedupe_key": "f1bfe38722546681",
+   "title": "Nuclear Project Engineer - P&I",
+   "company": "AAF International - Power & Industrial Group",
+   "location": "Louisville, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-21",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504562042",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504562042",
+   "company_url": "https://www.linkedin.com/company/aaf-power-&-industrial",
+   "found_by": [
+    "construction engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4451942301",
+   "dedupe_key": "239bd3184e584445",
+   "title": "Construction Materials Testing Field Technician",
+   "company": "WSP in the U.S.",
+   "location": "Savannah, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4451942301",
+   "apply_url": "https://www.linkedin.com/jobs/view/4451942301",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "Weston & Sampson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4454318087",
+   "dedupe_key": "657b6e2a0322198d",
+   "title": "Assistant Survey Project Manager",
+   "company": "WSP in the U.S.",
+   "location": "Valhalla, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "surveying"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-20",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4454318087",
+   "apply_url": "https://www.linkedin.com/jobs/view/4454318087",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "Weston & Sampson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4460651792",
+   "dedupe_key": "a453c6a24c747e4b",
+   "title": "Chief Wastewater Operator",
+   "company": "Weston & Sampson",
+   "location": "Plymouth, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Weston & Sampson",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-19",
+   "first_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-21T05:37:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4460651792",
+   "apply_url": "https://www.linkedin.com/jobs/view/4460651792",
+   "company_url": "https://www.linkedin.com/company/weston-&-sampson-engineers",
+   "found_by": [
+    "Weston & Sampson"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-a8bae31f957a1988",
    "dedupe_key": "ac30457caefa6f91",
@@ -6616,7 +7343,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-20T15:26:46Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
     "linkedin"
    ],
@@ -6624,6 +7351,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4469369700",
    "company_url": "https://www.linkedin.com/company/weston-&-sampson-engineers",
    "found_by": [
+    "Weston & Sampson",
     "stormwater engineer"
    ],
    "description_snippet": null
@@ -7906,7 +8634,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-20T15:26:46Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
     "linkedin"
    ],
@@ -7914,7 +8642,8 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4469751913",
    "company_url": "https://www.linkedin.com/company/johnson-mirmiran-&-thompson",
    "found_by": [
-    "Johnson Mirmiran & Thompson"
+    "Johnson Mirmiran & Thompson",
+    "Timmons Group"
    ],
    "description_snippet": null
   },
@@ -8431,7 +9160,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-20T15:26:46Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
     "linkedin"
    ],
@@ -8439,7 +9168,9 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502552887",
    "company_url": "https://www.linkedin.com/company/fothcompanies",
    "found_by": [
+    "civil designer",
     "civil engineer",
+    "land development engineer",
     "stormwater engineer",
     "water resources engineer"
    ],
@@ -16601,7 +17332,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T20:15:41Z",
-   "last_seen": "2026-12-19T20:15:41Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
     "linkedin"
    ],
@@ -16609,6 +17340,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4452301263",
    "company_url": "https://www.linkedin.com/company/wspusa",
    "found_by": [
+    "Weston & Sampson",
     "structural engineer"
    ],
    "description_snippet": null
@@ -49466,13 +50198,14 @@
    "employer_type": "consulting_firm",
    "target_firm": "AECOM",
    "firm_category": "design",
-   "relevance": 12,
+   "relevance": 11,
    "salary": "$140k–$220k/yr",
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=b1611afc3861c428",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167733779-senior-project-engineer-bridge-highway-",
@@ -69669,19 +70402,24 @@
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 9,
+   "relevance": 8,
    "salary": null,
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-17T16:02:04Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=98c53f5ffb6a8941",
    "apply_url": "https://srk.pinpointhq.com/postings/454b0c29-05fa-4b43-ac2d-7ef3155e1984?utm_medium=job_board&utm_source=indeed",
    "company_url": "http://www.srk.com",
    "found_by": [
-    "civil engineering intern"
+    "civil designer",
+    "civil engineering intern",
+    "land development engineer",
+    "stormwater engineer",
+    "traffic engineer"
    ],
    "description_snippet": "Description We are seeking a Geotechnical Engineering Intern for the summer of 2027. Key Responsibilities Prepare civil layouts, cross-sections, haul road alignments, and mass-balance/earthwork volume calculations in AutoCAD Civil 3D; Compile lab testing data (grain size, compaction, shear strength), assist with basic slope-stability or seepage inputs, and organize instrumentation monitoring data; and Other duties as assigned. Skills, Knowledge and Expertise Education: Pursuing a B.S. or M.S. in Civil, Geotechnical, Geological, or Mining-related field. Core tools: AutoCAD Civil 3D, Excel (data"
   },
@@ -178061,7 +178799,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T05:43:38Z",
-   "last_seen": "2026-12-10T05:43:38Z",
+   "last_seen": "2026-12-21T05:37:39Z",
    "sources": [
     "linkedin"
    ],
@@ -178069,7 +178807,8 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4483754748",
    "company_url": "https://www.linkedin.com/company/thornton-tomasetti",
    "found_by": [
-    "Thornton Tomasetti"
+    "Thornton Tomasetti",
+    "Tighe & Bond"
    ],
    "description_snippet": null
   },
