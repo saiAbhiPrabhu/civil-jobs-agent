@@ -1,40 +1,40 @@
 {
- "mode": "hourly",
- "ran_at": "2026-12-22T11:35:15Z",
- "duration_seconds": 252.6,
- "searches": 20,
- "rows_scraped": 525,
- "rows_kept": 228,
- "rows_dropped": 297,
- "new_jobs": 74,
+ "mode": "deep",
+ "ran_at": "2026-12-22T17:13:02Z",
+ "duration_seconds": 1049.2,
+ "searches": 54,
+ "rows_scraped": 3067,
+ "rows_kept": 1045,
+ "rows_dropped": 2022,
+ "new_jobs": 316,
  "pruned": 0,
- "total_jobs": 7364,
+ "total_jobs": 7680,
  "errors_by_site": {
-  "linkedin": 7
+  "linkedin": 32
  },
  "sample_errors": [
   {
-   "search": "land development engineer",
+   "search": "civil engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "bridge engineer",
+   "search": "civil engineering intern",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "construction engineer",
+   "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "field engineer construction",
+   "search": "transportation engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "Clark Construction",
+   "search": "traffic engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
