@@ -1,25 +1,25 @@
 {
- "mode": "deep",
- "ran_at": "2026-12-23T16:51:49Z",
- "duration_seconds": 1016.9,
- "searches": 54,
- "rows_scraped": 3232,
- "rows_kept": 1683,
- "rows_dropped": 1549,
- "new_jobs": 470,
+ "mode": "hourly",
+ "ran_at": "2026-12-23T20:40:29Z",
+ "duration_seconds": 198.9,
+ "searches": 20,
+ "rows_scraped": 457,
+ "rows_kept": 187,
+ "rows_dropped": 270,
+ "new_jobs": 76,
  "pruned": 0,
- "total_jobs": 8498,
+ "total_jobs": 8574,
  "errors_by_site": {
-  "linkedin": 40
+  "linkedin": 12
  },
  "sample_errors": [
   {
-   "search": "structural engineer",
+   "search": "civil engineering intern",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "transportation engineer",
+   "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
