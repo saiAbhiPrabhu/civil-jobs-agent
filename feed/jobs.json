@@ -1,28 +1,38 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T00:29:00Z",
+ "generated_at": "2026-12-23T07:14:12Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-23T00:29:00Z",
-  "duration_seconds": 248.0,
+  "ran_at": "2026-12-23T07:14:12Z",
+  "duration_seconds": 200.9,
   "searches": 20,
-  "rows_scraped": 566,
-  "rows_kept": 258,
-  "rows_dropped": 308,
-  "new_jobs": 86,
+  "rows_scraped": 417,
+  "rows_kept": 115,
+  "rows_dropped": 302,
+  "new_jobs": 24,
   "pruned": 0,
-  "total_jobs": 7890,
+  "total_jobs": 7914,
   "errors_by_site": {
-   "linkedin": 6
+   "linkedin": 12
   },
   "sample_errors": [
+   {
+    "search": "civil engineering intern",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
    {
     "search": "traffic engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "water resources engineer",
+    "search": "geotechnical engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "land development engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
@@ -30,21 +40,825 @@
     "search": "bridge engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "field engineer construction",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "DLZ",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 7890,
+ "count": 7914,
  "jobs": [
+  {
+   "id": "in-2fb63342ed643cd4",
+   "dedupe_key": "1d6a95e6884c61b6",
+   "title": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
+   "company": "CA HIGH SPEED RAIL AUTHORITY",
+   "location": "USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$11k–$14k/mo",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=2fb63342ed643cd4",
+   "apply_url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543872",
+   "company_url": "https://www.indeed.com/cmp/Ca-High-Speed-Rail-Authority",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": "Job Posting: Engineering Technical Lead CA High Speed Rail Authority JC-543872 Engineering Technical Lead SENIOR TRANSPORTATION ENGINEER, CALTRANS $11,437.00 - $14,315.00 per Month New to State candidates will be hired into the minimum salary of the classification or minimum of alternate range when applicable. Final Filing Date: Until Filled Job Description and Duties Under the general direction of the Supervising Transportation Engineer, the Senior Transportation Engineer serves as an Engineering Technical Lead with the High-Speed Rail Authority (Authority). The Senior Transportation Engineer"
+  },
+  {
+   "id": "li-4504636761",
+   "dedupe_key": "f6ed8ddeabc87f82",
+   "title": "Civil Engineer (Hydraulics)",
+   "company": "US Army Corps of Engineers",
+   "location": "Vicksburg, MS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504636761",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504636761",
+   "company_url": "https://www.linkedin.com/company/us-army-corps-of-engineers",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505695504",
+   "dedupe_key": "db958cf8e7c145c5",
+   "title": "Senior Civil Engineer Supervisor (Transportation)",
+   "company": "Commonwealth of Pennsylvania",
+   "location": "Montgomery County, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505695504",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505695504",
+   "company_url": "https://www.linkedin.com/company/commonwealth-of-pennsylvania_2",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "land development engineer",
+    "structural engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505695375",
+   "dedupe_key": "ae0204a24a62ea83",
+   "title": "SENIOR CIVIL ENGINEER",
+   "company": "City of Long Beach",
+   "location": "California, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505695375",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505695375",
+   "company_url": "https://www.linkedin.com/company/longbeachcity",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "land development engineer",
+    "structural engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505618969",
+   "dedupe_key": "b46e8628457276f2",
+   "title": "Structural Engineer",
+   "company": "City of Coral Gables",
+   "location": "Coral Gables, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505618969",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505618969",
+   "company_url": "https://www.linkedin.com/company/cityofcoralgables",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "land development engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4499399510",
+   "dedupe_key": "d41b30770789b5e5",
+   "title": "Structural Field Engineer",
+   "company": "Think Consulting",
+   "location": "Janesville, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499399510",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499399510",
+   "company_url": "https://www.linkedin.com/company/think-systems-inc",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4415357558",
+   "dedupe_key": "29b590a087e163f5",
+   "title": "Senior Forensic Structural Engineer, P.E",
+   "company": "EFI Global",
+   "location": "Las Vegas, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4415357558",
+   "apply_url": "https://www.linkedin.com/jobs/view/4415357558",
+   "company_url": "https://www.linkedin.com/company/efi-global",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505692607",
+   "dedupe_key": "a4baa1360af7f4f1",
+   "title": "Senior or Principal Geotechnical Engineer",
+   "company": "SOCOTEC US",
+   "location": "Tucson, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "geotechnical"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505692607",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505692607",
+   "company_url": "https://www.linkedin.com/company/socotec-us",
+   "found_by": [
+    "civil engineer",
+    "land development engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504648474",
+   "dedupe_key": "35315982e339774e",
+   "title": "Assistant Project Manager, Heavy Civil / VDOT",
+   "company": "Gables Search Group",
+   "location": "Fredericksburg, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504648474",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504648474",
+   "company_url": "https://www.linkedin.com/company/gables",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504651274",
+   "dedupe_key": "f5d8711285756de5",
+   "title": "Senior Substation Project Civil Engineering Manager",
+   "company": "GE Vernova",
+   "location": "Boston, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504651274",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504651274",
+   "company_url": "https://www.linkedin.com/company/gevernova",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505902099",
+   "dedupe_key": "09f5b9718bd9212d",
+   "title": "CIVIL ENGINEERING ASSISTANT - NON-CAREER",
+   "company": "City of Long Beach",
+   "location": "California, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505902099",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505902099",
+   "company_url": "https://www.linkedin.com/company/longbeachcity",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-f0f3ebd6f5ee41ce",
+   "dedupe_key": "25b6c51fce72202a",
+   "title": "Surface Transportation Intern - STL",
+   "company": "CRAWFORD, MURPHY & TILLY",
+   "location": "St. Louis, MO, USA",
+   "is_remote": false,
+   "job_type": "internship",
+   "level": "intern",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": "Summer 2027",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": "$21–$24/hr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=f0f3ebd6f5ee41ce",
+   "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b253cc-44c6-4e65-b94b-10bc49eb91f9&ccId=9201395191649_2&jobId=587134&source=IN&lang=en_US",
+   "company_url": "https://www.cmtengr.com",
+   "found_by": [
+    "civil engineering intern"
+   ],
+   "description_snippet": "Crawford, Murphy & Tilly is seeking a Roadway and Traffic Engineering Intern for Summer 2027 Intern to join our Surface Transportation team in the St. Louis, MO office. This is not a remote position. Join our Community and Help Define it Get hands-on experience through our internships for college students and master’s grads. Work with seasoned professionals on impactful projects. Gain experience in engineering, consulting, planning, and more. For more information about joining CMT, click here: 5 Things You Should Know About Starting Your Career With CMT - CMT Infrastructure Professionals Here "
+  },
+  {
+   "id": "li-4504646462",
+   "dedupe_key": "afbc359bb28c05c6",
+   "title": "Roadway Superintendent, Heavy Civil / VDOT",
+   "company": "Gables Search Group",
+   "location": "Richmond, VA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504646462",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504646462",
+   "company_url": "https://www.linkedin.com/company/gables",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505695484",
+   "dedupe_key": "1ecbb24b866a10e6",
+   "title": "Highway Foreman 2",
+   "company": "Commonwealth of Pennsylvania",
+   "location": "Montgomery County, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505695484",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505695484",
+   "company_url": "https://www.linkedin.com/company/commonwealth-of-pennsylvania_2",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4443569755",
+   "dedupe_key": "cd557bb3c6872368",
+   "title": "BIM/CAD Designer - Water Resources Design",
+   "company": "Freese and Nichols",
+   "location": "Atlanta, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Freese and Nichols",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4443569755",
+   "apply_url": "https://www.linkedin.com/jobs/view/4443569755",
+   "company_url": "https://www.linkedin.com/company/freese-and-nichols",
+   "found_by": [
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-b19a2a5a94e2e18d",
+   "dedupe_key": "55889acf37b469ee",
+   "title": "Civil Designer",
+   "company": "Pelican Energy Consultants",
+   "location": "Covington, LA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=b19a2a5a94e2e18d",
+   "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ecaf208-0ecb-4b01-a7fe-60095fa096a4&ccId=19000101_000001&jobId=603504&source=IN&lang=en_US",
+   "company_url": "https://www.pelicanenergy.com",
+   "found_by": [
+    "civil designer"
+   ],
+   "description_snippet": "POSITION SUMMARY Capable of performing design work as assigned and mentored by a Lead Project Designer or Drafting Manager. Designers are required to have a working knowledge of the components they are designing and are capable of generating detailed drawings within their assigned disciplines. Designers will also delegate work to drafters on assigned projects. ESSENTIAL FUNCTIONS Reasonable Accommodations Statement To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. Reasonable Accommodations may be made to enable qualified individuals wit"
+  },
+  {
+   "id": "in-26e96c4765fda85f",
+   "dedupe_key": "6edeec8bb8c25fed",
+   "title": "Welding Inspector - Power Market - CWI",
+   "company": "Kiewit Corporation",
+   "location": "Hutchinson, KS, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=26e96c4765fda85f",
+   "apply_url": "https://kiewitcareers.kiewit.com/job/Hutchinson-Welding-Inspector-Power-Market-CWI-KS/1460907100/",
+   "company_url": "http://www.kiewit.com",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": "Requisition ID: 183756 Job Level: Mid Level Home District/Group: Power Market Department: Quality Market: Power Employment Type: Full Time Position Overview --------------------- The Welding Inspector is responsible for supporting project quality requirements through inspection, documentation, and verification of welding activities. This position works closely with construction, engineering, and quality personnel to ensure compliance with project specifications, applicable codes, and client requirements. The Welding Inspector provides field oversight of welding operations and assists in implem"
+  },
+  {
+   "id": "li-4504662059",
+   "dedupe_key": "b7e5a910de9dccf7",
+   "title": "Welding Inspector - Power Market - CWI",
+   "company": "Kiewit",
+   "location": "Fort Lupton, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504662059",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504662059",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504644853",
+   "dedupe_key": "14182d78abba5a5a",
+   "title": "Welding Inspector - Power Market - CWI",
+   "company": "Kiewit",
+   "location": "Springfield, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504644853",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504644853",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504642894",
+   "dedupe_key": "f5c86a56785ac9e1",
+   "title": "Welding Inspector - Power Market - CWI",
+   "company": "Kiewit",
+   "location": "Vicksburg, MS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504642894",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504642894",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504649633",
+   "dedupe_key": "44779135ebbc8967",
+   "title": "Welding Inspector - Power Market - CWI",
+   "company": "Kiewit",
+   "location": "Marshall, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504649633",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504649633",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504653399",
+   "dedupe_key": "5f7f9d26586aa4d7",
+   "title": "Welding Inspector - Power Market - CWI",
+   "company": "Kiewit",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504653399",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504653399",
+   "company_url": "https://www.linkedin.com/company/kiewit",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-b505c3aacd3a7e3c",
+   "dedupe_key": "e0254c0b54a53f5b",
+   "title": "SkillBridge- Field Engineer",
+   "company": "Kiewit Corporation",
+   "location": "Washington, DC, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": "$17–$24/hr",
+   "date_posted": "2026-12-22",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=b505c3aacd3a7e3c",
+   "apply_url": "https://kiewitcareers.kiewit.com/job/Washington-SkillBridge-Field-Engineer-DC-20001/1460730900/",
+   "company_url": "http://www.kiewit.com",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": "Requisition ID: 183730 Job Level: Internship Home District/Group: Kiewit Building Group Department: Field Operations Market: Building Employment Type: Full Time Position Overview --------------------- The Military DoD SkillBridge program is an opportunity for service members to gain valuable civilian work experience through industry-specific training, apprenticeships, or internships during the last 180 days of military service. Kiewit, as a SkillBridge partner, offers real-world training and hands-on work experience in high-demand career fields across the construction and engineering industrie"
+  },
+  {
+   "id": "in-8ba48ff38cf8a0ce",
+   "dedupe_key": "cab28ccbd6515ff8",
+   "title": "Structural Engineer-Kiewit Nuclear Solutions",
+   "company": "Kiewit Corporation",
+   "location": "Reston, VA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Kiewit",
+   "firm_category": "contractor",
+   "relevance": 12,
+   "salary": "$138k–$145k/yr",
+   "date_posted": "2026-12-22",
+   "first_seen": "2026-12-23T07:14:12Z",
+   "last_seen": "2026-12-23T07:14:12Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=8ba48ff38cf8a0ce",
+   "apply_url": "https://kiewitcareers.kiewit.com/job/Reston-Structural-Engineer-Kiewit-Nuclear-Solutions-VA-20190/1460680300/",
+   "company_url": "http://www.kiewit.com",
+   "found_by": [
+    "Kiewit"
+   ],
+   "description_snippet": "Requisition ID: 183729 Job Level: Mid Level Home District/Group: Kiewit Nuclear Solutions Department: Design Engineering Market: Nuclear Employment Type: Full Time Position Overview --------------------- Kiewit Nuclear Solutions. is a full-service engineering, project management, and construction provider operating across North America. Our experience and expertise span all aspects of the nuclear-related market from carbon-free, small modular reactors to Department of Energy science, environmental and nuclear security mission capabilities. With these broad capabilities, we operate in the power"
+  },
   {
    "id": "in-d29e307c7de0eaf6",
    "dedupe_key": "81d4aca2d0f590e4",
@@ -690,21 +1504,23 @@
    "target_firm": "Kiewit",
    "firm_category": "contractor",
    "relevance": 6,
-   "salary": null,
+   "salary": "$87k–$96k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T00:29:00Z",
-   "last_seen": "2026-12-23T00:29:00Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4504622684",
    "apply_url": "https://www.linkedin.com/jobs/view/4504622684",
    "company_url": "https://www.linkedin.com/company/kiewit",
    "found_by": [
+    "Kiewit",
     "engineer in training civil",
     "field engineer construction"
    ],
-   "description_snippet": null
+   "description_snippet": "Requisition ID: 183736 Job Level: Entry Level Home District/Group: Northern California District Department: Field Operations Market: Transportation Employment Type: Full Time Position Overview --------------------- As a Field Engineer, you bring your big ideas, commitment to top quality and unwavering work ethic. In return, we offer huge career and travel opportunities and the satisfaction of building \"the next big thing\" from the ground up. There's a reason Kiewit attracts the best: we offer fast-paced excitement and fulfillment you won't find anywhere else. Our mission is to make a differenc"
   },
   {
    "id": "in-9bfa179900b9241f",
@@ -2700,17 +3516,19 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T00:29:00Z",
-   "last_seen": "2026-12-23T00:29:00Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4504604831",
    "apply_url": "https://www.linkedin.com/jobs/view/4504604831",
    "company_url": "https://www.linkedin.com/company/cam-integrated-solutions-llc",
    "found_by": [
-    "civil designer"
+    "civil designer",
+    "engineer in training civil"
    ],
-   "description_snippet": null
+   "description_snippet": "Civil / Structural Designer This position is responsible for preparing drawings and sketches using CAD workstations, appropriate design criteria, and technical manuals often working closely with engineers to coordinate designs. The incumbent integrates management skills with expert technical knowledge and understanding of the business to identify technical requirements. He/she applies the highest level of technical skills gained through extensive experience on a broad range of projects and anticipates complex technical issues and coordinates resources internal or external to the team to resolv"
   },
   {
    "id": "li-4504621396",
@@ -6467,20 +7285,22 @@
    "target_firm": "Kiewit",
    "firm_category": "contractor",
    "relevance": 11,
-   "salary": null,
+   "salary": "$73k–$115k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-22T19:18:56Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4504486710",
    "apply_url": "https://www.linkedin.com/jobs/view/4504486710",
    "company_url": "https://www.linkedin.com/company/kiewit",
    "found_by": [
+    "Kiewit",
     "civil designer"
    ],
-   "description_snippet": null
+   "description_snippet": "Requisition ID: 183589 Job Level: Mid Level Home District/Group: Kiewit Industrial & Water Engineering Department: Design Engineering Market: Industrial Employment Type: Full Time Position Overview --------------------- Our Industrial Building Group (IBG) is seeking several skilled Structural BIM/Revit Designers to play a pivotal role in the creation and implementation of comprehensive building design deliverables for a broad scope of projects. The successful candidate will be responsible for developing and managing multi-discipline 3D models and detailed construction documents. This role is i"
   },
   {
    "id": "li-4504487732",
@@ -6502,7 +7322,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-22T19:18:56Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -6510,6 +7330,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4504487732",
    "company_url": "https://www.linkedin.com/company/kiewit",
    "found_by": [
+    "Kiewit",
     "civil designer"
    ],
    "description_snippet": null
@@ -13144,7 +13965,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -13176,7 +13997,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -13208,7 +14029,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -13240,7 +14061,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -16237,7 +17058,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -16269,7 +17090,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -16365,7 +17186,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -16397,7 +17218,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -18082,7 +18903,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T11:35:15Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -19007,7 +19828,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T11:35:15Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -19633,7 +20454,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T11:35:15Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -19665,7 +20486,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T11:35:15Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -19697,7 +20518,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T11:35:15Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -19729,7 +20550,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-22T11:35:15Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -29087,7 +29908,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-21T19:25:05Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -47528,15 +48349,17 @@
    "salary": "$120k–$140k/yr",
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-20T15:26:46Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=1284e64cca0b056d",
    "apply_url": "https://tetratech.referrals.selectminds.com/jobs/senior-environmental-scientist-58536",
    "company_url": "https://www.tetratech.com/",
    "found_by": [
-    "Tetra Tech"
+    "Tetra Tech",
+    "water resources engineer"
    ],
    "description_snippet": "The Opportunity: Tetra Tech is currently seeking a Senior Environmental Scientist to join our Henderson, NV consulting team. We are seeking an energetic individual interested in supporting a variety of challenging projects in a fast-paced environment. The successful candidate will work closely with Principal and Project Engineers, Scientists, and Project Managers on a variety of environmental and industrial plant operations projects. Candidates interested in this opportunity should apply by the January 15, 2027, deadline. Why Tetra Tech: At Tetra Tech, we are Leading with Science to solve the "
   },
@@ -72560,7 +73383,7 @@
    "salary": "$158k–$238k/yr",
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -84030,19 +84853,21 @@
    "employer_type": "consulting_firm",
    "target_firm": "Tetra Tech",
    "firm_category": "design",
-   "relevance": 12,
+   "relevance": 11,
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-18T15:56:42Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=6425c9d50a0f9edb",
    "apply_url": "https://tetratech.referrals.selectminds.com/jobs/structural-engineer-58543",
    "company_url": "https://www.tetratech.com/",
    "found_by": [
     "Tetra Tech",
+    "civil engineer",
     "engineer in training civil",
     "structural engineer"
    ],
@@ -106727,7 +107552,7 @@
    "salary": "$125k–$175k/yr",
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-17T16:02:04Z",
-   "last_seen": "2026-12-23T00:29:00Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -106737,8 +107562,10 @@
    "company_url": "http://www.wilsonco.com/",
    "found_by": [
     "civil engineer",
+    "construction engineer",
     "land development engineer",
     "stormwater engineer",
+    "transportation engineer",
     "water resources engineer"
    ],
    "description_snippet": "Wilson & Company, Inc., Engineers & Architects is currently seeking a licensed professional Civil or Environmental Engineer to join our Water Resources team in St Louis. Qualified candidates must have 10 + years of experience in water resources, including stormwater drainage. The ideal candidate for this position is an experienced engineer who is tired of the corporate mindset and wants to return to a “people-focused” way of doing business. A candidate who values relationships and working together to solve problems for our clients and communities and building long-term trust through quality pr"
@@ -115265,11 +116092,11 @@
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 8,
+   "relevance": 9,
    "salary": "$11k–$14k/mo",
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T05:50:09Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "indeed"
    ],
@@ -115280,6 +116107,7 @@
     "civil engineer",
     "engineer in training civil",
     "land development engineer",
+    "stormwater engineer",
     "traffic engineer",
     "transportation engineer"
    ],
@@ -129066,7 +129894,7 @@
    "salary": null,
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-16T06:58:34Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "indeed"
    ],
@@ -129075,6 +129903,7 @@
    "company_url": "http://www.hrgreen.com",
    "found_by": [
     "HR Green",
+    "bridge engineer",
     "civil engineer",
     "construction engineer",
     "engineer in training civil",
@@ -177979,7 +178808,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T05:52:36Z",
-   "last_seen": "2026-12-21T22:39:16Z",
+   "last_seen": "2026-12-23T07:14:12Z",
    "sources": [
     "linkedin"
    ],
@@ -177989,7 +178818,11 @@
    "found_by": [
     "Freese and Nichols",
     "civil designer",
-    "stormwater engineer"
+    "civil engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "transportation engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
