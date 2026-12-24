@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-24T16:50:30Z UTC** · 9004 open roles tracked · 223 new in the last run.
+Updated **2026-12-24T21:58:50Z UTC** · 9016 open roles tracked · 12 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -159,10 +159,11 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 HDR | Roadway Engineering Intern | Helena, MT, USA | transportation | 2026-12-21 19:25 | [Apply](https://www.linkedin.com/jobs/view/4461673954) |
 | 🎯 Black & Veatch | Structural Engineer Intern, Transmission Line (Central Region) | Overland Park, KS, USA | structural | 2026-12-21 19:25 | [Apply](https://www.linkedin.com/jobs/view/4463653342) |
 
-## 🌱 Entry-level / EIT (1192)
+## 🌱 Entry-level / EIT (1193)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| 🎯 Jacobs | Field Engineer - Data Centers (On Site: Corpus Christi, TX) | Corpus Christi, TX, USA | construction | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4495146656) |
 | 🎯 HR Green | Construction Staff Engineer | Peoria, IL, USA | construction | 2026-12-24 16:50 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0a633749-e6f1-46d2-b99c-825dbd2f0a6b&ccId=19000101_000001&jobId=662209&source=IN&lang=en_US) |
 | 🎯 Terracon Consultants Inc | Geotechnical Field Engineer | Lawrenceville, GA, USA | geotechnical, construction | 2026-12-24 16:50 | [Apply](https://careers.terracon.com/job/lawrenceville/geotechnical-field-engineer/37184/105004877552) |
 | 🎯 LaBella Associates | Junior Geotechnical Staff Engineer | Chattanooga, TN, USA | geotechnical | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4283329818) |
@@ -312,12 +313,22 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 LaBella Associates | Field Engineer Technician | Chattanooga, TN, USA | construction | 2026-12-23 00:29 | [Apply](https://www.linkedin.com/jobs/view/4435807278) |
 | Tindall Corporation | Civil Graduate Engineer | Duncan, SC, USA | general civil | 2026-12-22 19:18 | [Apply](https://tindall.wd1.myworkdayjobs.com/Tindall/job/Duncan-SC/Civil-Graduate-Engineer_R3447-1) |
 | Hargrove Engineers + Constructors | Structural Engineer I | Birmingham, AL, USA | structural | 2026-12-22 19:18 | [Apply](https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Birmingham-AL/Structural-Engineer-I_2026-001543) |
-| 🏛️ State of New York - Parks, Recreation & Historic Preservation, Office of | Professional Engineer 1 (Civil) - NYC (NY HELPS) | New York, NY, USA | general civil | 2026-12-22 19:18 | [Apply](https://statejobsny.com/public/vacancyDetailsView.cfm?id=231228) |
 
-## 🧱 Other levels (7266)
+## 🧱 Other levels (7277)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| APM & Associates, Inc. | Civil Engineers | Dallas, TX, USA | general civil | 2026-12-24 21:58 | [Apply](https://www.indeed.com/viewjob?jk=0745775962b890e2) |
+| Caltrans District 8 | SENIOR TRANSPORTATION ENGINEER, CALTRANS | Sacramento, CA, USA | transportation | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4506313204) |
+| AJ Consulting Group, LLC | Structural (Bridge) Project Manager | Hunt Valley, MD, USA | structural | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4505219242) |
+| Form Energy | Senior Supplier Industrialization Engineer, Structural Components | Somerville, MA, USA | structural | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4484210165) |
+| Form Energy | Senior Supplier Industrialization Engineer, Structural Components | Berkeley, CA, USA | structural | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4484094893) |
+| 🎯 STV | Operational Readiness, Activation & Transition (ORAT) Project Manager - Aviation | Los Angeles, CA, USA | transportation | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4504226403) |
+| 🎯 HDR | Project Manager Engineering | New London, CT, USA | — | 2026-12-24 21:58 | [Apply](https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=199019&tz=GMT-06%3A00&tzname=America%2FChicago) |
+| Infinite Consulting Corp | Principal Estimator – Civil, Structural & Architectural | New York, NY, USA | structural, construction | 2026-12-24 21:58 | [Apply](https://jobs.crelate.com/portal/infiniteconsultingcorp/job/rgpg6kkjys75kqziikjk9goe5y?r=28) |
+| 🎯 Burns & McDonnell | Structural Engineer - Aerospace & Industrial (Melbourne/Orlando) | Melbourne, FL, USA | structural | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4463560162) |
+| 🎯 Burns & McDonnell | Mechanical Engineer - Aviation & Federal (California) | Brea, CA, USA | transportation | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4376932815) |
+| 🎯 Burns & McDonnell | Assistant Structural Engineer -  Mission Critical (Chicago) | Chicago, IL, USA | structural | 2026-12-24 21:58 | [Apply](https://www.linkedin.com/jobs/view/4496677316) |
 | 🏛️ Commonwealth of Pennsylvania | Civil Engineer Trainee | PA, USA | general civil | 2026-12-24 16:50 | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5587675/civil-engineer-trainee) |
 | Caltrans - CA Dept. of Transportation | PRINCIPAL TRANSPORTATION ENGINEER, CALTRANS | CA, USA | transportation | 2026-12-24 16:50 | [Apply](https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544004) |
 | 🏛️ Johnston County, NC | Project Engineer | NC, USA | construction | 2026-12-24 16:50 | [Apply](https://www.governmentjobs.com/careers/johnston/jobs/5590588/project-engineer) |
@@ -457,20 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Black & Veatch | Civil - Staff Engineering Technician - Solar | Overland Park, KS, USA | general civil | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4505965944) |
 | Larson Design Group | Bridge Design Engineering Associate | Pittsburgh, PA, USA | structural | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4503837893) |
 | Larson Design Group | Highway Engineering Associate | Pittsburgh, PA, USA | transportation | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4503843643) |
-| Hanson Professional Services | Construction Inspector, Civil Engineering | Springfield, IL, USA | construction | 2026-12-24 16:50 | [Apply](https://hansoninc.wd501.myworkdayjobs.com/HPS/job/Springfield-IL/Construction-Inspector--Civil-Engineering_R1978) |
-| Ralph L. Wadsworth Construction | Project Engineer - Heavy Civil | Cheyenne, WY, USA | construction | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4396381008) |
-| Hanson Professional Services | Construction Inspector, Civil Engineering | St. Louis, MO, USA | construction | 2026-12-24 16:50 | [Apply](https://hansoninc.wd501.myworkdayjobs.com/HPS/job/Springfield-IL/Construction-Inspector--Civil-Engineering_R1978) |
-| 🎯 Volkert, Inc. | Transportation Project Manager | Collinsville, IL, USA | transportation | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4494894858) |
-| 🎯 Volkert, Inc. | Licensed Surveyor | Dayton, OH, USA | surveying | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4348218197) |
-| 🎯 Volkert, Inc. | Senior Bridge Inspector | Memphis, TN, USA | structural, construction | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4414358853) |
-| 🎯 Gresham Smith | Senior Project Manager - Aviation Market | Richmond, VA, USA | transportation | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4322605821) |
-| 🎯 Gresham Smith | Senior Roadway Project Manager - Transportation Market | Jacksonville, FL, USA | transportation | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4395424971) |
-| 🎯 Gresham Smith | Assistant Project Manager - Transportation Market | Dallas, TX, USA | transportation | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4466831046) |
-| 🎯 Bowman Consulting | Survey Project Manager | Albuquerque, NM, USA | surveying | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4506104104) |
-| 🎯 Bowman Consulting | Project Manager Civil | Glendale, AZ, USA | general civil | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4505976185) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 41 failed searches
+- linkedin: 9 failed searches
 
 </details>

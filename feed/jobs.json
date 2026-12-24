@@ -1,19 +1,19 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T16:50:30Z",
+ "generated_at": "2026-12-24T21:58:50Z",
  "last_run": {
-  "mode": "deep",
-  "ran_at": "2026-12-24T16:50:30Z",
-  "duration_seconds": 895.2,
-  "searches": 54,
-  "rows_scraped": 2702,
-  "rows_kept": 1119,
-  "rows_dropped": 1583,
-  "new_jobs": 223,
+  "mode": "hourly",
+  "ran_at": "2026-12-24T21:58:50Z",
+  "duration_seconds": 151.6,
+  "searches": 20,
+  "rows_scraped": 241,
+  "rows_kept": 24,
+  "rows_dropped": 217,
+  "new_jobs": 12,
   "pruned": 0,
-  "total_jobs": 9004,
+  "total_jobs": 9016,
   "errors_by_site": {
-   "linkedin": 41
+   "linkedin": 9
   },
   "sample_errors": [
    {
@@ -27,24 +27,415 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "structural engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
     "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "traffic engineer",
+    "search": "civil designer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "field engineer construction",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 9004,
+ "count": 9016,
  "jobs": [
+  {
+   "id": "in-0745775962b890e2",
+   "dedupe_key": "d39992844c8ca738",
+   "title": "Civil Engineers",
+   "company": "APM & Associates, Inc.",
+   "location": "Dallas, TX, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": "$65k–$140k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=0745775962b890e2",
+   "apply_url": "https://www.indeed.com/viewjob?jk=0745775962b890e2",
+   "company_url": "http://www.apmtexas.com",
+   "found_by": [
+    "civil engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": "APM & Associates, Inc., a Dallas-headquartered Texas consulting engineering firm, is expanding its team and has several immediate openings for civil engineers at multiple career levels. Positions range from entry-level design engineers to seasoned project managers. Selected candidates will work on significant infrastructure projects including roadway and rail corridor design, drainage analysis and stormwater studies, and evaluation and planning for stormwater infrastructure and capital improvement programs. APM provides competitive compensation, medical benefits, paid time off, retirement bene"
+  },
+  {
+   "id": "li-4506313204",
+   "dedupe_key": "40380b07cce2896d",
+   "title": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
+   "company": "Caltrans District 8",
+   "location": "Sacramento, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4506313204",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506313204",
+   "company_url": "https://www.linkedin.com/company/caltrans-district-8",
+   "found_by": [
+    "civil engineer",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505219242",
+   "dedupe_key": "3b295502d87f2089",
+   "title": "Structural (Bridge) Project Manager",
+   "company": "AJ Consulting Group, LLC",
+   "location": "Hunt Valley, MD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505219242",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505219242",
+   "company_url": "https://www.linkedin.com/company/aj-consulting-group-llc2",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "construction engineer",
+    "structural engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4484210165",
+   "dedupe_key": "e4ccfb1b00393a55",
+   "title": "Senior Supplier Industrialization Engineer, Structural Components",
+   "company": "Form Energy",
+   "location": "Somerville, MA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4484210165",
+   "apply_url": "https://www.linkedin.com/jobs/view/4484210165",
+   "company_url": "https://www.linkedin.com/company/form-energy",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4484094893",
+   "dedupe_key": "dc9ee6a3dcc146d8",
+   "title": "Senior Supplier Industrialization Engineer, Structural Components",
+   "company": "Form Energy",
+   "location": "Berkeley, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4484094893",
+   "apply_url": "https://www.linkedin.com/jobs/view/4484094893",
+   "company_url": "https://www.linkedin.com/company/form-energy",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504226403",
+   "dedupe_key": "5ccecddb4c19f53c",
+   "title": "Operational Readiness, Activation & Transition (ORAT) Project Manager - Aviation",
+   "company": "STV",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "STV",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504226403",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504226403",
+   "company_url": "https://www.linkedin.com/company/stv",
+   "found_by": [
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-e3a0c447099bc6eb",
+   "dedupe_key": "b721cf8ead3f3fa2",
+   "title": "Project Manager Engineering",
+   "company": "HDR",
+   "location": "New London, CT, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$128k–$183k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=e3a0c447099bc6eb",
+   "apply_url": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=199019&tz=GMT-06%3A00&tzname=America%2FChicago",
+   "company_url": "https://www.hdrinc.com",
+   "found_by": [
+    "construction engineer"
+   ],
+   "description_snippet": "Project Manager Engineering - (199019) At HDR, our employee-owners are fully engaged in creating a welcoming environment where each of us is valued and respected, a place where everyone is empowered to bring their authentic selves and novel ideas to work every day. As we foster a culture of inclusion throughout our company and within our communities, we constantly ask ourselves: What is our impact on the world? Watch Our Story:' https://www.hdrinc.com/our-story' Each and every role throughout our organization makes a difference in our ability to change the world for the better. Read further to"
+  },
+  {
+   "id": "in-ad08bea1b255c9cd",
+   "dedupe_key": "07ccb41bdcbe61a4",
+   "title": "Principal Estimator – Civil, Structural & Architectural",
+   "company": "Infinite Consulting Corp",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": "$80–$100/hr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=ad08bea1b255c9cd",
+   "apply_url": "https://jobs.crelate.com/portal/infiniteconsultingcorp/job/rgpg6kkjys75kqziikjk9goe5y?r=28",
+   "company_url": "https://www.infiniteconsultingcorp.com",
+   "found_by": [
+    "field engineer construction"
+   ],
+   "description_snippet": "Location: New York, NY (on-site) Schedule: Monday–Friday, 8:00 a.m.–5:00 p.m. Anticipated assignment: 24 months (4,160 hours), contingent on contract award and client approval. Résumé deadline: December 30, 2026. Infinite Consulting Corp is seeking experienced construction cost estimators to support a major public transportation capital program. Candidates will be considered for a proposal-related opportunity; a start date is not guaranteed. Responsibilities Lead estimates for civil, structural, architectural and heavy infrastructure work, including multidisciplinary interfaces. Develop benchm"
+  },
+  {
+   "id": "li-4463560162",
+   "dedupe_key": "5df0e556af047f30",
+   "title": "Structural Engineer - Aerospace & Industrial (Melbourne/Orlando)",
+   "company": "Burns & McDonnell",
+   "location": "Melbourne, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4463560162",
+   "apply_url": "https://www.linkedin.com/jobs/view/4463560162",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Magnusson Klemencic Associates"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4376932815",
+   "dedupe_key": "03399037dc1ac57b",
+   "title": "Mechanical Engineer - Aviation & Federal (California)",
+   "company": "Burns & McDonnell",
+   "location": "Brea, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4376932815",
+   "apply_url": "https://www.linkedin.com/jobs/view/4376932815",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Magnusson Klemencic Associates"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4496677316",
+   "dedupe_key": "14425110950e0191",
+   "title": "Assistant Structural Engineer -  Mission Critical (Chicago)",
+   "company": "Burns & McDonnell",
+   "location": "Chicago, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4496677316",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496677316",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Magnusson Klemencic Associates"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4495146656",
+   "dedupe_key": "899de0056c0d7665",
+   "title": "Field Engineer - Data Centers (On Site: Corpus Christi, TX)",
+   "company": "Jacobs",
+   "location": "Corpus Christi, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T21:58:50Z",
+   "last_seen": "2026-12-24T21:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4495146656",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495146656",
+   "company_url": "https://www.linkedin.com/company/jacobs",
+   "found_by": [
+    "DCI Engineers"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-a3c78dce2fe54cb4",
    "dedupe_key": "471b4de1a6d7970d",
@@ -5939,7 +6330,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-24T16:50:30Z",
-   "last_seen": "2026-12-24T16:50:30Z",
+   "last_seen": "2026-12-24T21:58:50Z",
    "sources": [
     "linkedin"
    ],
@@ -5947,6 +6338,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4503862347",
    "company_url": "https://www.linkedin.com/company/navfac",
    "found_by": [
+    "DCI Engineers",
     "NV5"
    ],
    "description_snippet": null
@@ -10260,7 +10652,7 @@
    "salary": null,
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T16:29:41Z",
-   "last_seen": "2026-12-24T16:29:41Z",
+   "last_seen": "2026-12-24T21:58:50Z",
    "sources": [
     "linkedin"
    ],
@@ -10268,6 +10660,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4397614636",
    "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
    "found_by": [
+    "Magnusson Klemencic Associates",
     "bridge engineer"
    ],
    "description_snippet": null
@@ -14375,18 +14768,20 @@
    "employer_type": "consulting_firm",
    "target_firm": "AECOM",
    "firm_category": "design",
-   "relevance": 10,
+   "relevance": 9,
    "salary": "$120k–$180k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T21:58:50Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=e247008738f25f18",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168798999-civil-engineer-dam-safety-specialist",
    "company_url": "http://www.aecom.com",
    "found_by": [
+    "DCI Engineers",
     "civil engineer",
     "engineer in training civil"
    ],
@@ -16921,7 +17316,7 @@
    "salary": "$76k–$118k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-24T16:50:30Z",
+   "last_seen": "2026-12-24T21:58:50Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -16930,6 +17325,7 @@
    "apply_url": "https://www.usajobs.gov:443/job/897610900",
    "company_url": "https://www.linkedin.com/company/navfac",
    "found_by": [
+    "DCI Engineers",
     "NV5",
     "civil engineer",
     "civil engineering intern",
