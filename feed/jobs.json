@@ -1,28 +1,33 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T01:28:34Z",
+ "generated_at": "2026-12-24T08:50:39Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-24T01:28:34Z",
-  "duration_seconds": 252.3,
+  "ran_at": "2026-12-24T08:50:39Z",
+  "duration_seconds": 129.5,
   "searches": 20,
-  "rows_scraped": 659,
-  "rows_kept": 244,
-  "rows_dropped": 415,
-  "new_jobs": 70,
+  "rows_scraped": 316,
+  "rows_kept": 82,
+  "rows_dropped": 234,
+  "new_jobs": 19,
   "pruned": 0,
-  "total_jobs": 8644,
+  "total_jobs": 8663,
   "errors_by_site": {
-   "linkedin": 7
+   "linkedin": 8
   },
   "sample_errors": [
    {
-    "search": "civil engineer",
+    "search": "structural engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "bridge engineer",
+    "search": "water resources engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "stormwater engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
@@ -32,19 +37,626 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "civil designer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "Severud Associates",
+    "search": "construction engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 8644,
+ "count": 8663,
  "jobs": [
+  {
+   "id": "in-d97f9d7574775833",
+   "dedupe_key": "5b4e03740e95dc45",
+   "title": "Civil Engineer",
+   "company": "County of San Diego",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": "$142k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=d97f9d7574775833",
+   "apply_url": "https://www.governmentjobs.com/careers/sdcounty/jobs/5583914/civil-engineer-26363512",
+   "company_url": "https://www.sandiegocounty.gov/",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer",
+    "stormwater engineer",
+    "traffic engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": "Job Summary --------------- The County of San Diego Invites Your Interest in an Excellent Career Opportunity! CIVIL ENGINEER Interviews will be held on an ongoing weekly basis Reflecting our commitment to attracting and retaining top talent, all candidates hired for this position will be eligible to receive an annual base salary of $ 142,396.80 Future Salary Increase \\ \\ June 2027 – 4.07% increase to base pay (3% Across-the-Board + 1.07% Market Adjustment) This is an excellent professional career opportunity to be part of a progressive, recognized, and award-winning public agency in beautiful "
+  },
+  {
+   "id": "in-a2f010e9889d0da8",
+   "dedupe_key": "89d9c6266bc002cf",
+   "title": "Project Manager I/II or Civil Engineer (Contract)",
+   "company": "CITY OF THORNTON",
+   "location": "Thornton, CO, USA",
+   "is_remote": false,
+   "job_type": "fulltime, contract",
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 7,
+   "salary": "$97k–$147k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=a2f010e9889d0da8",
+   "apply_url": "https://www.governmentjobs.com/careers/thornton/jobs/5590604/project-manager-i-ii-or-civil-engineer-contract",
+   "company_url": "http://www.cityofthornton.net",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "civil engineering intern",
+    "engineer in training civil",
+    "field engineer construction",
+    "traffic engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": "2027 Salary Ranges Project Manager I: $97,303.03 - $128,440.00/year Project Manager II: $104,110.30 - $137,425.60/year Civil Engineer: $111,421.82 - $147,076.80/year Contract employees are eligible to accrue vacation and sick leave, receive paid holidays, and enjoy other benefits of working for the City of Thornton. For additional information, please contact Human Resources at jobs@thorntonco.gov before or after submitting your application. Summary: Under specified direction, manages, administers, and coordinates various water, sewer, storm drainage, facility, water treatment, roadway, interse"
+  },
+  {
+   "id": "in-a3ab0ed99bc79a9b",
+   "dedupe_key": "fa4c2b985703b96e",
+   "title": "Section Leader, Structural Engineering",
+   "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+   "location": "Boston, MA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$132k–$252k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=a3ab0ed99bc79a9b",
+   "apply_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Section-Leader--Structural-Engineering_01892804",
+   "company_url": "https://www.indeed.com/cmp/Kidde--deugra-Brandschutzsysteme-Gmbh",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": "Date Posted: 2026-12-03& xa;& xa; Country: United States of America& xa;& xa; Location: US-MA-MARLBOROUGH-MA1 ~ 1001 Boston Post Rd ~ BLDG 1& xa;& xa; Position Role Type: Onsite& xa;& xa; U.S. Citizen, U.S. Person, or Immigration Status Requirements: Active and transferable U.S. government issued security clearance is required prior to start date. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance& xa;& xa; Security Clearance Type: DoD Clearance: Secret& xa;& xa; Security Clearance Status: Active and existing security clearance required on day 1 At RTX, t"
+  },
+  {
+   "id": "in-e13e78266ddff501",
+   "dedupe_key": "7e66b09e8cf9dd39",
+   "title": "Principal Mechanical Engineer - Structural Engineer",
+   "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+   "location": "Tucson, AZ, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$118k–$225k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=e13e78266ddff501",
+   "apply_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Principal-Mechanical-Engineer---Structural-Engineer_01882010",
+   "company_url": "https://www.indeed.com/cmp/Kidde--deugra-Brandschutzsysteme-Gmbh",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": "Date Posted: 2026-10-21& xa;& xa; Country: United States of America& xa;& xa; Location: US-AZ-TUCSON-805 ~ 1151 E Hermans Rd ~ BLDG 805& xa;& xa; Position Role Type: Onsite& xa;& xa; U.S. Citizen, U.S. Person, or Immigration Status Requirements: Active and transferable U.S. government issued security clearance is required prior to start date. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance& xa;& xa; Security Clearance Type: DoD Clearance: Secret& xa;& xa; Security Clearance Status: Ability to obtain INTERIM U.S. government issued security clearance is "
+  },
+  {
+   "id": "in-2a72fa0ee85907b8",
+   "dedupe_key": "979ce13aa632ccf2",
+   "title": "Senior Mechanical Engineer - Structural Engineer",
+   "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+   "location": "Tucson, AZ, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$96k–$182k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=2a72fa0ee85907b8",
+   "apply_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Senior-Mechanical-Engineer---Structural-Engineer_01882008",
+   "company_url": "https://www.indeed.com/cmp/Kidde--deugra-Brandschutzsysteme-Gmbh",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": "Date Posted: 2026-10-21& xa;& xa; Country: United States of America& xa;& xa; Location: US-AZ-TUCSON-805 ~ 1151 E Hermans Rd ~ BLDG 805& xa;& xa; Position Role Type: Onsite& xa;& xa; U.S. Citizen, U.S. Person, or Immigration Status Requirements: Active and transferable U.S. government issued security clearance is required prior to start date. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance& xa;& xa; Security Clearance Type: DoD Clearance: Secret& xa;& xa; Security Clearance Status: Ability to obtain INTERIM U.S. government issued security clearance is "
+  },
+  {
+   "id": "in-4f5e97ec2cd27160",
+   "dedupe_key": "9983f2b30840811e",
+   "title": "Telecommunications Engineer (PE) - Hyperscale Data Centers",
+   "company": "Jacobs",
+   "location": "Philadelphia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$85k–$156k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=4f5e97ec2cd27160",
+   "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Telecommunications-Engineer-PE-Hyperscale-Data-Centers/50223",
+   "company_url": "http://www.jacobs.com/",
+   "found_by": [
+    "Jacobs"
+   ],
+   "description_snippet": "Location Philadelphia, Pennsylvania, United States Capabilities Drafting and Design Office Setup Hybrid Job ID 50223 Industry Advanced Manufacturing At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good. Your impact This hybrid job opportunity is available at ANY location in the United States. Ideally, selected candidates will b"
+  },
+  {
+   "id": "in-9831003116eeec6b",
+   "dedupe_key": "0d89e38f86823de2",
+   "title": "Electrical Engineer",
+   "company": "Jacobs",
+   "location": "Tempe, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$105k–$164k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=9831003116eeec6b",
+   "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Electrical-Engineer/50227",
+   "company_url": "http://www.jacobs.com/",
+   "found_by": [
+    "Jacobs"
+   ],
+   "description_snippet": "Location Tempe, Arizona, United States Capabilities Electrical Office Setup Hybrid Job ID 50227 Industry Water At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good. Your impact Creating sustainable solutions for thriving communities, healthy cities, and a brighter future is at the heart of what we do. In the water industry, our"
+  },
+  {
+   "id": "in-069244c65b470c3f",
+   "dedupe_key": "dc6b69471009fa89",
+   "title": "I&C / Industrial Automation Designer",
+   "company": "Stantec",
+   "location": "Phoenix, AZ, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$84k–$171k/yr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=069244c65b470c3f",
+   "apply_url": "https://rr.jobsyn.org/2703DE3109DE42B0AD4337421F70870E1554",
+   "company_url": "https://www.stantec.com",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": "We rise to the biggest challenges because we demand excellence. Our teams are always learning and challenging the status quo because we know if we are going to succeed in creating a cleaner future, we must think differently. Our Integrated Design team collaborates across our Energy & Resources markets, including renewables, power delivery, oil and gas, mining, and more. We work on projects that are as challenging as they are impactful. We combine the strength of a large company with the agility of specialized teams, allowing us to be our best as we deliver projects that are transforming our co"
+  },
+  {
+   "id": "in-58d3025350e1eb52",
+   "dedupe_key": "a5f405c59ac608a7",
+   "title": "Construction Project Engineer",
+   "company": "AECOM",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": "$80k–$120k/yr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=58d3025350e1eb52",
+   "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168798748-construction-project-engineer",
+   "company_url": "http://www.aecom.com",
+   "found_by": [
+    "AECOM"
+   ],
+   "description_snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold i"
+  },
+  {
+   "id": "in-d913842407d04336",
+   "dedupe_key": "7d0df7b61db76d86",
+   "title": "Construction Estimator",
+   "company": "AECOM",
+   "location": "Los Angeles, CA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": "$115k–$216k/yr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=d913842407d04336",
+   "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168785939-construction-estimator",
+   "company_url": "http://www.aecom.com",
+   "found_by": [
+    "AECOM"
+   ],
+   "description_snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold i"
+  },
+  {
+   "id": "in-955b551f2660a5cf",
+   "dedupe_key": "e785a8f7cab48a70",
+   "title": "Architectural Designer",
+   "company": "AECOM",
+   "location": "North Charleston, SC, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$62k–$95k/yr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=955b551f2660a5cf",
+   "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168792044-architectural-designer",
+   "company_url": "http://www.aecom.com",
+   "found_by": [
+    "AECOM"
+   ],
+   "description_snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold i"
+  },
+  {
+   "id": "in-8b0e638d62691ba5",
+   "dedupe_key": "4ca23475f278ea24",
+   "title": "Process Mechanical Engineer - Federal",
+   "company": "Jacobs",
+   "location": "Fort Worth, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$105k–$164k/yr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=8b0e638d62691ba5",
+   "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Process-Mechanical-Engineer-Federal/50222",
+   "company_url": "http://www.jacobs.com/",
+   "found_by": [
+    "Jacobs"
+   ],
+   "description_snippet": "Location Fort Worth, Texas, United States Capabilities Mechanical Office Setup Hybrid Job ID 50222 Industry Cities & Places At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good. Your impact At Jacobs our Process Mechanical Engineering Team leads lead a range of skills as part of an integrated process services design. The mechan"
+  },
+  {
+   "id": "in-1c308728284488c0",
+   "dedupe_key": "ee1f462833f54603",
+   "title": "Process Mechanical Engineering SME - Federal",
+   "company": "Jacobs",
+   "location": "Fort Worth, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Jacobs",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$126k–$197k/yr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=1c308728284488c0",
+   "apply_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Process-Mechanical-Engineering-SME-Federal/50220",
+   "company_url": "http://www.jacobs.com/",
+   "found_by": [
+    "Jacobs"
+   ],
+   "description_snippet": "Location Fort Worth, Texas, United States Capabilities Mechanical Office Setup Hybrid Job ID 50220 Industry Cities & Places At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good. Your impact At Jacobs our Process Mechanical Engineering Subject Matter Experts lead a range of skills as part of an integrated process and building se"
+  },
+  {
+   "id": "in-933470db7345a093",
+   "dedupe_key": "4559f04c2eb2f8fb",
+   "title": "Senior Construction Inspector",
+   "company": "WSP",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": "$52.36–$64/hr",
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=933470db7345a093",
+   "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101617",
+   "company_url": "https://www.indeed.com/cmp/Wsp",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": "This Opportunity -------------------- WSP is currently initiating a search for a Full-Time Construction Inspector for our NYC office . Work locations include Nassau, Queens, Bronx and Westchester. Be involved in projects with our Construction Management Team and be a part of a growing organization that meets our client’s objectives and solves their challenges. Your Impact --------------- Provide construction management inspection for multi-trade contracts to ensure the project is constructed in conformance with the contract requirements. Ensuring that timely decisions are made to keep projects"
+  },
+  {
+   "id": "li-4444032205",
+   "dedupe_key": "1338cedd6e91d0c0",
+   "title": "Lead Substation Project Engineer",
+   "company": "WSP in the U.S.",
+   "location": "Burnsville, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4444032205",
+   "apply_url": "https://www.linkedin.com/jobs/view/4444032205",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488626858",
+   "dedupe_key": "d4564c4bcf69fbbc",
+   "title": "Lead Substation Project Engineer",
+   "company": "WSP in the U.S.",
+   "location": "Overland Park, KS, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "WSP",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488626858",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488626858",
+   "company_url": "https://www.linkedin.com/company/wspusa",
+   "found_by": [
+    "WSP"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504943061",
+   "dedupe_key": "c2ebad748ca2c042",
+   "title": "Structural Engineer (EIT)",
+   "company": "Stantec",
+   "location": "Chattanooga, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Stantec",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504943061",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504943061",
+   "company_url": "https://ca.linkedin.com/company/stantec",
+   "found_by": [
+    "Stantec"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505983588",
+   "dedupe_key": "ee731ed7c5f9a957",
+   "title": "Civil Engineer",
+   "company": "Kimley-Horn",
+   "location": "Dallas-Fort Worth Metroplex",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Kimley-Horn",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505983588",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505983588",
+   "company_url": "https://www.linkedin.com/company/kimley-horn",
+   "found_by": [
+    "Kimley-Horn"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505979726",
+   "dedupe_key": "deb8dbbe665d5256",
+   "title": "Civil Engineer - Aviation Project Manager (Ft. Lauderdale, FL)",
+   "company": "Kimley-Horn",
+   "location": "Fort Lauderdale, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Kimley-Horn",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-24T08:50:39Z",
+   "last_seen": "2026-12-24T08:50:39Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505979726",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505979726",
+   "company_url": "https://www.linkedin.com/company/kimley-horn",
+   "found_by": [
+    "Kimley-Horn"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-c3e6199d15dbbad5",
    "dedupe_key": "d06da0c903cd8e2d",
@@ -208,18 +820,20 @@
    "employer_type": "consulting_firm",
    "target_firm": "Stantec",
    "firm_category": "design",
-   "relevance": 12,
+   "relevance": 11,
    "salary": null,
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=e8233c200feadfe0",
    "apply_url": "https://rr.jobsyn.org/951777FD95964F74BB554D2AD89752741554",
    "company_url": "https://www.stantec.com",
    "found_by": [
+    "Stantec",
     "civil engineer",
     "engineer in training civil",
     "field engineer construction",
@@ -248,7 +862,7 @@
    "salary": "$156k–$234k/yr",
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -256,6 +870,7 @@
    "apply_url": "https://rr.jobsyn.org/E2E6ED574BA246B390BC4E634912CA571554",
    "company_url": "https://www.stantec.com",
    "found_by": [
+    "Stantec",
     "civil engineer",
     "construction engineer",
     "engineer in training civil",
@@ -323,7 +938,7 @@
    "salary": "$146k–$250k/yr",
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -331,6 +946,7 @@
    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101858",
    "company_url": "https://www.indeed.com/cmp/Wsp",
    "found_by": [
+    "WSP",
     "civil engineer",
     "field engineer construction",
     "water resources engineer"
@@ -1496,7 +2112,7 @@
    "salary": "$130k–$195k/yr",
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -1504,6 +2120,7 @@
    "apply_url": "https://rr.jobsyn.org/A4BC7A55712B48E495B710247C8167B81554",
    "company_url": "https://www.stantec.com",
    "found_by": [
+    "Stantec",
     "construction engineer",
     "engineer in training civil",
     "field engineer construction"
@@ -2253,7 +2870,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -2261,6 +2878,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4505980710",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "Kleinfelder"
    ],
    "description_snippet": null
@@ -2745,7 +3363,7 @@
    "location": "Germantown, MD, USA",
    "is_remote": false,
    "job_type": "fulltime",
-   "level": "unspecified",
+   "level": "senior",
    "disciplines": [
     "water"
    ],
@@ -2757,7 +3375,7 @@
    "salary": "$95k–$115k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -2765,6 +3383,7 @@
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168804150-mid-level-hydrology-and-hydraulics-h-h-dams-engineer",
    "company_url": "http://www.aecom.com",
    "found_by": [
+    "AECOM",
     "civil designer",
     "civil engineer",
     "construction engineer",
@@ -3034,7 +3653,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -3042,6 +3661,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4505991667",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "bridge engineer",
     "civil engineer",
     "engineer in training civil"
@@ -3068,7 +3688,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -3076,6 +3696,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4505997413",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "civil engineer"
    ],
    "description_snippet": null
@@ -3469,7 +4090,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -3477,6 +4098,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4506103139",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "transportation engineer"
    ],
    "description_snippet": null
@@ -3601,7 +4223,7 @@
    "salary": "$120k–$180k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -3609,6 +4231,7 @@
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168799956-civil-engineer-dam-safety-specialist",
    "company_url": "http://www.aecom.com",
    "found_by": [
+    "AECOM",
     "civil designer",
     "field engineer construction",
     "geotechnical engineer",
@@ -3865,7 +4488,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -3873,6 +4496,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4506104167",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "bridge engineer",
     "engineer in training civil",
     "geotechnical engineer"
@@ -4093,7 +4717,7 @@
    "salary": "$80k–$125k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -4101,6 +4725,7 @@
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168801959-senior-survey-technician-water-main-systems",
    "company_url": "http://www.aecom.com",
    "found_by": [
+    "AECOM",
     "engineer in training civil"
    ],
    "description_snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold i"
@@ -4125,7 +4750,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -4133,6 +4758,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4505991749",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "civil designer"
    ],
    "description_snippet": null
@@ -4157,7 +4783,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T20:40:29Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -4165,6 +4791,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4505998452",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "civil designer"
    ],
    "description_snippet": null
@@ -8454,9 +9081,10 @@
    "salary": "$155k–$220k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=68f35599882b34cf",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168733154-geotechnical-team-lead-dams-levees",
@@ -8487,7 +9115,7 @@
    "salary": "$93k–$138k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -9487,21 +10115,23 @@
    "employer_type": "consulting_firm",
    "target_firm": "WSP",
    "firm_category": "design",
-   "relevance": 9,
+   "relevance": 10,
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4505968106",
    "apply_url": "https://www.linkedin.com/jobs/view/4505968106",
    "company_url": "https://www.linkedin.com/company/wspusa",
    "found_by": [
+    "WSP",
     "engineer in training civil"
    ],
-   "description_snippet": null
+   "description_snippet": "This Opportunity WSP is currently initiating a search for an Early Career Civil Engineer (Generation) to join our Power & Energy team in Overland Park, KS. The candidate will be involved in projects with our Power Generation Team and be a part of a growing organization that meets our client’s objectives and solves their challenges. As one of the world’s leading professional services firms, WSP now brings world-class expertise in power delivery, power generation, and project management with the recent acquisition of POWER Engineers, Inc. Our vision is to be the preeminent pure-play global consu"
   },
   {
    "id": "li-4497222885",
@@ -10006,7 +10636,7 @@
    "salary": "$82k–$115k/yr",
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -10168,7 +10798,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -10176,6 +10806,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4504636585",
    "company_url": "https://www.linkedin.com/company/aecom",
    "found_by": [
+    "AECOM",
     "civil designer"
    ],
    "description_snippet": null
@@ -12990,7 +13621,7 @@
    "salary": "$90k–$110k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -15929,7 +16560,7 @@
    "salary": "$145k–$180k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16344,7 +16975,7 @@
    "salary": "$90k–$110k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16376,7 +17007,7 @@
    "salary": "$140k–$190k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16438,7 +17069,7 @@
    "salary": "$60k–$80k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16470,7 +17101,7 @@
    "salary": "$135k–$165k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16500,7 +17131,7 @@
    "salary": "$74k–$113k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16532,7 +17163,7 @@
    "salary": "$129k–$170k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16661,7 +17292,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16725,7 +17356,7 @@
    "salary": "$130k–$220k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -16789,7 +17420,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -16821,7 +17452,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -25532,7 +26163,7 @@
    "salary": "$80k–$130k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T00:29:00Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -26025,7 +26656,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-23T00:29:00Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -28254,11 +28885,11 @@
    "employer_type": "consulting_firm",
    "target_firm": "Stantec",
    "firm_category": "design",
-   "relevance": 11,
+   "relevance": 12,
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -29892,7 +30523,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -30092,7 +30723,7 @@
    "salary": "$100k–$130k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -31119,7 +31750,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -31187,7 +31818,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -32078,11 +32709,11 @@
    "employer_type": "consulting_firm",
    "target_firm": "AECOM",
    "firm_category": "design",
-   "relevance": 10,
+   "relevance": 9,
    "salary": "$60k–$83k/yr",
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T17:13:02Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -57499,7 +58130,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-21T15:14:51Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -57507,6 +58138,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4427096429",
    "company_url": "https://www.linkedin.com/company/wspusa",
    "found_by": [
+    "WSP",
     "structural engineer"
    ],
    "description_snippet": null
@@ -71379,9 +72011,10 @@
    "salary": "$72k–$82k/yr",
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-20T15:26:46Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=6f1977bbf0ceb623",
    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167927958-environmental-scientist-or-geologist",
@@ -87381,7 +88014,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T15:09:58Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -87389,6 +88022,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502998618",
    "company_url": "https://www.linkedin.com/company/aecom",
    "found_by": [
+    "AECOM",
     "traffic engineer"
    ],
    "description_snippet": null
@@ -99394,7 +100028,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -99402,6 +100036,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502994756",
    "company_url": "https://www.linkedin.com/company/aecom",
    "found_by": [
+    "AECOM",
     "traffic engineer",
     "transportation engineer"
    ],
@@ -99427,7 +100062,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-19T00:29:21Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -99435,6 +100070,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502996718",
    "company_url": "https://www.linkedin.com/company/aecom",
    "found_by": [
+    "AECOM",
     "transportation engineer"
    ],
    "description_snippet": null
@@ -99587,7 +100223,7 @@
    "salary": null,
    "date_posted": "2026-12-18",
    "first_seen": "2026-12-19T00:29:21Z",
-   "last_seen": "2026-12-20T15:26:46Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -133462,7 +134098,7 @@
    "salary": "$101k–$134k/yr",
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-17T16:02:04Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "indeed"
    ],
@@ -152169,7 +152805,7 @@
    "salary": null,
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-16T17:57:44Z",
-   "last_seen": "2026-12-23T20:40:29Z",
+   "last_seen": "2026-12-24T08:50:39Z",
    "sources": [
     "linkedin"
    ],
@@ -152177,6 +152813,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4502154343",
    "company_url": "https://www.linkedin.com/company/kimley-horn",
    "found_by": [
+    "Kimley-Horn",
     "Kittelson & Associates",
     "engineer in training civil",
     "transportation engineer"
