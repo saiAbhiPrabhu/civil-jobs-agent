@@ -1,16 +1,16 @@
 {
- "mode": "hourly",
- "ran_at": "2026-12-24T16:29:41Z",
- "duration_seconds": 224.3,
- "searches": 20,
- "rows_scraped": 436,
- "rows_kept": 250,
- "rows_dropped": 186,
- "new_jobs": 118,
+ "mode": "deep",
+ "ran_at": "2026-12-24T16:50:30Z",
+ "duration_seconds": 895.2,
+ "searches": 54,
+ "rows_scraped": 2702,
+ "rows_kept": 1119,
+ "rows_dropped": 1583,
+ "new_jobs": 223,
  "pruned": 0,
- "total_jobs": 8781,
+ "total_jobs": 9004,
  "errors_by_site": {
-  "linkedin": 10
+  "linkedin": 41
  },
  "sample_errors": [
   {
@@ -29,12 +29,12 @@
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "land development engineer",
+   "search": "transportation engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "engineer in training civil",
+   "search": "traffic engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
