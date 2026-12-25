@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-25T17:44:15Z UTC** · 9417 open roles tracked · 58 new in the last run.
+Updated **2026-12-25T22:52:36Z UTC** · 9427 open roles tracked · 10 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -159,10 +159,11 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Whitman, Requardt & Associates, LLP | Highway Engineer - Intern | Jacksonville, FL, USA | transportation | 2026-12-21 22:39 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=257f4767-9bbd-46c7-b723-eb1e0c727b3a&ccId=1684781626_2117&jobId=637421&source=IN&lang=en_US) |
 | BGE Inc. Campus Recruiting | HOUSTON - Roadway - Transportation, Internship | Houston, TX, USA | transportation | 2026-12-21 22:39 | [Apply](https://grnh.se/3i0iup968us) |
 
-## 🌱 Entry-level / EIT (1245)
+## 🌱 Entry-level / EIT (1246)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| AE2S (Advanced Engineering and Environmental Services, LLC) | Civil Engineer in Training | Sioux Falls, SD, USA | general civil | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4504282120) |
 | Smith Seckman Reid, Inc. | Structural Engineer in Training I | Nashville, TN, USA | structural | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4497377675) |
 | LEO A DALY | Engineer in Training, High Performance | Omaha, NE, USA | — | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4464993561) |
 | 🏗️ Kiewit | Field Engineer - Southeast District | Orlando, FL, USA | construction | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4464146644) |
@@ -312,12 +313,20 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 ARUP Laboratories | Improvement Engineer I | Salt Lake City, UT, USA | — | 2026-12-23 16:51 | [Apply](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=04c67b2e-f606-4762-821d-e82ade6d207d&postingId=3a71df43-2921-460a-b5d6-c93964d4d159) |
 | 🎯 Johnson, Mirmiran & Thompson | Part-Time Transportation Technician I | Asheville, NC, USA | transportation | 2026-12-23 16:51 | [Apply](https://jobs.silkroad.com/JMT/JMTCareers/jobs/16303/?source=Indeed.com) |
 | Dominion Energy | Engineer to Staff Engineer - Civil Engineer (MINERAL, VA, US, 23117) | Mineral, VA, USA | general civil | 2026-12-23 16:51 | [Apply](https://careers.dominionenergy.com/job/MINERAL-Engineer-to-Staff-Engineer-Civil-Engineer-VA-23117/1460750700/) |
-| 🎯 Whitman, Requardt & Associates, LLP | Civil Engineer - Water/Wastewater - Entry-Level | Baltimore, MD, USA | water | 2026-12-23 16:51 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=257f4767-9bbd-46c7-b723-eb1e0c727b3a&ccId=1684781626_2117&jobId=637532&source=IN&lang=en_US) |
 
-## 🧱 Other levels (7598)
+## 🧱 Other levels (7607)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| TWM, Inc. | Structural Engineer | Greater St. Louis | structural | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505256950) |
+| TWM, Inc. | Structural Engineer - Construction Phase Lead | Greater St. Louis | structural, construction | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505277100) |
+| Phelps Engineering Services | Senior Civil Project Manager | Reno, NV, USA | general civil | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505253920) |
+| Michael Page | Civil Construction Project Manager - Road/Sitework | Philadelphia, PA, USA | construction | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4506378179) |
+| 🏛️ The City of San Diego | Traffic Signal Technician | San Diego, CA, USA | transportation | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4506365663) |
+| 🎯 AECOM | Project Manager - Highway/Roadway - 8+ Years of Experience | San Francisco, CA, USA | transportation | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4504424062) |
+| TWM, Inc. | Licensed Professional Engineer/Project Manager - Civil Site Design | Swansea, IL, USA | land development | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505266509) |
+| 🏗️ Mortenson | Estimator I - Power Delivery | Minnesota, USA | construction | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4498142639) |
+| 🏗️ Fluor Corporation | Estimator IV | Bagdad, AZ, USA | construction | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4461128660) |
 | Orion Placement | Senior Civil Engineer – Site Development | Saratoga Springs, NY, USA | land development | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4504277130) |
 | Horrocks | Professional Engineer - Roadway | Albuquerque, NM, USA | transportation | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4498234846) |
 | 🎯 Burns & McDonnell | Senior Civil Engineer - Mission Critical | Dallas, TX, USA | general civil | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4308290572) |
@@ -459,18 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 AECOM | Traffic Engineers and Designers | Las Vegas, NV, USA | transportation | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168914068-traffic-engineers-and-designers) |
 | 🎯 AECOM | Maintenance of Traffic (MOT) Engineers and Designers | Las Vegas, NV, USA | transportation | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168914348-maintenance-of-traffic-mot-engineers-and-designers-) |
 | 🎯 EXP | Traffic Engineer | Alpharetta, GA, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4487845986) |
-| 🎯 GFT | Senior Traffic Engineer / Project Manager | Woodbury, NY, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4481756738) |
-| 🎯 GFT | Senior Traffic Engineer / Project Manager | New York, NY, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4481771228) |
-| Barton & Loguidice | Mid/Senior-level Transportation Planner / Engineer | Albany, NY, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4409415783) |
-| SLR Consulting | Traffic Signal Designer II | Cheshire, CT, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4463543419) |
-| DOWL | Transportation Engineer (PE) (Mid to Senior level) | Reno, NV, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4269402541) |
-| Fisher Associates | Senior Highway Transportation Engineer | Albany, NY, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4411851821) |
-| 🎯 RK&K | Project Manager - Traffic | New Castle County, DE, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4494076925) |
-| 🎯 JMT | Traffic Engineering Service Line Leader | Greater Tampa Bay Area | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4482200994) |
-| GHD | Roadway Design Engineer | Dallas, TX, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4480277445) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 9 failed searches
+- linkedin: 6 failed searches
 
 </details>

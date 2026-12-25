@@ -1,33 +1,28 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T17:44:15Z",
+ "generated_at": "2026-12-25T22:52:36Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-25T17:44:15Z",
-  "duration_seconds": 217.9,
+  "ran_at": "2026-12-25T22:52:36Z",
+  "duration_seconds": 165.3,
   "searches": 20,
-  "rows_scraped": 390,
-  "rows_kept": 173,
-  "rows_dropped": 217,
-  "new_jobs": 58,
+  "rows_scraped": 329,
+  "rows_kept": 68,
+  "rows_dropped": 261,
+  "new_jobs": 10,
   "pruned": 0,
-  "total_jobs": 9417,
+  "total_jobs": 9427,
   "errors_by_site": {
-   "linkedin": 9
+   "linkedin": 6
   },
   "sample_errors": [
    {
-    "search": "traffic engineer",
+    "search": "structural engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "water resources engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "stormwater engineer",
+    "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
@@ -37,14 +32,372 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "civil designer",
+    "search": "Austin Industries",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "Walsh Construction",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 9417,
+ "count": 9427,
  "jobs": [
+  {
+   "id": "li-4505256950",
+   "dedupe_key": "de381414d094b784",
+   "title": "Structural Engineer",
+   "company": "TWM, Inc.",
+   "location": "Greater St. Louis",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505256950",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505256950",
+   "company_url": "https://www.linkedin.com/company/thouvenot-wade-&-moerchen-inc-",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504282120",
+   "dedupe_key": "af5540e98b024a28",
+   "title": "Civil Engineer in Training",
+   "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
+   "location": "Sioux Falls, SD, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504282120",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504282120",
+   "company_url": "https://www.linkedin.com/company/ae2s",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "civil engineering intern",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "structural engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505277100",
+   "dedupe_key": "6f4b6e2ac9922a5c",
+   "title": "Structural Engineer - Construction Phase Lead",
+   "company": "TWM, Inc.",
+   "location": "Greater St. Louis",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505277100",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505277100",
+   "company_url": "https://www.linkedin.com/company/thouvenot-wade-&-moerchen-inc-",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "structural engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505253920",
+   "dedupe_key": "084a0bfc07f679d6",
+   "title": "Senior Civil Project Manager",
+   "company": "Phelps Engineering Services",
+   "location": "Reno, NV, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505253920",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505253920",
+   "company_url": "https://www.linkedin.com/company/phelps-engineering-services",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "traffic engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4506378179",
+   "dedupe_key": "074c1bc2b74c8eed",
+   "title": "Civil Construction Project Manager - Road/Sitework",
+   "company": "Michael Page",
+   "location": "Philadelphia, PA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4506378179",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506378179",
+   "company_url": "https://uk.linkedin.com/company/michael-page",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4506365663",
+   "dedupe_key": "ab57c0f9c1f9d8e9",
+   "title": "Traffic Signal Technician",
+   "company": "The City of San Diego",
+   "location": "San Diego, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4506365663",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506365663",
+   "company_url": "https://www.linkedin.com/company/cityofsandiego",
+   "found_by": [
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504424062",
+   "dedupe_key": "812a455f261c8829",
+   "title": "Project Manager - Highway/Roadway - 8+ Years of Experience",
+   "company": "AECOM",
+   "location": "San Francisco, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "AECOM",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504424062",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504424062",
+   "company_url": "https://www.linkedin.com/company/aecom",
+   "found_by": [
+    "traffic engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505266509",
+   "dedupe_key": "0afc5df30a3919e9",
+   "title": "Licensed Professional Engineer/Project Manager - Civil Site Design",
+   "company": "TWM, Inc.",
+   "location": "Swansea, IL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505266509",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505266509",
+   "company_url": "https://www.linkedin.com/company/thouvenot-wade-&-moerchen-inc-",
+   "found_by": [
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498142639",
+   "dedupe_key": "c2d12ecda9a00f18",
+   "title": "Estimator I - Power Delivery",
+   "company": "Mortenson",
+   "location": "Minnesota, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498142639",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498142639",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4461128660",
+   "dedupe_key": "e939ceaa9b594137",
+   "title": "Estimator IV",
+   "company": "Fluor Corporation",
+   "location": "Bagdad, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Fluor",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T22:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4461128660",
+   "apply_url": "https://www.linkedin.com/jobs/view/4461128660",
+   "company_url": "https://www.linkedin.com/company/fluor",
+   "found_by": [
+    "Flatiron"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "li-4504277130",
    "dedupe_key": "d68f0aad678df37b",
@@ -5200,7 +5553,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-25T16:49:54Z",
-   "last_seen": "2026-12-25T16:49:54Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -5232,7 +5585,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-25T16:49:54Z",
-   "last_seen": "2026-12-25T16:49:54Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -12702,7 +13055,7 @@
    "salary": null,
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-25T02:33:59Z",
-   "last_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -12766,7 +13119,7 @@
    "salary": null,
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-25T02:33:59Z",
-   "last_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -12798,7 +13151,7 @@
    "salary": null,
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-25T02:33:59Z",
-   "last_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -27488,7 +27841,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -144203,7 +144556,7 @@
    "salary": null,
    "date_posted": "2026-12-17",
    "first_seen": "2026-12-17T22:48:43Z",
-   "last_seen": "2026-12-21T19:25:05Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -228470,7 +228823,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T05:52:36Z",
-   "last_seen": "2026-12-12T05:52:36Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -228478,7 +228831,12 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4499535187",
    "company_url": "https://www.linkedin.com/company/ae2s",
    "found_by": [
-    "stormwater engineer"
+    "civil designer",
+    "civil engineer",
+    "geotechnical engineer",
+    "land development engineer",
+    "stormwater engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
@@ -262210,7 +262568,7 @@
    "salary": null,
    "date_posted": "2026-12-10",
    "first_seen": "2026-12-10T22:39:36Z",
-   "last_seen": "2026-12-22T17:13:02Z",
+   "last_seen": "2026-12-25T22:52:36Z",
    "sources": [
     "linkedin"
    ],
@@ -262222,8 +262580,10 @@
     "civil designer",
     "civil engineer",
     "construction engineer",
+    "field engineer construction",
     "geotechnical engineer",
-    "land development engineer"
+    "land development engineer",
+    "structural engineer"
    ],
    "description_snippet": null
   },
