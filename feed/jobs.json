@@ -1,33 +1,23 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T21:58:50Z",
+ "generated_at": "2026-12-25T02:33:59Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-24T21:58:50Z",
-  "duration_seconds": 151.6,
+  "ran_at": "2026-12-25T02:33:59Z",
+  "duration_seconds": 153.3,
   "searches": 20,
-  "rows_scraped": 241,
-  "rows_kept": 24,
-  "rows_dropped": 217,
-  "new_jobs": 12,
+  "rows_scraped": 300,
+  "rows_kept": 59,
+  "rows_dropped": 241,
+  "new_jobs": 21,
   "pruned": 0,
-  "total_jobs": 9016,
+  "total_jobs": 9037,
   "errors_by_site": {
-   "linkedin": 9
+   "linkedin": 5
   },
   "sample_errors": [
    {
-    "search": "civil engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "civil engineering intern",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "transportation engineer",
+    "search": "structural engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
@@ -37,14 +27,712 @@
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
+    "search": "construction engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
     "search": "field engineer construction",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "Gilbane",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 9016,
+ "count": 9037,
  "jobs": [
+  {
+   "id": "in-2a697ad363afcf54",
+   "dedupe_key": "6c40f10534809141",
+   "title": "Structural Associate",
+   "company": "Thornton Tomasetti",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=2a697ad363afcf54",
+   "apply_url": "https://careers.thorntontomasetti.com/us/en/job/TTWTTZUSR7740EXTERNALENUS/Structural-Associate?utm_source=indeed&utm_medium=phenom-feeds",
+   "company_url": "https://www.indeed.com/cmp/Thornton-Tomasetti",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Thornton Tomasetti applies engineering and scientific principles to solve the world’s challenges. An independent organization of creative thinkers and innovative doers collaborating from offices worldwide, our mission is to bring our clients' ideas to life and, in the process, lay the groundwork for a better, more resilient future. We provide support and opportunities to our employees to achieve their full potential and cultivate a rewarding career. Our Structural Engineering practice collaborates with architects, building owners, and builders to design elegant solutions for projects of all ty"
+  },
+  {
+   "id": "in-524c504e9a26e6d0",
+   "dedupe_key": "5a8d2cb7e98c185d",
+   "title": "Structural Engineer",
+   "company": "Thornton Tomasetti",
+   "location": "Portland, ME, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 12,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=524c504e9a26e6d0",
+   "apply_url": "https://careers.thorntontomasetti.com/us/en/job/TTWTTZUSR7713EXTERNALENUS/Structural-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+   "company_url": "https://www.indeed.com/cmp/Thornton-Tomasetti",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Thornton Tomasetti applies engineering and scientific principles to solve the world’s challenges. An independent organization of creative thinkers and innovative doers collaborating from offices worldwide, our mission is to bring our clients' ideas to life and, in the process, lay the groundwork for a better, more resilient future. We provide support and opportunities to our employees to achieve their full potential and cultivate a rewarding career. Our Structural Engineering practice collaborates with architects, building owners, and builders to design elegant solutions for projects of all ty"
+  },
+  {
+   "id": "in-fb75e46542f6d139",
+   "dedupe_key": "715c775b132ffd94",
+   "title": "Senior Civil Project Manager - Regional (Land Development)",
+   "company": "Core States Group",
+   "location": "El Paso, TX, USA",
+   "is_remote": true,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$135k–$165k/yr",
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=fb75e46542f6d139",
+   "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c84dacd8-6c07-453b-afe4-a922e83d26a1&ccId=19000101_000001&jobId=578708&source=IN&lang=en_US",
+   "company_url": "http://www.core-eng.com/",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "field engineer construction",
+    "land development engineer",
+    "stormwater engineer"
+   ],
+   "description_snippet": "At Core States Group, the work you do matters to the clients we serve, the communities we support, and the teams who rely on one another to deliver with excellence. Our Cause is powerful: to create a world where all environments improve everyday life. Why Professionals Choose Core States Group Here’s what you can expect: VALUES-DRIVEN CULTURE – A workplace rooted in Integrity, Service, Inclusion, Excellence, and Innovation. Our Core Values guide how we work, how we treat each other, and how we show up for our clients every day. COMPENSATION – Competitive wages and bonus programs, including pro"
+  },
+  {
+   "id": "in-9992912b6308e0f3",
+   "dedupe_key": "d0d7017d90845d12",
+   "title": "Structural Project Engineer",
+   "company": "Thornton Tomasetti",
+   "location": "Miami, FL, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "mid",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 12,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=9992912b6308e0f3",
+   "apply_url": "https://careers.thorntontomasetti.com/us/en/job/TTWTTZUSR7702EXTERNALENUS/Structural-Project-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+   "company_url": "https://www.indeed.com/cmp/Thornton-Tomasetti",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Thornton Tomasetti applies engineering and scientific principles to solve the world’s challenges. An independent organization of creative thinkers and innovative doers collaborating from offices worldwide, our mission is to bring our clients' ideas to life and, in the process, lay the groundwork for a better, more resilient future. We provide support and opportunities to our employees to achieve their full potential and cultivate a rewarding career. Our Structural Engineering practice collaborates with architects, building owners, and builders to design elegant solutions for projects of all ty"
+  },
+  {
+   "id": "in-3110172a2d6df21b",
+   "dedupe_key": "26f84360848319f4",
+   "title": "Senior Structural Project Engineer",
+   "company": "Thornton Tomasetti",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Thornton Tomasetti",
+   "firm_category": "structural",
+   "relevance": 12,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=3110172a2d6df21b",
+   "apply_url": "https://careers.thorntontomasetti.com/us/en/job/TTWTTZUSR7741EXTERNALENUS/Senior-Structural-Project-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+   "company_url": "https://www.indeed.com/cmp/Thornton-Tomasetti",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Thornton Tomasetti applies engineering and scientific principles to solve the world’s challenges. An independent organization of creative thinkers and innovative doers collaborating from offices worldwide, our mission is to bring our clients' ideas to life and, in the process, lay the groundwork for a better, more resilient future. We provide support and opportunities to our employees to achieve their full potential and cultivate a rewarding career. Our Structural Engineering practice collaborates with architects, building owners, and builders to design elegant solutions for projects of all ty"
+  },
+  {
+   "id": "li-4505227423",
+   "dedupe_key": "95aee755a78840cf",
+   "title": "Construction Project Manager",
+   "company": "HDR",
+   "location": "Ann Arbor, MI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505227423",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505227423",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "land development engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4489049729",
+   "dedupe_key": "ace30c304aedbf9d",
+   "title": "Project Engineer I - Heavy Industrial & Mining",
+   "company": "Sundt Construction",
+   "location": "Patagonia, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Sundt",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4489049729",
+   "apply_url": "https://www.linkedin.com/jobs/view/4489049729",
+   "company_url": "https://www.linkedin.com/company/sundt-construction",
+   "found_by": [
+    "Sundt"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4496942502",
+   "dedupe_key": "f927239a55f9073d",
+   "title": "Project Manager - Transportation",
+   "company": "Sundt Construction",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Sundt",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4496942502",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496942502",
+   "company_url": "https://www.linkedin.com/company/sundt-construction",
+   "found_by": [
+    "Sundt"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4498135738",
+   "dedupe_key": "90818dcb13de8a08",
+   "title": "Estimator II - Power Delivery",
+   "company": "Mortenson",
+   "location": "Minnesota, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4498135738",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498135738",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4357514764",
+   "dedupe_key": "b128f1c652cb8a43",
+   "title": "Project Manager I & II - Civil",
+   "company": "Mortenson",
+   "location": "Minnesota, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4357514764",
+   "apply_url": "https://www.linkedin.com/jobs/view/4357514764",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4473536922",
+   "dedupe_key": "471ca6b77e5eb1aa",
+   "title": "Project Manager II - Federal Construction",
+   "company": "Mortenson",
+   "location": "Minnesota, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4473536922",
+   "apply_url": "https://www.linkedin.com/jobs/view/4473536922",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4478627264",
+   "dedupe_key": "8121c6b3f8634754",
+   "title": "SCADA Project Engineer - Renewable Energy",
+   "company": "McCarthy Building Companies, Inc.",
+   "location": "Phoenix, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "McCarthy Building Companies",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4478627264",
+   "apply_url": "https://www.linkedin.com/jobs/view/4478627264",
+   "company_url": "https://www.linkedin.com/company/mccarthy-building-companies-inc",
+   "found_by": [
+    "McCarthy Building Companies"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4455732349",
+   "dedupe_key": "7950af19b210cf7b",
+   "title": "Estimator",
+   "company": "HENSEL PHELPS",
+   "location": "Austin, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Hensel Phelps",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4455732349",
+   "apply_url": "https://www.linkedin.com/jobs/view/4455732349",
+   "company_url": "https://www.linkedin.com/company/hensel-phelps-construction-co-",
+   "found_by": [
+    "Hensel Phelps"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4455723472",
+   "dedupe_key": "7292dfab55a8e70f",
+   "title": "Project Engineer",
+   "company": "HENSEL PHELPS",
+   "location": "Montgomery, AL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Hensel Phelps",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4455723472",
+   "apply_url": "https://www.linkedin.com/jobs/view/4455723472",
+   "company_url": "https://www.linkedin.com/company/hensel-phelps-construction-co-",
+   "found_by": [
+    "Hensel Phelps"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4455723485",
+   "dedupe_key": "3e841ad8c1e8beb8",
+   "title": "Field Engineer - Perry",
+   "company": "HENSEL PHELPS",
+   "location": "Perry, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Hensel Phelps",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4455723485",
+   "apply_url": "https://www.linkedin.com/jobs/view/4455723485",
+   "company_url": "https://www.linkedin.com/company/hensel-phelps-construction-co-",
+   "found_by": [
+    "Hensel Phelps"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505226035",
+   "dedupe_key": "82706dd7589a5482",
+   "title": "Sr. Estimator",
+   "company": "Gilbane Building",
+   "location": "New York, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Gilbane",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505226035",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505226035",
+   "company_url": "https://www.linkedin.com/company/gilbane-building-company",
+   "found_by": [
+    "Gilbane"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487439325",
+   "dedupe_key": "ce42105829c77370",
+   "title": "Senior Estimator - Mechanical - Data Center Construction",
+   "company": "Mortenson",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487439325",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487439325",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4489642891",
+   "dedupe_key": "9b0115757a7f91eb",
+   "title": "Project Manager I and II - Construction",
+   "company": "Mortenson",
+   "location": "Charlotte, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4489642891",
+   "apply_url": "https://www.linkedin.com/jobs/view/4489642891",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4487434634",
+   "dedupe_key": "e87a303d386c5290",
+   "title": "Senior Estimator - Electrical - Data Center Construction",
+   "company": "Mortenson",
+   "location": "Denver, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4487434634",
+   "apply_url": "https://www.linkedin.com/jobs/view/4487434634",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4426638728",
+   "dedupe_key": "0b3bf740241e0765",
+   "title": "Construction Project Manager I & II - Wind",
+   "company": "Mortenson",
+   "location": "Minnesota, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Mortenson",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4426638728",
+   "apply_url": "https://www.linkedin.com/jobs/view/4426638728",
+   "company_url": "https://www.linkedin.com/company/mortenson",
+   "found_by": [
+    "Mortenson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504921517",
+   "dedupe_key": "4a5bc0e11ceb2350",
+   "title": "Construction Project Manager",
+   "company": "Gilbane Building",
+   "location": "Raleigh-Durham-Chapel Hill Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "contractor",
+   "target_firm": "Gilbane",
+   "firm_category": "contractor",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-23",
+   "first_seen": "2026-12-25T02:33:59Z",
+   "last_seen": "2026-12-25T02:33:59Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504921517",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504921517",
+   "company_url": "https://www.linkedin.com/company/gilbane-building-company",
+   "found_by": [
+    "Gilbane"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-0745775962b890e2",
    "dedupe_key": "d39992844c8ca738",
@@ -456,7 +1144,7 @@
    "salary": "$68k–$81k/yr",
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T16:50:30Z",
-   "last_seen": "2026-12-24T16:50:30Z",
+   "last_seen": "2026-12-25T02:33:59Z",
    "sources": [
     "indeed"
    ],
@@ -468,7 +1156,8 @@
     "civil engineer",
     "engineer in training civil",
     "land development engineer",
-    "traffic engineer"
+    "traffic engineer",
+    "water resources engineer"
    ],
    "description_snippet": "THE POSITION ---------------- Would you like a rewarding engineering career that can make a positive difference in the lives of others? Join the Department of Transportation in the Design, Construction or Maintenance Departments. Experience the satisfaction in learning, plus enjoy the professional career growth and numerous promotional opportunities! DESCRIPTION OF WORK ----------------------- This position provides hands-on experience that builds technical skills in surveying, drafting, construction inspection, and maintenance activities. The work helps develop practical engineering abilities"
   },
@@ -14317,17 +15006,19 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-24T01:28:34Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-25T02:33:59Z",
    "sources": [
+    "indeed",
     "linkedin"
    ],
    "job_url": "https://www.linkedin.com/jobs/view/4503868317",
    "apply_url": "https://www.linkedin.com/jobs/view/4503868317",
    "company_url": "https://www.linkedin.com/company/sundt-construction",
    "found_by": [
-    "Severud Associates"
+    "Severud Associates",
+    "Sundt"
    ],
-   "description_snippet": null
+   "description_snippet": "Job Summary The Quality Inspector is responsible for ensuring that materials, components, and processes meet established quality standards and specifications. This role involves conducting inspections, documenting findings, and working closely with production and engineering teams to identify and resolve quality issues. The ideal candidate will have a strong attention to detail, knowledge of inspection methods, and a commitment to continuous improvement. Key Responsibilities 1. . Assist in the development and implementation of quality control plans, inspection procedures, and standard operatin"
   },
   {
    "id": "in-de8792f832f39b56",
@@ -35668,7 +36359,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T14:54:45Z",
-   "last_seen": "2026-12-23T16:51:49Z",
+   "last_seen": "2026-12-25T02:33:59Z",
    "sources": [
     "linkedin"
    ],
@@ -213673,7 +214364,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T22:09:00Z",
-   "last_seen": "2026-12-24T16:50:30Z",
+   "last_seen": "2026-12-25T02:33:59Z",
    "sources": [
     "linkedin"
    ],
@@ -276607,7 +277298,7 @@
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-09T14:50:26Z",
+   "last_seen": "2026-12-25T02:33:59Z",
    "sources": [
     "linkedin"
    ],
@@ -282418,7 +283109,7 @@
    "salary": null,
    "date_posted": "2026-12-08",
    "first_seen": "2026-12-08T15:45:43Z",
-   "last_seen": "2026-12-23T14:54:45Z",
+   "last_seen": "2026-12-25T02:33:59Z",
    "sources": [
     "linkedin"
    ],
@@ -282429,7 +283120,9 @@
     "civil designer",
     "civil engineer",
     "construction engineer",
+    "field engineer construction",
     "geotechnical engineer",
+    "land development engineer",
     "stormwater engineer",
     "structural engineer",
     "water resources engineer"
