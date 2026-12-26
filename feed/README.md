@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-26T16:23:07Z UTC** · 9852 open roles tracked · 58 new in the last run.
+Updated **2026-12-26T20:52:35Z UTC** · 9854 open roles tracked · 2 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,12 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Stantec | Structural Engineer (EIT) | Lexington, KY, USA | structural | 2026-12-24 01:28 | [Apply](https://rr.jobsyn.org/951777FD95964F74BB554D2AD89752741554) |
 | Seedoo Educational Technology Joint Stock Company | Graduate Engineer - Water & Wastewater at Pennoni | Winter Haven, FL, USA | water | 2026-12-24 01:28 | [Apply](https://academicgates.com/job/graduate-engineer-water-wastewater-at-pennoni/787712?utm_campaign=AcademicGates&utm_source=search&utm_medium=listing_job) |
 
-## 🧱 Other levels (7913)
+## 🧱 Other levels (7915)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| 🏗️ Industrial Construction Solutions, Inc. | Construction Project Manager | West Palm Beach, FL, USA | construction | 2026-12-26 20:52 | [Apply](https://www.linkedin.com/jobs/view/4506619152) |
+| 🏗️ Swinerton | Senior Estimator | San Francisco, CA, USA | construction | 2026-12-26 20:52 | [Apply](https://www.linkedin.com/jobs/view/4497381506) |
 | 🎯 Mott MacDonald | Graduate Structural Engineer - 2027 | Pensacola, FL, USA | structural | 2026-12-26 16:23 | [Apply](https://www.linkedin.com/jobs/view/4473916634) |
 | 🎯 Jacobs | Structural Engineer - Ports and Maritime | Honolulu, HI, USA | structural | 2026-12-26 16:23 | [Apply](https://www.linkedin.com/jobs/view/4454317576) |
 | Jedson Engineering | Sr Structural Engineer | Cincinnati, OH, USA | structural | 2026-12-26 16:23 | [Apply](https://www.linkedin.com/jobs/view/4455430683) |
@@ -466,11 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🏗️ Kiewit | Geotechnical Engineer - Kiewit Infrastructure Engineers | Omaha, NE, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4497318934) |
 | 🏗️ Kiewit | Geotechnical Engineer - Kiewit Infrastructure Engineers | Lenexa, KS, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4497329524) |
 | 🎯 Black & Veatch | Associate Geotechnical Engineer | Overland Park, KS, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4482164942) |
-| 🎯 Haley & Aldrich | Staff Civil Engineer or Geologist 2 | Washington DC-Baltimore Area | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4446101700) |
-| Kinross Gold Corporation | Underground Geotechnical Technician | Round Mountain, NV, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4498229420) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 10 failed searches
+- linkedin: 5 failed searches
 
 </details>
