@@ -1,269 +1,13 @@
 {
- "generated_at": "2026-12-25T22:52:36Z",
- "count": 10,
+ "generated_at": "2026-12-26T02:58:50Z",
+ "count": 21,
  "jobs": [
   {
-   "id": "li-4505256950",
-   "dedupe_key": "de381414d094b784",
-   "title": "Structural Engineer",
-   "company": "TWM, Inc.",
-   "location": "Greater St. Louis",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4505256950",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505256950",
-   "company_url": "https://www.linkedin.com/company/thouvenot-wade-&-moerchen-inc-",
-   "found_by": [
-    "bridge engineer",
-    "civil designer",
-    "civil engineer",
-    "construction engineer",
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504282120",
-   "dedupe_key": "af5540e98b024a28",
-   "title": "Civil Engineer in Training",
-   "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
-   "location": "Sioux Falls, SD, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "entry",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504282120",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504282120",
-   "company_url": "https://www.linkedin.com/company/ae2s",
-   "found_by": [
-    "bridge engineer",
-    "civil designer",
-    "civil engineer",
-    "civil engineering intern",
-    "construction engineer",
-    "engineer in training civil",
-    "field engineer construction",
-    "geotechnical engineer",
-    "land development engineer",
-    "stormwater engineer",
-    "structural engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4505277100",
-   "dedupe_key": "6f4b6e2ac9922a5c",
-   "title": "Structural Engineer - Construction Phase Lead",
-   "company": "TWM, Inc.",
-   "location": "Greater St. Louis",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "structural",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4505277100",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505277100",
-   "company_url": "https://www.linkedin.com/company/thouvenot-wade-&-moerchen-inc-",
-   "found_by": [
-    "bridge engineer",
-    "civil designer",
-    "civil engineer",
-    "construction engineer",
-    "field engineer construction",
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4505253920",
-   "dedupe_key": "084a0bfc07f679d6",
-   "title": "Senior Civil Project Manager",
-   "company": "Phelps Engineering Services",
-   "location": "Reno, NV, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4505253920",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505253920",
-   "company_url": "https://www.linkedin.com/company/phelps-engineering-services",
-   "found_by": [
-    "bridge engineer",
-    "civil designer",
-    "civil engineer",
-    "construction engineer",
-    "field engineer construction",
-    "geotechnical engineer",
-    "land development engineer",
-    "stormwater engineer",
-    "traffic engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4506378179",
-   "dedupe_key": "074c1bc2b74c8eed",
-   "title": "Civil Construction Project Manager - Road/Sitework",
-   "company": "Michael Page",
-   "location": "Philadelphia, PA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4506378179",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506378179",
-   "company_url": "https://uk.linkedin.com/company/michael-page",
-   "found_by": [
-    "civil engineer",
-    "construction engineer",
-    "field engineer construction"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4506365663",
-   "dedupe_key": "ab57c0f9c1f9d8e9",
-   "title": "Traffic Signal Technician",
-   "company": "The City of San Diego",
-   "location": "San Diego, CA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "public_agency",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 9,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4506365663",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506365663",
-   "company_url": "https://www.linkedin.com/company/cityofsandiego",
-   "found_by": [
-    "traffic engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4504424062",
-   "dedupe_key": "812a455f261c8829",
-   "title": "Project Manager - Highway/Roadway - 8+ Years of Experience",
-   "company": "AECOM",
-   "location": "San Francisco, CA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "AECOM",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504424062",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504424062",
-   "company_url": "https://www.linkedin.com/company/aecom",
-   "found_by": [
-    "traffic engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4505266509",
-   "dedupe_key": "0afc5df30a3919e9",
-   "title": "Licensed Professional Engineer/Project Manager - Civil Site Design",
-   "company": "TWM, Inc.",
-   "location": "Swansea, IL, USA",
+   "id": "li-4505200222",
+   "dedupe_key": "9a8076b8607cec85",
+   "title": "Team Lead/ Project Manager - Land Development",
+   "company": "Civil Science",
+   "location": "St George, UT, USA",
    "is_remote": false,
    "job_type": null,
    "level": "senior",
@@ -276,82 +20,668 @@
    "firm_category": null,
    "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4505266509",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505266509",
-   "company_url": "https://www.linkedin.com/company/thouvenot-wade-&-moerchen-inc-",
+   "job_url": "https://www.linkedin.com/jobs/view/4505200222",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505200222",
+   "company_url": "https://www.linkedin.com/company/civil-science-inc.",
    "found_by": [
+    "civil engineer",
+    "geotechnical engineer",
     "land development engineer",
-    "stormwater engineer"
+    "stormwater engineer",
+    "structural engineer",
+    "transportation engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4461128660",
-   "dedupe_key": "e939ceaa9b594137",
-   "title": "Estimator IV",
-   "company": "Fluor Corporation",
-   "location": "Bagdad, AZ, USA",
+   "id": "li-4504992561",
+   "dedupe_key": "6da914d07caa8eec",
+   "title": "Division Management - Transportation Engineer",
+   "company": "Civil Science",
+   "location": "Fargo, ND, USA",
    "is_remote": false,
    "job_type": null,
    "level": "unspecified",
    "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504992561",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504992561",
+   "company_url": "https://www.linkedin.com/company/civil-science-inc.",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4504991607",
+   "dedupe_key": "c8a3a80f5670de79",
+   "title": "Division Management - Transportation Engineer",
+   "company": "Civil Science",
+   "location": "Williston, ND, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504991607",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504991607",
+   "company_url": "https://www.linkedin.com/company/civil-science-inc.",
+   "found_by": [
+    "bridge engineer",
+    "traffic engineer",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497377279",
+   "dedupe_key": "fea483f7fffebfab",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Buffalo, NY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
     "construction"
    ],
    "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Fluor",
-   "firm_category": "contractor",
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497377279",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497377279",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497379213",
+   "dedupe_key": "680744d7485b5db4",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Boise, ID, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497379213",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497379213",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497367676",
+   "dedupe_key": "53ce244c45fb9fa4",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Memphis, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497367676",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497367676",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497362830",
+   "dedupe_key": "6f42627e3f3907c3",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Greenville, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497362830",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497362830",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497369632",
+   "dedupe_key": "548415351f207e77",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Little Rock, AR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497369632",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497369632",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497380206",
+   "dedupe_key": "bd26b1c3dbedbed9",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Coeur d'Alene, ID, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497380206",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497380206",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497360982",
+   "dedupe_key": "5823d9ce0889df9e",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Pooler, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497360982",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497360982",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4417530304",
+   "dedupe_key": "3151d95b81b1ee20",
+   "title": "Project Manager (Water)",
+   "company": "HDR",
+   "location": "Little Rock, AR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4417530304",
+   "apply_url": "https://www.linkedin.com/jobs/view/4417530304",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4445409902",
+   "dedupe_key": "5048f802a1983a4d",
+   "title": "Industrial Wastewater Project Manager",
+   "company": "HDR",
+   "location": "Madison, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4445409902",
+   "apply_url": "https://www.linkedin.com/jobs/view/4445409902",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4489500023",
+   "dedupe_key": "0a84aa76bd7bc0cf",
+   "title": "Water / Wastewater Project Manager",
+   "company": "HDR",
+   "location": "Birmingham, AL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4489500023",
+   "apply_url": "https://www.linkedin.com/jobs/view/4489500023",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497361989",
+   "dedupe_key": "2fe381a42236154d",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Louisville, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497361989",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497361989",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497384010",
+   "dedupe_key": "655ebe77db8c7055",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Raleigh, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497384010",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497384010",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4497376336",
+   "dedupe_key": "1ce22b70ffa27125",
+   "title": "Project Engineering Manager – Power Generation",
+   "company": "HDR",
+   "location": "Madison, WI, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4497376336",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497376336",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4505225053",
+   "dedupe_key": "1cb4a8d9541a88a3",
+   "title": "Structural Section Team Lead",
+   "company": "HDR",
+   "location": "St Louis Park, MN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "HDR",
+   "firm_category": "design",
+   "relevance": 7,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4505225053",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505225053",
+   "company_url": "https://www.linkedin.com/company/hdr",
+   "found_by": [
+    "HDR Inc"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-df84a9d7e7430957",
+   "dedupe_key": "61052a4975ac3952",
+   "title": "EI&C Designer",
+   "company": "Tetra Tech",
+   "location": "Arvada, CO, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": "$50–$55/hr",
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=df84a9d7e7430957",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/ei-c-designer-58716",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: LDIS LLC, a Tetra Tech Company, provides integrated engineering and design solutions for the Energy, Petrochem, Renewables, Water Treatment and Life Sciences markets. Our team meets these changing needs by being a trusted partner to each of our clients. In addition to conventional facility solutions and designs, our projects include Hydrogen Electrolysis, Ammonia Production Facilities, Renewable Natural Gas Processing, Emissions Reduction Studies, Carbon Capture and Sequestration, Wastewater, Pharmaceuticals, and much more. Your Role: Electrical Designers play a crucial role i"
+  },
+  {
+   "id": "in-f1108c8f566650f5",
+   "dedupe_key": "7955db19ab5597e9",
+   "title": "Sr. Civil Engineering Project Manager, PE",
+   "company": "Tetra Tech",
+   "location": "Oklahoma City, OK, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Tetra Tech",
+   "firm_category": "design",
+   "relevance": 10,
+   "salary": null,
+   "date_posted": "2026-12-24",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=f1108c8f566650f5",
+   "apply_url": "https://tetratech.referrals.selectminds.com/jobs/sr-civil-engineering-project-manager-pe-58717",
+   "company_url": "https://www.tetratech.com/",
+   "found_by": [
+    "Tetra Tech"
+   ],
+   "description_snippet": "The Opportunity: Tetra Tech is adding a Senior Civil Engineering Project Manager, PE, to our Central Region team based in Kansas City, MO; Oklahoma City, OK; or Tulsa, OK. This role will lead and manage complex water and wastewater projects across Kansas, Missouri, and Oklahoma while serving as a key client liaison and technical leader within the local office. Position Summary: The Senior Civil Engineering Project Manager will lead the planning, design, and execution of complex water and wastewater infrastructure projects while supporting business development initiatives and mentoring technica"
+  },
+  {
+   "id": "li-4471965024",
+   "dedupe_key": "6f52f917cd115900",
+   "title": "Senior Instrument & Controls Engineer - Aviation & Federal",
+   "company": "Burns & McDonnell",
+   "location": "Richland, WA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-25",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4471965024",
+   "apply_url": "https://www.linkedin.com/jobs/view/4471965024",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
+   "found_by": [
+    "Burns & McDonnell"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4496978347",
+   "dedupe_key": "dc1eb69b2c5a659e",
+   "title": "Construction Project Manager - Power Generation (Kansas City, MO)",
+   "company": "Burns & McDonnell",
+   "location": "Kansas City, MO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Burns & McDonnell",
+   "firm_category": "design",
    "relevance": 6,
    "salary": null,
    "date_posted": "2026-12-24",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
+   "first_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-26T02:58:50Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4461128660",
-   "apply_url": "https://www.linkedin.com/jobs/view/4461128660",
-   "company_url": "https://www.linkedin.com/company/fluor",
+   "job_url": "https://www.linkedin.com/jobs/view/4496978347",
+   "apply_url": "https://www.linkedin.com/jobs/view/4496978347",
+   "company_url": "https://www.linkedin.com/company/burns-mcdonnell",
    "found_by": [
-    "Flatiron"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4498142639",
-   "dedupe_key": "c2d12ecda9a00f18",
-   "title": "Estimator I - Power Delivery",
-   "company": "Mortenson",
-   "location": "Minnesota, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Mortenson",
-   "firm_category": "contractor",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-25T22:52:36Z",
-   "last_seen": "2026-12-25T22:52:36Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4498142639",
-   "apply_url": "https://www.linkedin.com/jobs/view/4498142639",
-   "company_url": "https://www.linkedin.com/company/mortenson",
-   "found_by": [
-    "Mortenson"
+    "Burns & McDonnell"
    ],
    "description_snippet": null
   }

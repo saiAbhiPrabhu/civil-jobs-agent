@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-25T22:52:36Z UTC** · 9427 open roles tracked · 10 new in the last run.
+Updated **2026-12-26T02:58:50Z UTC** · 9448 open roles tracked · 21 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,31 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Johnson, Mirmiran & Thompson | Part-Time Transportation Technician I | Asheville, NC, USA | transportation | 2026-12-23 16:51 | [Apply](https://jobs.silkroad.com/JMT/JMTCareers/jobs/16303/?source=Indeed.com) |
 | Dominion Energy | Engineer to Staff Engineer - Civil Engineer (MINERAL, VA, US, 23117) | Mineral, VA, USA | general civil | 2026-12-23 16:51 | [Apply](https://careers.dominionenergy.com/job/MINERAL-Engineer-to-Staff-Engineer-Civil-Engineer-VA-23117/1460750700/) |
 
-## 🧱 Other levels (7607)
+## 🧱 Other levels (7628)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| Civil Science | Team Lead/ Project Manager - Land Development | St George, UT, USA | land development | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4505200222) |
+| Civil Science | Division Management - Transportation Engineer | Fargo, ND, USA | transportation | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4504992561) |
+| Civil Science | Division Management - Transportation Engineer | Williston, ND, USA | transportation | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4504991607) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Buffalo, NY, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497377279) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Boise, ID, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497379213) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Memphis, TN, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497367676) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Greenville, SC, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497362830) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Little Rock, AR, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497369632) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Coeur d'Alene, ID, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497380206) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Pooler, GA, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497360982) |
+| 🎯 HDR | Project Manager (Water) | Little Rock, AR, USA | water | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4417530304) |
+| 🎯 HDR | Industrial Wastewater Project Manager | Madison, WI, USA | water | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4445409902) |
+| 🎯 HDR | Water / Wastewater Project Manager | Birmingham, AL, USA | water | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4489500023) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Louisville, KY, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497361989) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Raleigh, NC, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497384010) |
+| 🎯 HDR | Project Engineering Manager – Power Generation | Madison, WI, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4497376336) |
+| 🎯 Burns & McDonnell | Senior Instrument & Controls Engineer - Aviation & Federal | Richland, WA, USA | transportation | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4471965024) |
+| 🎯 HDR | Structural Section Team Lead | St Louis Park, MN, USA | structural | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4505225053) |
+| 🎯 Tetra Tech | EI&C Designer | Arvada, CO, USA | water | 2026-12-26 02:58 | [Apply](https://tetratech.referrals.selectminds.com/jobs/ei-c-designer-58716) |
+| 🎯 Tetra Tech | Sr. Civil Engineering Project Manager, PE | Oklahoma City, OK, USA | general civil | 2026-12-26 02:58 | [Apply](https://tetratech.referrals.selectminds.com/jobs/sr-civil-engineering-project-manager-pe-58717) |
+| 🎯 Burns & McDonnell | Construction Project Manager - Power Generation (Kansas City, MO) | Kansas City, MO, USA | construction | 2026-12-26 02:58 | [Apply](https://www.linkedin.com/jobs/view/4496978347) |
 | TWM, Inc. | Structural Engineer | Greater St. Louis | structural | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505256950) |
 | TWM, Inc. | Structural Engineer - Construction Phase Lead | Greater St. Louis | structural, construction | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505277100) |
 | Phelps Engineering Services | Senior Civil Project Manager | Reno, NV, USA | general civil | 2026-12-25 22:52 | [Apply](https://www.linkedin.com/jobs/view/4505253920) |
@@ -447,27 +468,6 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🏗️ Granite Construction | Sr. Estimator I (Solar EPC - Civil) | Metropolitan Fresno | construction | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4497347387) |
 | 🏗️ Granite Construction | Tailman Pipe Crew - Skilled Laborer (Heavy Civil Construction) | Greater Orlando | construction | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4497304470) |
 | 🏗️ Balfour Beatty US | Estimator (Howard S. Wright) | Seattle, WA, USA | construction | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4481175127) |
-| 🏛️ City of Grand Junction | Project Engineer | Grand Junction, CO, USA | construction | 2026-12-25 16:49 | [Apply](https://iascqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/496) |
-| 🏛️ Clark Regional Wastewater District | Associate Civil Engineer (Engineer) | Vancouver, WA, USA | general civil | 2026-12-25 16:49 | [Apply](https://www.governmentjobs.com/careers/crwwd/jobs/5583467/associate-civil-engineer-engineer) |
-| 🏛️ Clark Regional Wastewater District | Civil Engineer (Engineer) | Vancouver, WA, USA | general civil | 2026-12-25 16:49 | [Apply](https://www.governmentjobs.com/careers/crwwd/jobs/5590257/civil-engineer-engineer) |
-| CPKC | Engineer Bridge Inspection | Bensenville, IL, USA | structural | 2026-12-25 16:49 | [Apply](https://career4.successfactors.com/career?company=CPR&career_ns=job_listing&career_job_req_id=106772&lang=en_US&jobPipeline=Indeed) |
-| 🎯 AECOM | Drainage Engineers and Designers | San Francisco, CA, USA | water | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168915038-drainage-engineers-and-designers-) |
-| LJA, Inc. / LJA Services, Inc. / LJA ENG | Civil Design Engineer II - Land Development | Dallas, TX, USA | land development | 2026-12-25 16:49 | [Apply](https://recruiting2.ultipro.com/LJA1000LIAE/JobBoard/d412e071-8074-41d9-90fd-4429decd075e/OpportunityDetail?opportunityId=9f9f987a-aa40-4a14-87e1-f7991187cf05&postingId=1d9cc7aa-0a64-4fb0-a30d-4b5a94dda43f) |
-| 🎯 AECOM | Roadway Engineers and Designers | Los Angeles, CA, USA | transportation | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168914436-roadway-engineers-and-designers) |
-| 🎯 AECOM | Structural Engineers and Designers | Las Vegas, NV, USA | structural | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168914392-structural-engineers-and-designers) |
-| 🎯 AECOM | Wet Utilities Engineers and Designers | Las Vegas, NV, USA | municipal | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168915138-wet-utilities-engineers-and-designers-) |
-| 🎯 AECOM | Traffic Engineers and Designers | Los Angeles, CA, USA | transportation | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168913693-traffic-engineers-and-designers) |
-| 🏛️ City of Denton | Engineer - Water | Denton, TX, USA | water | 2026-12-25 16:49 | [Apply](https://www.governmentjobs.com/careers/dentontx/jobs/5590089/engineer-water) |
-| KIDDE-DEUGRA Brandschutzsysteme GmbH | Principal Mechanical Engineer - Structural Engineer | El Dorado Hills, CA, USA | structural | 2026-12-25 16:49 | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-EL-DORADO-HILLS-105--5180-E-Golden-Foothill-Pkwy--GOLDEN-FOOTHILL-Ste-200/Principal-Mechanical-Engineer---Structural-Engineer_01888183) |
-| KIDDE-DEUGRA Brandschutzsysteme GmbH | Senior Principal Engineer, Structural Engineering (Onsite) | Chula Vista, CA, USA | structural | 2026-12-25 16:49 | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-CHULA-VISTA-B107--850-Lagoon-Dr--BLDG-107-Mail-Zone-1-C/Senior-Principal-Engineer--Structural-Engineering--Onsite-_01880484) |
-| KIDDE-DEUGRA Brandschutzsysteme GmbH | Sr Principal Structural Analyst Engineer, High Temp Materials | Tucson, AZ, USA | structural | 2026-12-25 16:49 | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Sr-Principal-Mechanical-Engineer--High-Temp-Materials_01869951) |
-| KIDDE-DEUGRA Brandschutzsysteme GmbH | Senior Principal Mechanical Engineer - Structural Engineer | El Dorado Hills, CA, USA | structural | 2026-12-25 16:49 | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-EL-DORADO-HILLS-105--5180-E-Golden-Foothill-Pkwy--GOLDEN-FOOTHILL-Ste-200/Senior-Principal-Mechanical-Engineer---Structural-Engineer_01888187) |
-| 🎯 HDR | Senior Structural Project Engineer | Irvine, CA, USA | structural, construction | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4407693417) |
-| 🎯 Black & Veatch | Staff Registered Structural Engineer - LNG | Overland Park, KS, USA | structural | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4489978456) |
-| Civil Science | Division Management - Transportation Engineer | Dickinson, ND, USA | transportation | 2026-12-25 16:49 | [Apply](https://careers.civilscience.com/jobs/765746-division-management-transportation-engineer) |
-| 🎯 AECOM | Traffic Engineers and Designers | Las Vegas, NV, USA | transportation | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168914068-traffic-engineers-and-designers) |
-| 🎯 AECOM | Maintenance of Traffic (MOT) Engineers and Designers | Las Vegas, NV, USA | transportation | 2026-12-25 16:49 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000168914348-maintenance-of-traffic-mot-engineers-and-designers-) |
-| 🎯 EXP | Traffic Engineer | Alpharetta, GA, USA | transportation | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4487845986) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
