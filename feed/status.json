@@ -1,40 +1,40 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-26T02:58:50Z",
- "duration_seconds": 186.4,
+ "ran_at": "2026-12-26T09:55:40Z",
+ "duration_seconds": 173.0,
  "searches": 20,
- "rows_scraped": 326,
- "rows_kept": 63,
- "rows_dropped": 263,
- "new_jobs": 21,
+ "rows_scraped": 272,
+ "rows_kept": 120,
+ "rows_dropped": 152,
+ "new_jobs": 74,
  "pruned": 0,
- "total_jobs": 9448,
+ "total_jobs": 9522,
  "errors_by_site": {
-  "linkedin": 6
+  "linkedin": 14
  },
  "sample_errors": [
   {
-   "search": "land development engineer",
+   "search": "civil engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "engineer in training civil",
+   "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "civil designer",
+   "search": "transportation engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "construction engineer",
+   "search": "traffic engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "Tetra Tech",
+   "search": "stormwater engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
