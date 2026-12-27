@@ -1,52 +1,48 @@
 {
- "generated_at": "2026-12-27T00:45:52Z",
- "count": 2,
+ "generated_at": "2026-12-27T07:12:26Z",
+ "count": 4,
  "jobs": [
   {
-   "id": "li-4504721189",
-   "dedupe_key": "584b7828fc8518e2",
-   "title": "Civil Engineer Consultant",
-   "company": "Aligned Labs",
-   "location": "San Francisco, CA, USA",
+   "id": "in-77468d0b614c3bea",
+   "dedupe_key": "8db7b7c67c23c063",
+   "title": "Senior Pavement Engineer",
+   "company": "High Performance Technologies, Inc. (HPTech)",
+   "location": "McLean, VA, USA",
    "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
+   "job_type": "fulltime",
+   "level": "senior",
    "disciplines": [
-    "general_civil"
+    "transportation"
    ],
    "season": null,
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 6,
+   "relevance": 9,
    "salary": null,
    "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T00:45:52Z",
-   "last_seen": "2026-12-27T00:45:52Z",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4504721189",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504721189",
-   "company_url": "https://www.linkedin.com/company/aligned-labs",
+   "job_url": "https://www.indeed.com/viewjob?jk=77468d0b614c3bea",
+   "apply_url": "https://www.indeed.com/viewjob?jk=77468d0b614c3bea",
+   "company_url": "https://hptech-inc.com/",
    "found_by": [
-    "bridge engineer",
-    "civil designer",
     "civil engineer",
-    "construction engineer",
     "engineer in training civil",
-    "land development engineer",
-    "structural engineer",
-    "water resources engineer"
+    "field engineer construction",
+    "traffic engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "High Performance Technologies, Inc. (HPTech) is an infrastructure-centered firm focusing on practice, research, policy, and technology transfer. HPTech was established in 2003 with the primary purpose of serving the U.S. federal government at its facilities and project sites. Our uniqueness lies in our ability to integrate physical sciences, social sciences, engineering, planning, and policy when developing and delivering infrastructure solutions. HPTech is currently seeking a Senior Pavement Engineer to support the Federal Highway Administration’s (FHWA) Long-Term Pavement Performance (LTPP) "
   },
   {
-   "id": "li-4491184298",
-   "dedupe_key": "bee1b68947667a94",
-   "title": "Civil Construction Estimator - Heavy Highway",
-   "company": "Karvo Companies, Inc",
-   "location": "Stow, OH, USA",
+   "id": "li-4499383901",
+   "dedupe_key": "a84bbc0d90e39ceb",
+   "title": "Highway Technician Superintendent II",
+   "company": "Commonwealth of Kentucky",
+   "location": "Henderson, KY, USA",
    "is_remote": false,
    "job_type": null,
    "level": "unspecified",
@@ -55,26 +51,89 @@
     "construction"
    ],
    "season": null,
-   "employer_type": "other",
+   "employer_type": "public_agency",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 8,
+   "relevance": 9,
    "salary": null,
-   "date_posted": "2026-12-26",
-   "first_seen": "2026-12-27T00:45:52Z",
-   "last_seen": "2026-12-27T00:45:52Z",
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4491184298",
-   "apply_url": "https://www.linkedin.com/jobs/view/4491184298",
-   "company_url": "https://www.linkedin.com/company/karvo-companies-inc",
+   "job_url": "https://www.linkedin.com/jobs/view/4499383901",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499383901",
+   "company_url": "https://www.linkedin.com/company/commonwealth-of-kentucky",
    "found_by": [
-    "civil designer",
     "civil engineer",
     "construction engineer",
-    "engineer in training civil",
-    "field engineer construction"
+    "field engineer construction",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4455952348",
+   "dedupe_key": "f6ae247f2b842431",
+   "title": "Structural Engineer - Industrial",
+   "company": "Olsson",
+   "location": "Tulsa Metropolitan Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Olsson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4455952348",
+   "apply_url": "https://www.linkedin.com/jobs/view/4455952348",
+   "company_url": "https://www.linkedin.com/company/weareolsson",
+   "found_by": [
+    "Olsson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462032738",
+   "dedupe_key": "a0216e2a2c422e13",
+   "title": "Construction Administration Project Manager - Data Center",
+   "company": "Olsson",
+   "location": "USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Olsson",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462032738",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462032738",
+   "company_url": "https://www.linkedin.com/company/weareolsson",
+   "found_by": [
+    "Olsson"
    ],
    "description_snippet": null
   }

@@ -1,50 +1,180 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T00:45:52Z",
+ "generated_at": "2026-12-27T07:12:26Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-27T00:45:52Z",
-  "duration_seconds": 162.5,
+  "ran_at": "2026-12-27T07:12:26Z",
+  "duration_seconds": 142.1,
   "searches": 20,
-  "rows_scraped": 240,
-  "rows_kept": 38,
-  "rows_dropped": 202,
-  "new_jobs": 2,
+  "rows_scraped": 228,
+  "rows_kept": 19,
+  "rows_dropped": 209,
+  "new_jobs": 4,
   "pruned": 0,
-  "total_jobs": 9856,
+  "total_jobs": 9860,
   "errors_by_site": {
-   "linkedin": 8
+   "linkedin": 4
   },
   "sample_errors": [
-   {
-    "search": "civil engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "structural engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "transportation engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
    {
     "search": "stormwater engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "geotechnical engineer",
+    "search": "engineer in training civil",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "American Structurepoint",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "Burgess & Niple",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 9856,
+ "count": 9860,
  "jobs": [
+  {
+   "id": "in-77468d0b614c3bea",
+   "dedupe_key": "8db7b7c67c23c063",
+   "title": "Senior Pavement Engineer",
+   "company": "High Performance Technologies, Inc. (HPTech)",
+   "location": "McLean, VA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=77468d0b614c3bea",
+   "apply_url": "https://www.indeed.com/viewjob?jk=77468d0b614c3bea",
+   "company_url": "https://hptech-inc.com/",
+   "found_by": [
+    "civil engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "traffic engineer"
+   ],
+   "description_snippet": "High Performance Technologies, Inc. (HPTech) is an infrastructure-centered firm focusing on practice, research, policy, and technology transfer. HPTech was established in 2003 with the primary purpose of serving the U.S. federal government at its facilities and project sites. Our uniqueness lies in our ability to integrate physical sciences, social sciences, engineering, planning, and policy when developing and delivering infrastructure solutions. HPTech is currently seeking a Senior Pavement Engineer to support the Federal Highway Administration’s (FHWA) Long-Term Pavement Performance (LTPP) "
+  },
+  {
+   "id": "li-4499383901",
+   "dedupe_key": "a84bbc0d90e39ceb",
+   "title": "Highway Technician Superintendent II",
+   "company": "Commonwealth of Kentucky",
+   "location": "Henderson, KY, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "public_agency",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4499383901",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499383901",
+   "company_url": "https://www.linkedin.com/company/commonwealth-of-kentucky",
+   "found_by": [
+    "civil engineer",
+    "construction engineer",
+    "field engineer construction",
+    "transportation engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4455952348",
+   "dedupe_key": "f6ae247f2b842431",
+   "title": "Structural Engineer - Industrial",
+   "company": "Olsson",
+   "location": "Tulsa Metropolitan Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Olsson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4455952348",
+   "apply_url": "https://www.linkedin.com/jobs/view/4455952348",
+   "company_url": "https://www.linkedin.com/company/weareolsson",
+   "found_by": [
+    "Olsson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4462032738",
+   "dedupe_key": "a0216e2a2c422e13",
+   "title": "Construction Administration Project Manager - Data Center",
+   "company": "Olsson",
+   "location": "USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Olsson",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T07:12:26Z",
+   "last_seen": "2026-12-27T07:12:26Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4462032738",
+   "apply_url": "https://www.linkedin.com/jobs/view/4462032738",
+   "company_url": "https://www.linkedin.com/company/weareolsson",
+   "found_by": [
+    "Olsson"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "li-4504721189",
    "dedupe_key": "584b7828fc8518e2",
@@ -3229,7 +3359,7 @@
    "salary": null,
    "date_posted": "2026-12-26",
    "first_seen": "2026-12-26T15:53:19Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T07:12:26Z",
    "sources": [
     "linkedin"
    ],
@@ -3237,6 +3367,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4409061586",
    "company_url": "https://www.linkedin.com/company/weareolsson",
    "found_by": [
+    "Olsson",
     "traffic engineer",
     "transportation engineer"
    ],
@@ -17535,7 +17666,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-25T16:49:54Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T07:12:26Z",
    "sources": [
     "linkedin"
    ],
@@ -17543,6 +17674,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4473584662",
    "company_url": "https://www.linkedin.com/company/weareolsson",
    "found_by": [
+    "Olsson",
     "geotechnical engineer"
    ],
    "description_snippet": null
@@ -171741,7 +171873,7 @@
    "salary": "$125k–$175k/yr",
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-17T16:02:04Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T07:12:26Z",
    "sources": [
     "indeed",
     "linkedin"

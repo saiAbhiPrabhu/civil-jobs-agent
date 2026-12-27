@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-27T00:45:52Z UTC** · 9856 open roles tracked · 2 new in the last run.
+Updated **2026-12-27T07:12:26Z UTC** · 9860 open roles tracked · 4 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,14 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Stantec | Structural Engineer (EIT) | Lexington, KY, USA | structural | 2026-12-24 01:28 | [Apply](https://rr.jobsyn.org/951777FD95964F74BB554D2AD89752741554) |
 | Seedoo Educational Technology Joint Stock Company | Graduate Engineer - Water & Wastewater at Pennoni | Winter Haven, FL, USA | water | 2026-12-24 01:28 | [Apply](https://academicgates.com/job/graduate-engineer-water-wastewater-at-pennoni/787712?utm_campaign=AcademicGates&utm_source=search&utm_medium=listing_job) |
 
-## 🧱 Other levels (7917)
+## 🧱 Other levels (7921)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| High Performance Technologies, Inc. (HPTech) | Senior Pavement Engineer | McLean, VA, USA | transportation | 2026-12-27 07:12 | [Apply](https://www.indeed.com/viewjob?jk=77468d0b614c3bea) |
+| 🏛️ Commonwealth of Kentucky | Highway Technician Superintendent II | Henderson, KY, USA | transportation, construction | 2026-12-27 07:12 | [Apply](https://www.linkedin.com/jobs/view/4499383901) |
+| 🎯 Olsson | Structural Engineer - Industrial | Tulsa Metropolitan Area | structural | 2026-12-27 07:12 | [Apply](https://www.linkedin.com/jobs/view/4455952348) |
+| 🎯 Olsson | Construction Administration Project Manager - Data Center | USA | construction | 2026-12-27 07:12 | [Apply](https://www.linkedin.com/jobs/view/4462032738) |
 | Aligned Labs | Civil Engineer Consultant | San Francisco, CA, USA | general civil | 2026-12-27 00:45 | [Apply](https://www.linkedin.com/jobs/view/4504721189) |
 | Karvo Companies, Inc | Civil Construction Estimator - Heavy Highway | Stow, OH, USA | transportation, construction | 2026-12-27 00:45 | [Apply](https://www.linkedin.com/jobs/view/4491184298) |
 | 🏗️ Industrial Construction Solutions, Inc. | Construction Project Manager | West Palm Beach, FL, USA | construction | 2026-12-26 20:52 | [Apply](https://www.linkedin.com/jobs/view/4506619152) |
@@ -464,13 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 WSP in the U.S. | Traffic Engineer | Providence, RI, USA | transportation | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4481786404) |
 | 🏗️ Kiewit | Traffic Engineer - Kiewit Infrastructure Engineers | Westlake, TX, USA | transportation | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4471564914) |
 | 🏗️ Kiewit | Senior Traffic Engineer - Kiewit Infrastructure Engineers | Raleigh, NC, USA | transportation | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4473098182) |
-| 🎯 WSP in the U.S. | Senior Water/Wastewater Engineer-ATX | Austin, TX, USA | water | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4427999284) |
-| The Foth Companies | Municipal Engineer | Minneapolis, MN, USA | municipal | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4503869780) |
-| Nevada Gold Mines | NGM - Underground Geotechnical Engineer Expression of Interest | Elko, NV, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4273287924) |
-| 🏗️ Kiewit | Geotechnical Engineer - Kiewit Infrastructure Engineers | Omaha, NE, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4497318934) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 8 failed searches
+- linkedin: 4 failed searches
 
 </details>
