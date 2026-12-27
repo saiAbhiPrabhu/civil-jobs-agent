@@ -1,70 +1,80 @@
 {
- "generated_at": "2026-12-26T20:52:35Z",
+ "generated_at": "2026-12-27T00:45:52Z",
  "count": 2,
  "jobs": [
   {
-   "id": "li-4506619152",
-   "dedupe_key": "622dbd74bcf58fd6",
-   "title": "Construction Project Manager",
-   "company": "Industrial Construction Solutions, Inc.",
-   "location": "West Palm Beach, FL, USA",
+   "id": "li-4504721189",
+   "dedupe_key": "584b7828fc8518e2",
+   "title": "Civil Engineer Consultant",
+   "company": "Aligned Labs",
+   "location": "San Francisco, CA, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "senior",
+   "level": "unspecified",
    "disciplines": [
-    "construction"
+    "general_civil"
    ],
    "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Kiewit",
-   "firm_category": "contractor",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
    "relevance": 6,
    "salary": null,
-   "date_posted": "2026-12-26",
-   "first_seen": "2026-12-26T20:52:35Z",
-   "last_seen": "2026-12-26T20:52:35Z",
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T00:45:52Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4506619152",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506619152",
-   "company_url": "https://www.linkedin.com/company/industrial-construction-solutions",
+   "job_url": "https://www.linkedin.com/jobs/view/4504721189",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504721189",
+   "company_url": "https://www.linkedin.com/company/aligned-labs",
    "found_by": [
     "bridge engineer",
+    "civil designer",
     "civil engineer",
-    "construction engineer"
+    "construction engineer",
+    "engineer in training civil",
+    "land development engineer",
+    "structural engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4497381506",
-   "dedupe_key": "4c99f042e26d0843",
-   "title": "Senior Estimator",
-   "company": "Swinerton",
-   "location": "San Francisco, CA, USA",
+   "id": "li-4491184298",
+   "dedupe_key": "bee1b68947667a94",
+   "title": "Civil Construction Estimator - Heavy Highway",
+   "company": "Karvo Companies, Inc",
+   "location": "Stow, OH, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "senior",
+   "level": "unspecified",
    "disciplines": [
+    "transportation",
     "construction"
    ],
    "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Swinerton",
-   "firm_category": "contractor",
-   "relevance": 6,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-25",
-   "first_seen": "2026-12-26T20:52:35Z",
-   "last_seen": "2026-12-26T20:52:35Z",
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T00:45:52Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4497381506",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497381506",
-   "company_url": "https://www.linkedin.com/company/swinerton",
+   "job_url": "https://www.linkedin.com/jobs/view/4491184298",
+   "apply_url": "https://www.linkedin.com/jobs/view/4491184298",
+   "company_url": "https://www.linkedin.com/company/karvo-companies-inc",
    "found_by": [
-    "Swinerton"
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction"
    ],
    "description_snippet": null
   }

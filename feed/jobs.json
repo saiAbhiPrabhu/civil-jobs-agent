@@ -1,50 +1,126 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T20:52:35Z",
+ "generated_at": "2026-12-27T00:45:52Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-26T20:52:35Z",
-  "duration_seconds": 133.8,
+  "ran_at": "2026-12-27T00:45:52Z",
+  "duration_seconds": 162.5,
   "searches": 20,
-  "rows_scraped": 201,
-  "rows_kept": 4,
-  "rows_dropped": 197,
+  "rows_scraped": 240,
+  "rows_kept": 38,
+  "rows_dropped": 202,
   "new_jobs": 2,
   "pruned": 0,
-  "total_jobs": 9854,
+  "total_jobs": 9856,
   "errors_by_site": {
-   "linkedin": 5
+   "linkedin": 8
   },
   "sample_errors": [
    {
-    "search": "water resources engineer",
+    "search": "civil engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "field engineer construction",
+    "search": "structural engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "Hensel Phelps",
+    "search": "transportation engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "DPR Construction",
+    "search": "stormwater engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "Traylor Bros",
+    "search": "geotechnical engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 9854,
+ "count": 9856,
  "jobs": [
+  {
+   "id": "li-4504721189",
+   "dedupe_key": "584b7828fc8518e2",
+   "title": "Civil Engineer Consultant",
+   "company": "Aligned Labs",
+   "location": "San Francisco, CA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T00:45:52Z",
+   "last_seen": "2026-12-27T00:45:52Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504721189",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504721189",
+   "company_url": "https://www.linkedin.com/company/aligned-labs",
+   "found_by": [
+    "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "land development engineer",
+    "structural engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4491184298",
+   "dedupe_key": "bee1b68947667a94",
+   "title": "Civil Construction Estimator - Heavy Highway",
+   "company": "Karvo Companies, Inc",
+   "location": "Stow, OH, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T00:45:52Z",
+   "last_seen": "2026-12-27T00:45:52Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4491184298",
+   "apply_url": "https://www.linkedin.com/jobs/view/4491184298",
+   "company_url": "https://www.linkedin.com/company/karvo-companies-inc",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "li-4506619152",
    "dedupe_key": "622dbd74bcf58fd6",
@@ -7926,7 +8002,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-26T15:53:19Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -8184,7 +8260,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-26T15:53:19Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -8217,7 +8293,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-26T15:53:19Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -18597,7 +18673,7 @@
    "salary": null,
    "date_posted": "2026-12-25",
    "first_seen": "2026-12-25T16:49:54Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -27651,7 +27727,7 @@
    "salary": "$161k–$184k/yr",
    "date_posted": "2026-12-24",
    "first_seen": "2026-12-24T21:58:50Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -59193,7 +59269,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -59225,7 +59301,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -59257,7 +59333,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -59289,7 +59365,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -59321,7 +59397,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -59353,7 +59429,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-23T16:51:49Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -70588,7 +70664,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-24T01:28:34Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -70597,7 +70673,13 @@
    "company_url": "https://www.linkedin.com/company/keystoneexpertsandengineers",
    "found_by": [
     "bridge engineer",
+    "civil designer",
+    "civil engineer",
+    "construction engineer",
+    "engineer in training civil",
+    "field engineer construction",
     "geotechnical engineer",
+    "land development engineer",
     "stormwater engineer",
     "structural engineer",
     "water resources engineer"
@@ -219557,7 +219639,7 @@
    "salary": null,
    "date_posted": "2026-12-14",
    "first_seen": "2026-12-14T17:24:06Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -302619,7 +302701,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],
@@ -302655,7 +302737,7 @@
    "salary": null,
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-09T14:50:26Z",
-   "last_seen": "2026-12-26T02:58:50Z",
+   "last_seen": "2026-12-27T00:45:52Z",
    "sources": [
     "linkedin"
    ],

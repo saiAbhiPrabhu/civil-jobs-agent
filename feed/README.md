@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-26T20:52:35Z UTC** · 9854 open roles tracked · 2 new in the last run.
+Updated **2026-12-27T00:45:52Z UTC** · 9856 open roles tracked · 2 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,12 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Stantec | Structural Engineer (EIT) | Lexington, KY, USA | structural | 2026-12-24 01:28 | [Apply](https://rr.jobsyn.org/951777FD95964F74BB554D2AD89752741554) |
 | Seedoo Educational Technology Joint Stock Company | Graduate Engineer - Water & Wastewater at Pennoni | Winter Haven, FL, USA | water | 2026-12-24 01:28 | [Apply](https://academicgates.com/job/graduate-engineer-water-wastewater-at-pennoni/787712?utm_campaign=AcademicGates&utm_source=search&utm_medium=listing_job) |
 
-## 🧱 Other levels (7915)
+## 🧱 Other levels (7917)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| Aligned Labs | Civil Engineer Consultant | San Francisco, CA, USA | general civil | 2026-12-27 00:45 | [Apply](https://www.linkedin.com/jobs/view/4504721189) |
+| Karvo Companies, Inc | Civil Construction Estimator - Heavy Highway | Stow, OH, USA | transportation, construction | 2026-12-27 00:45 | [Apply](https://www.linkedin.com/jobs/view/4491184298) |
 | 🏗️ Industrial Construction Solutions, Inc. | Construction Project Manager | West Palm Beach, FL, USA | construction | 2026-12-26 20:52 | [Apply](https://www.linkedin.com/jobs/view/4506619152) |
 | 🏗️ Swinerton | Senior Estimator | San Francisco, CA, USA | construction | 2026-12-26 20:52 | [Apply](https://www.linkedin.com/jobs/view/4497381506) |
 | 🎯 Mott MacDonald | Graduate Structural Engineer - 2027 | Pensacola, FL, USA | structural | 2026-12-26 16:23 | [Apply](https://www.linkedin.com/jobs/view/4473916634) |
@@ -466,11 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | The Foth Companies | Municipal Engineer | Minneapolis, MN, USA | municipal | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4503869780) |
 | Nevada Gold Mines | NGM - Underground Geotechnical Engineer Expression of Interest | Elko, NV, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4273287924) |
 | 🏗️ Kiewit | Geotechnical Engineer - Kiewit Infrastructure Engineers | Omaha, NE, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4497318934) |
-| 🏗️ Kiewit | Geotechnical Engineer - Kiewit Infrastructure Engineers | Lenexa, KS, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4497329524) |
-| 🎯 Black & Veatch | Associate Geotechnical Engineer | Overland Park, KS, USA | geotechnical | 2026-12-26 15:53 | [Apply](https://www.linkedin.com/jobs/view/4482164942) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 5 failed searches
+- linkedin: 8 failed searches
 
 </details>
