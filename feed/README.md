@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-27T19:45:03Z UTC** · 10104 open roles tracked · 36 new in the last run.
+Updated **2026-12-27T23:51:27Z UTC** · 10119 open roles tracked · 15 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,25 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Thomas & Hutton | Civil Engineer – Designer – EIT III | Savannah, GA, USA | general civil | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4506135182) |
 | 🏗️ Kiewit Corporation | Quality Field Engineer - Power | Metairie, LA, USA | construction | 2026-12-24 16:50 | [Apply](https://kiewitcareers.kiewit.com/job/Metairie-Quality-Field-Engineer-Power-LA-70001/1461144700/) |
 
-## 🧱 Other levels (8126)
+## 🧱 Other levels (8141)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| Alabama Grading & Excavation | Civil Estimator | Gadsden, AL, USA | construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4506665432) |
+| 🎯 Pape-Dawson | Aviation Project Engineer | Scottsdale, AZ, USA | transportation, construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4454427710) |
+| 🎯 Pape-Dawson | CAD Tech II - Land Development | Nashville, TN, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4472826228) |
+| 🎯 Pape-Dawson | Senior Project Manager - Land Development | Miramar Beach, FL, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4446434485) |
+| 🎯 Pape-Dawson | Senior Project Manager - Land Development | Freeport, FL, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4446439542) |
+| 🎯 Pape-Dawson | Senior Project Manager - Land Development | Nashville, TN, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4444501679) |
+| 🎯 Pape-Dawson | Senior Project Manager - Land Development | Franklin, TN, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4444515283) |
+| 🎯 Pape-Dawson | Civil Graduate | Duluth, GA, USA | general civil | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4465159175) |
+| 🎯 Pape-Dawson | Traffic Project Engineer | Murfreesboro, TN, USA | transportation, construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4463555309) |
+| 🎯 Volkert, Inc. | Structural Bridge Engineer | Raleigh, NC, USA | structural | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4488962006) |
+| 🎯 Volkert, Inc. | CEI Senior Project Engineer | Gulf Breeze, FL, USA | construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4348373299) |
+| 🎯 Pape-Dawson | Senior Project Manager - Water/Wastewater | Chattanooga, TN, USA | water | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4368767639) |
+| 🎯 Pape-Dawson | Traffic Project Engineer | Nashville, TN, USA | transportation, construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4463559239) |
+| 🎯 Pape-Dawson | Project Manager, Site Development | Murfreesboro, TN, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4446423787) |
+| 🎯 Volkert, Inc. | Structural Bridge Engineer | Maitland, FL, USA | structural | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4480064084) |
 | 🎯 STV | Senior Civil Engineer – Water/Wastewater & Utilities | Jacksonville, FL, USA | water | 2026-12-27 19:45 | [Apply](https://www.linkedin.com/jobs/view/4496154308) |
 | 🎯 STV | Civil-Roadway Engineer | Frisco, TX, USA | transportation | 2026-12-27 19:45 | [Apply](https://www.linkedin.com/jobs/view/4473117989) |
 | Raydar | Lead Civil Engineer | USA | general civil | 2026-12-27 19:45 | [Apply](https://www.linkedin.com/jobs/view/4506653598) |
@@ -453,24 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Garver | Project Engineer | Round Rock, TX, USA | construction | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4464004045) |
 | 🎯 Volkert, Inc. | Civil Gas Engineer | Lexington–Fayette metropolitan area, KY, USA | general civil | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4340291127) |
 | 🏗️ Traylor Bros., Inc. | Tunnel Project Engineer | San Jose, CA, USA | construction | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4427212202) |
-| 🎯 HR Green | Construction Staff Technician II | McHenry, IL, USA | construction | 2026-12-27 16:37 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0a633749-e6f1-46d2-b99c-825dbd2f0a6b&ccId=19000101_000001&jobId=662208&source=IN&lang=en_US) |
-| 🎯 HR Green | Construction Staff Technician III | New Lenox, IL, USA | construction | 2026-12-27 16:37 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0a633749-e6f1-46d2-b99c-825dbd2f0a6b&ccId=19000101_000001&jobId=662210&source=IN&lang=en_US) |
-| 🎯 LaBella Associates | Senior Structural Engineer | Cleveland, OH, USA | structural | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4284039408) |
-| 🎯 JMT | Water Resources Section Head | Greater Orlando | water | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4495104465) |
-| 🎯 WSP in the U.S. | Mid Level Structural Engineer | Denver, CO, USA | structural | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4475032572) |
-| 🎯 WSP in the U.S. | Mid Level Structural Engineer | Billings, MT, USA | structural | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4475045022) |
-| 🎯 Michael Baker International | Bridge Project Engineer | Columbia, SC, USA | structural, construction | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4472825748) |
-| Orion Placement | Structural Engineer (Building Design) | Pittsburgh, PA, USA | structural | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4504748004) |
-| 🎯 Simpson Gumpertz & Heger (SGH) | Structural Engineer, Advanced Analysis | Atlanta, GA, USA | structural | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4466392151) |
-| Alpine, an ITW Company | Engineer - TrusSteel (Civil/Structural) | District of Columbia, USA | structural | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4491010804) |
-| Turner & Townsend | Senior Construction Bridge Engineer | Fresno, CA, USA | structural, construction | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4481604804) |
-| 🎯 Jacobs | Mid-Level Dam, Hydropower, and Hydraulic Structures Engineer | Bellevue, WA, USA | structural, water | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4471145411) |
-| 🎯 Jacobs | Mid-Level Dam, Hydropower, and Hydraulic Structures Engineer | Bend, OR, USA | structural, water | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4471156037) |
-| 🎯 Michael Baker International | Bridge Inspection Lead | Baltimore, MD, USA | structural | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4464822075) |
-| AG&E | Structural Construction Administration Engineer | Texas, USA | structural, construction | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4456906163) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 14 failed searches
+- linkedin: 4 failed searches
 
 </details>

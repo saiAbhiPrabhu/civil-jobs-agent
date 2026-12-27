@@ -1,50 +1,530 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T19:45:03Z",
+ "generated_at": "2026-12-27T23:51:27Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-27T19:45:03Z",
-  "duration_seconds": 168.0,
+  "ran_at": "2026-12-27T23:51:27Z",
+  "duration_seconds": 160.9,
   "searches": 20,
-  "rows_scraped": 234,
-  "rows_kept": 110,
-  "rows_dropped": 124,
-  "new_jobs": 36,
+  "rows_scraped": 278,
+  "rows_kept": 42,
+  "rows_dropped": 236,
+  "new_jobs": 15,
   "pruned": 0,
-  "total_jobs": 10104,
+  "total_jobs": 10119,
   "errors_by_site": {
-   "linkedin": 14
+   "linkedin": 4
   },
   "sample_errors": [
    {
-    "search": "structural engineer",
+    "search": "land development engineer",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "transportation engineer",
+    "search": "Mead & Hunt",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "water resources engineer",
+    "search": "Garver",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    },
    {
-    "search": "stormwater engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "geotechnical engineer",
+    "search": "Freese and Nichols",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 10104,
+ "count": 10119,
  "jobs": [
+  {
+   "id": "li-4506665432",
+   "dedupe_key": "b0e129a1d08a33bf",
+   "title": "Civil Estimator",
+   "company": "Alabama Grading & Excavation",
+   "location": "Gadsden, AL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4506665432",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506665432",
+   "company_url": "https://www.linkedin.com/company/alabama-grading-and-excavation",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "construction engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4454427710",
+   "dedupe_key": "7c4a8daa07209bfb",
+   "title": "Aviation Project Engineer",
+   "company": "Pape-Dawson",
+   "location": "Scottsdale, AZ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4454427710",
+   "apply_url": "https://www.linkedin.com/jobs/view/4454427710",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4472826228",
+   "dedupe_key": "1688c60141a5d75d",
+   "title": "CAD Tech II - Land Development",
+   "company": "Pape-Dawson",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4472826228",
+   "apply_url": "https://www.linkedin.com/jobs/view/4472826228",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4446434485",
+   "dedupe_key": "634e31dcd9e65b80",
+   "title": "Senior Project Manager - Land Development",
+   "company": "Pape-Dawson",
+   "location": "Miramar Beach, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4446434485",
+   "apply_url": "https://www.linkedin.com/jobs/view/4446434485",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4446439542",
+   "dedupe_key": "02a1deaf3e7f1c88",
+   "title": "Senior Project Manager - Land Development",
+   "company": "Pape-Dawson",
+   "location": "Freeport, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4446439542",
+   "apply_url": "https://www.linkedin.com/jobs/view/4446439542",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4444501679",
+   "dedupe_key": "0604260a594786d6",
+   "title": "Senior Project Manager - Land Development",
+   "company": "Pape-Dawson",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4444501679",
+   "apply_url": "https://www.linkedin.com/jobs/view/4444501679",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4444515283",
+   "dedupe_key": "cf1da81bce18ccce",
+   "title": "Senior Project Manager - Land Development",
+   "company": "Pape-Dawson",
+   "location": "Franklin, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4444515283",
+   "apply_url": "https://www.linkedin.com/jobs/view/4444515283",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4465159175",
+   "dedupe_key": "004102be49df20b3",
+   "title": "Civil Graduate",
+   "company": "Pape-Dawson",
+   "location": "Duluth, GA, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 5,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4465159175",
+   "apply_url": "https://www.linkedin.com/jobs/view/4465159175",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4463555309",
+   "dedupe_key": "af7deeb537be477a",
+   "title": "Traffic Project Engineer",
+   "company": "Pape-Dawson",
+   "location": "Murfreesboro, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4463555309",
+   "apply_url": "https://www.linkedin.com/jobs/view/4463555309",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4488962006",
+   "dedupe_key": "9ffe9e84bd0f1ee5",
+   "title": "Structural Bridge Engineer",
+   "company": "Volkert, Inc.",
+   "location": "Raleigh, NC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Volkert",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4488962006",
+   "apply_url": "https://www.linkedin.com/jobs/view/4488962006",
+   "company_url": "https://www.linkedin.com/company/volkert-inc.",
+   "found_by": [
+    "Volkert"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4348373299",
+   "dedupe_key": "2c2e2503991ac367",
+   "title": "CEI Senior Project Engineer",
+   "company": "Volkert, Inc.",
+   "location": "Gulf Breeze, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Volkert",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-27",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4348373299",
+   "apply_url": "https://www.linkedin.com/jobs/view/4348373299",
+   "company_url": "https://www.linkedin.com/company/volkert-inc.",
+   "found_by": [
+    "Volkert"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4368767639",
+   "dedupe_key": "e8811de3218d168f",
+   "title": "Senior Project Manager - Water/Wastewater",
+   "company": "Pape-Dawson",
+   "location": "Chattanooga, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4368767639",
+   "apply_url": "https://www.linkedin.com/jobs/view/4368767639",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4463559239",
+   "dedupe_key": "314fe57e1b2e1ea7",
+   "title": "Traffic Project Engineer",
+   "company": "Pape-Dawson",
+   "location": "Nashville, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "mid",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4463559239",
+   "apply_url": "https://www.linkedin.com/jobs/view/4463559239",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4446423787",
+   "dedupe_key": "09359e74be679595",
+   "title": "Project Manager, Site Development",
+   "company": "Pape-Dawson",
+   "location": "Murfreesboro, TN, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Pape-Dawson",
+   "firm_category": "design",
+   "relevance": 6,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4446423787",
+   "apply_url": "https://www.linkedin.com/jobs/view/4446423787",
+   "company_url": "https://www.linkedin.com/company/papedawson",
+   "found_by": [
+    "Pape-Dawson"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4480064084",
+   "dedupe_key": "443e4e1bf852da0d",
+   "title": "Structural Bridge Engineer",
+   "company": "Volkert, Inc.",
+   "location": "Maitland, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Volkert",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2026-12-26",
+   "first_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-27T23:51:27Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4480064084",
+   "apply_url": "https://www.linkedin.com/jobs/view/4480064084",
+   "company_url": "https://www.linkedin.com/company/volkert-inc.",
+   "found_by": [
+    "Volkert"
+   ],
+   "description_snippet": null
+  },
   {
    "id": "in-db2484e4454a277c",
    "dedupe_key": "a329d157e5cbb5eb",
@@ -1887,7 +2367,7 @@
    "salary": null,
    "date_posted": "2026-12-27",
    "first_seen": "2026-12-27T16:37:05Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -1895,6 +2375,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4446425634",
    "company_url": "https://www.linkedin.com/company/papedawson",
    "found_by": [
+    "Pape-Dawson",
     "land development engineer"
    ],
    "description_snippet": null
@@ -2624,7 +3105,7 @@
    "salary": null,
    "date_posted": "2026-12-27",
    "first_seen": "2026-12-27T16:37:05Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -3369,7 +3850,7 @@
    "salary": null,
    "date_posted": "2026-12-26",
    "first_seen": "2026-12-27T16:37:05Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -3377,6 +3858,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4464130005",
    "company_url": "https://www.linkedin.com/company/papedawson",
    "found_by": [
+    "Pape-Dawson",
     "water resources engineer"
    ],
    "description_snippet": null
@@ -4174,7 +4656,7 @@
    "salary": null,
    "date_posted": "2026-12-26",
    "first_seen": "2026-12-27T16:37:05Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -6135,7 +6617,7 @@
    "salary": null,
    "date_posted": "2026-12-27",
    "first_seen": "2026-12-27T14:33:37Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -6405,7 +6887,7 @@
    "salary": null,
    "date_posted": "2026-12-27",
    "first_seen": "2026-12-27T14:33:37Z",
-   "last_seen": "2026-12-27T14:33:37Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -6413,6 +6895,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4426859108",
    "company_url": "https://www.linkedin.com/company/volkert-inc.",
    "found_by": [
+    "Volkert",
     "traffic engineer",
     "transportation engineer"
    ],
@@ -7104,7 +7587,7 @@
    "salary": null,
    "date_posted": "2026-12-27",
    "first_seen": "2026-12-27T14:33:37Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -7112,6 +7595,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4446435505",
    "company_url": "https://www.linkedin.com/company/papedawson",
    "found_by": [
+    "Pape-Dawson",
     "land development engineer",
     "stormwater engineer"
    ],
@@ -13542,7 +14026,7 @@
    "salary": null,
    "date_posted": "2026-12-26",
    "first_seen": "2026-12-26T15:53:19Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -13550,6 +14034,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4348297615",
    "company_url": "https://www.linkedin.com/company/volkert-inc.",
    "found_by": [
+    "Volkert",
     "construction engineer"
    ],
    "description_snippet": null
@@ -14193,7 +14678,7 @@
    "salary": null,
    "date_posted": "2026-12-26",
    "first_seen": "2026-12-26T15:53:19Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -72523,7 +73008,7 @@
    "salary": null,
    "date_posted": "2026-12-23",
    "first_seen": "2026-12-23T07:14:12Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -78801,7 +79286,7 @@
    "salary": null,
    "date_posted": "2026-12-22",
    "first_seen": "2026-12-22T19:18:56Z",
-   "last_seen": "2026-12-27T00:45:52Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -109086,7 +109571,7 @@
    "salary": null,
    "date_posted": "2026-12-21",
    "first_seen": "2026-12-21T05:37:39Z",
-   "last_seen": "2026-12-21T05:37:39Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -109094,7 +109579,8 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4504562042",
    "company_url": "https://www.linkedin.com/company/aaf-power-&-industrial",
    "found_by": [
-    "construction engineer"
+    "construction engineer",
+    "field engineer construction"
    ],
    "description_snippet": null
   },
@@ -251184,7 +251670,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T05:52:36Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -330568,7 +331054,7 @@
    "salary": null,
    "date_posted": "2026-12-06",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-08T07:19:25Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -333032,7 +333518,7 @@
    "salary": null,
    "date_posted": "2026-12-04",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-08T07:19:25Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
@@ -333096,7 +333582,7 @@
    "salary": null,
    "date_posted": "2026-12-04",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-27T23:51:27Z",
    "sources": [
     "linkedin"
    ],
