@@ -1,16 +1,16 @@
 {
- "mode": "hourly",
- "ran_at": "2026-12-27T14:33:37Z",
- "duration_seconds": 217.9,
- "searches": 20,
- "rows_scraped": 338,
- "rows_kept": 156,
- "rows_dropped": 182,
- "new_jobs": 78,
+ "mode": "deep",
+ "ran_at": "2026-12-27T16:37:05Z",
+ "duration_seconds": 735.0,
+ "searches": 54,
+ "rows_scraped": 1242,
+ "rows_kept": 361,
+ "rows_dropped": 881,
+ "new_jobs": 130,
  "pruned": 0,
- "total_jobs": 9938,
+ "total_jobs": 10068,
  "errors_by_site": {
-  "linkedin": 12
+  "linkedin": 47
  },
  "sample_errors": [
   {
@@ -24,17 +24,17 @@
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
+   "search": "structural engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
    "search": "transportation engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "stormwater engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "geotechnical engineer",
+   "search": "traffic engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
