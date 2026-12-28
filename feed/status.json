@@ -1,35 +1,40 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-27T23:51:27Z",
- "duration_seconds": 160.9,
+ "ran_at": "2026-12-28T06:26:34Z",
+ "duration_seconds": 168.5,
  "searches": 20,
- "rows_scraped": 278,
- "rows_kept": 42,
- "rows_dropped": 236,
- "new_jobs": 15,
+ "rows_scraped": 276,
+ "rows_kept": 24,
+ "rows_dropped": 252,
+ "new_jobs": 7,
  "pruned": 0,
- "total_jobs": 10119,
+ "total_jobs": 10126,
  "errors_by_site": {
-  "linkedin": 4
+  "linkedin": 12
  },
  "sample_errors": [
   {
+   "search": "civil engineering intern",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "structural engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "water resources engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "stormwater engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
    "search": "land development engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "Mead & Hunt",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "Garver",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "Freese and Nichols",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }

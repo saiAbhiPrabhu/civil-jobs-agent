@@ -1,45 +1,282 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T23:51:27Z",
+ "generated_at": "2026-12-28T06:26:34Z",
  "last_run": {
   "mode": "hourly",
-  "ran_at": "2026-12-27T23:51:27Z",
-  "duration_seconds": 160.9,
+  "ran_at": "2026-12-28T06:26:34Z",
+  "duration_seconds": 168.5,
   "searches": 20,
-  "rows_scraped": 278,
-  "rows_kept": 42,
-  "rows_dropped": 236,
-  "new_jobs": 15,
+  "rows_scraped": 276,
+  "rows_kept": 24,
+  "rows_dropped": 252,
+  "new_jobs": 7,
   "pruned": 0,
-  "total_jobs": 10119,
+  "total_jobs": 10126,
   "errors_by_site": {
-   "linkedin": 4
+   "linkedin": 12
   },
   "sample_errors": [
    {
+    "search": "civil engineering intern",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "structural engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "water resources engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
+    "search": "stormwater engineer",
+    "site": "linkedin",
+    "error": "response status code 429 (blocked: use a proxy)"
+   },
+   {
     "search": "land development engineer",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "Mead & Hunt",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "Garver",
-    "site": "linkedin",
-    "error": "response status code 429 (blocked: use a proxy)"
-   },
-   {
-    "search": "Freese and Nichols",
     "site": "linkedin",
     "error": "response status code 429 (blocked: use a proxy)"
    }
   ]
  },
- "count": 10119,
+ "count": 10126,
  "jobs": [
+  {
+   "id": "in-1b21f0992fd41c4d",
+   "dedupe_key": "1fa2783b4c0c1414",
+   "title": "Roadway Design Engineer",
+   "company": "VE Infrastructure Group",
+   "location": "Lansing, MI, USA",
+   "is_remote": false,
+   "job_type": "fulltime, contract",
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$67k–$150k/yr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=1b21f0992fd41c4d",
+   "apply_url": "https://www.indeed.com/viewjob?jk=1b21f0992fd41c4d",
+   "company_url": "https://www.indeed.com/cmp/Ve-Infrastructure-Group",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": "Roadway Design Engineer Company: VE Infrastructure Group Location: Detroit or Lansing, MI (Regular in-office work required) Employment Type: Full-Time Shape Communities with Innovative Solutions VE Infrastructure Group is seeking motivated and detail-oriented Roadway Design Engineers at multiple experience levels to join our growing civil engineering team. As a Roadway Design Engineer, you will play a key role in the design and delivery of transportation infrastructure projects throughout Michigan. You will contribute to meaningful roadway and freeway improvements, collaborate with multidiscip"
+  },
+  {
+   "id": "in-62db20c3c58a2cae",
+   "dedupe_key": "550a01c4a40420db",
+   "title": "Structural Engineer",
+   "company": "Accu-Test Structural Laboratories",
+   "location": "Palm Springs, CA, USA",
+   "is_remote": false,
+   "job_type": "parttime, fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$40/hr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=62db20c3c58a2cae",
+   "apply_url": "https://www.indeed.com/viewjob?jk=62db20c3c58a2cae",
+   "company_url": "https://www.indeed.com/cmp/Accu--test-Structural-Laboratories",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Applicant MUST HAVE at least 5 years of relevant engineering work experience. Candidates with California Professional Engineer (PE) License in Civil/Structural Engineering, MS and/or Ph.D. degree preferred. Local candidates are desirable. Responsibilities include, but are not limited to: - Communications with practicing structural engineers regarding given protocols for structural investigations and materials testing related to existing buildings - Preparation of formal structural and materials testing reports - Manage on-site testing projects from start to finish and report progress to the Pr"
+  },
+  {
+   "id": "li-4504749966",
+   "dedupe_key": "e63503ccb4306d7f",
+   "title": "Civil/Structural Engineer Sr",
+   "company": "Lockheed Martin",
+   "location": "Moorestown, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504749966",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504749966",
+   "company_url": "https://www.linkedin.com/company/lockheed-martin",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4506686235",
+   "dedupe_key": "ff69a1fe704df965",
+   "title": "STRUCTURAL SYSTEMS INSPECTOR",
+   "company": "U.S. Fleet Forces Command",
+   "location": "Kittery, ME, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4506686235",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506686235",
+   "company_url": "https://www.linkedin.com/company/usfleetforcescommand",
+   "found_by": [
+    "civil engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-713adf98bdf7080d",
+   "dedupe_key": "220e866963bb69db",
+   "title": "Structural / Mechanical Engineer",
+   "company": "L'Garde, Inc.",
+   "location": "Tustin, CA, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$140k–$175k/yr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=713adf98bdf7080d",
+   "apply_url": "https://www.indeed.com/viewjob?jk=713adf98bdf7080d",
+   "company_url": "https://www.indeed.com/cmp/L'garde,-Inc.",
+   "found_by": [
+    "structural engineer"
+   ],
+   "description_snippet": "Structural / Mechanical Engineer Tustin, California 92780 | On-site | exempt Annual salary: $140,000 to $175,000. This is an exempt position. L'Garde, Inc. is a full-service aerospace design, development, manufacturing, and qualification test supplier to Tier 1 primes and government agencies. With over 50 years of aerospace expertise, its deployable systems test the limits of what's possible in the harshest of environments of space. If you're a Structural Analyst with a strong background in Mechanical Engineering, rise up to challenges in solving complex problems, and want to help shape the fu"
+  },
+  {
+   "id": "li-4504770471",
+   "dedupe_key": "8f634d4bafb461c6",
+   "title": "Structural Engineering Manager",
+   "company": "Lockheed Martin",
+   "location": "Littleton, CO, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504770471",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504770471",
+   "company_url": "https://www.linkedin.com/company/lockheed-martin",
+   "found_by": [
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "in-a92647f3ae42f08d",
+   "dedupe_key": "a8e5dd5dd116db2d",
+   "title": "Roadway Construction Technician",
+   "company": "Value Engineering LLC",
+   "location": "Lansing, MI, USA",
+   "is_remote": false,
+   "job_type": "fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "transportation",
+    "construction"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$46k–$92k/yr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=a92647f3ae42f08d",
+   "apply_url": "https://www.indeed.com/viewjob?jk=a92647f3ae42f08d",
+   "company_url": "http://val-engineering.com/",
+   "found_by": [
+    "engineer in training civil",
+    "field engineer construction"
+   ],
+   "description_snippet": "Construction Technician I–IV – Roadway Construction Company: VE Infrastructure Group Location: Detroit or Lansing, MI (Field-based work required; reports and administrative tasks may be completed remotely) Employment Type: Full-Time Salary Range: $46,000–$92,000 annually, depending on position level, experience, qualifications, and certifications. Support Quality Roadway Construction VE Infrastructure Group is seeking motivated, reliable, and detail-oriented Construction Technicians at multiple experience levels to join our growing construction engineering and inspection (CEI) team. As a Const"
+  },
   {
    "id": "li-4506665432",
    "dedupe_key": "b0e129a1d08a33bf",
@@ -142468,7 +142705,7 @@
    "salary": null,
    "date_posted": "2026-12-19",
    "first_seen": "2026-12-19T12:02:21Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
@@ -200313,18 +200550,20 @@
    "employer_type": "other",
    "target_firm": null,
    "firm_category": null,
-   "relevance": 9,
+   "relevance": 8,
    "salary": "$85k–$158k/yr",
    "date_posted": "2026-12-16",
    "first_seen": "2026-12-16T17:57:44Z",
-   "last_seen": "2026-12-18T15:56:42Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "job_url": "https://www.indeed.com/viewjob?jk=3fbdc82fca557597",
    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478381735?utm_source=indeed&domain=lockheedmartin.com",
    "company_url": "https://www.lockheedmartin.com",
    "found_by": [
+    "bridge engineer",
     "structural engineer"
    ],
    "description_snippet": "Standard Job Description ---------------------------- Analyzes, researches and develops structural engineering specifications involving metals, non-metallic or composite structural materials for product design, or operation of product to include structures, mechanical, hydraulic, electrical and electronics, power plant, armament, heating and ventilating, equipment and maintenance designs. Analyzes damage tolerance, durability, design allowables and structural modeling. Specific structural engineering specialties may include dynamics and loads, stability and stress fatigue and thermal analysis."
@@ -251670,7 +251909,7 @@
    "salary": null,
    "date_posted": "2026-12-12",
    "first_seen": "2026-12-12T05:52:36Z",
-   "last_seen": "2026-12-27T23:51:27Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
@@ -266240,7 +266479,7 @@
    "salary": null,
    "date_posted": "2026-12-11",
    "first_seen": "2026-12-11T12:02:40Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
@@ -266251,7 +266490,8 @@
     "civil engineer",
     "construction engineer",
     "engineer in training civil",
-    "land development engineer"
+    "land development engineer",
+    "transportation engineer"
    ],
    "description_snippet": null
   },
@@ -288530,7 +288770,7 @@
    "salary": "$87k–$131k/yr",
    "date_posted": "2026-12-09",
    "first_seen": "2026-12-10T00:21:29Z",
-   "last_seen": "2026-12-27T16:37:05Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "indeed",
     "linkedin"
@@ -288539,6 +288779,7 @@
    "apply_url": "https://grnh.se/y7lkx5kw9us",
    "company_url": "http://woolpert.com",
    "found_by": [
+    "Walter P Moore",
     "civil engineer",
     "land development engineer",
     "stormwater engineer",
@@ -332302,7 +332543,7 @@
    "salary": null,
    "date_posted": "2026-12-05",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-08T07:19:25Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
@@ -332310,6 +332551,7 @@
    "apply_url": "https://www.linkedin.com/jobs/view/4483137341",
    "company_url": "https://www.linkedin.com/company/woolpert",
    "found_by": [
+    "Walter P Moore",
     "Woolpert"
    ],
    "description_snippet": null
@@ -332366,7 +332608,7 @@
    "salary": null,
    "date_posted": "2026-12-05",
    "first_seen": "2026-12-08T07:19:25Z",
-   "last_seen": "2026-12-26T15:53:19Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
@@ -332375,7 +332617,8 @@
    "company_url": "https://www.linkedin.com/company/dpr-construction-inc",
    "found_by": [
     "Clark Dietz",
-    "DPR Construction"
+    "DPR Construction",
+    "Schaumburg & Polk"
    ],
    "description_snippet": null
   },

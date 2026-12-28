@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-27T23:51:27Z UTC** · 10119 open roles tracked · 15 new in the last run.
+Updated **2026-12-28T06:26:34Z UTC** · 10126 open roles tracked · 7 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,17 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Thomas & Hutton | Civil Engineer – Designer – EIT III | Savannah, GA, USA | general civil | 2026-12-24 16:50 | [Apply](https://www.linkedin.com/jobs/view/4506135182) |
 | 🏗️ Kiewit Corporation | Quality Field Engineer - Power | Metairie, LA, USA | construction | 2026-12-24 16:50 | [Apply](https://kiewitcareers.kiewit.com/job/Metairie-Quality-Field-Engineer-Power-LA-70001/1461144700/) |
 
-## 🧱 Other levels (8141)
+## 🧱 Other levels (8148)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| VE Infrastructure Group | Roadway Design Engineer | Lansing, MI, USA | transportation | 2026-12-28 06:26 | [Apply](https://www.indeed.com/viewjob?jk=1b21f0992fd41c4d) |
+| Accu-Test Structural Laboratories | Structural Engineer | Palm Springs, CA, USA | structural | 2026-12-28 06:26 | [Apply](https://www.indeed.com/viewjob?jk=62db20c3c58a2cae) |
+| Lockheed Martin | Civil/Structural Engineer Sr | Moorestown, NJ, USA | structural | 2026-12-28 06:26 | [Apply](https://www.linkedin.com/jobs/view/4504749966) |
+| U.S. Fleet Forces Command | STRUCTURAL SYSTEMS INSPECTOR | Kittery, ME, USA | structural, construction | 2026-12-28 06:26 | [Apply](https://www.linkedin.com/jobs/view/4506686235) |
+| L'Garde, Inc. | Structural / Mechanical Engineer | Tustin, CA, USA | structural | 2026-12-28 06:26 | [Apply](https://www.indeed.com/viewjob?jk=713adf98bdf7080d) |
+| Lockheed Martin | Structural Engineering Manager | Littleton, CO, USA | structural | 2026-12-28 06:26 | [Apply](https://www.linkedin.com/jobs/view/4504770471) |
+| Value Engineering LLC | Roadway Construction Technician | Lansing, MI, USA | transportation, construction | 2026-12-28 06:26 | [Apply](https://www.indeed.com/viewjob?jk=a92647f3ae42f08d) |
 | Alabama Grading & Excavation | Civil Estimator | Gadsden, AL, USA | construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4506665432) |
 | 🎯 Pape-Dawson | Aviation Project Engineer | Scottsdale, AZ, USA | transportation, construction | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4454427710) |
 | 🎯 Pape-Dawson | CAD Tech II - Land Development | Nashville, TN, USA | land development | 2026-12-27 23:51 | [Apply](https://www.linkedin.com/jobs/view/4472826228) |
@@ -461,16 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Atwell, LLC | Survey CAD Technician | Cusseta, GA, USA | surveying | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4473513884) |
 | 🎯 JMT | Roadway/Transportation Project Manager | Sylva, NC, USA | transportation | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4495430700) |
 | 🎯 JMT | Roadway/Transportation Project Manager | Raleigh-Durham-Chapel Hill Area | transportation | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4495440285) |
-| 🎯 Benesch | Structural Project Manager | Omaha, NE, USA | structural | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4489976551) |
-| 🎯 Garver | Sr. Project Manager - Water | Fayetteville, AR, USA | water | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4427613340) |
-| 🎯 Garver | Water/Wastewater Project Manager | Austin, TX, USA | water | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4054249379) |
-| 🎯 Garver | Transportation Planner | Austin, TX, USA | transportation | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4497881778) |
-| 🎯 Garver | Project Engineer | Round Rock, TX, USA | construction | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4464004045) |
-| 🎯 Volkert, Inc. | Civil Gas Engineer | Lexington–Fayette metropolitan area, KY, USA | general civil | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4340291127) |
-| 🏗️ Traylor Bros., Inc. | Tunnel Project Engineer | San Jose, CA, USA | construction | 2026-12-27 16:37 | [Apply](https://www.linkedin.com/jobs/view/4427212202) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 4 failed searches
+- linkedin: 12 failed searches
 
 </details>

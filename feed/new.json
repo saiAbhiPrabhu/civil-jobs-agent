@@ -1,17 +1,119 @@
 {
- "generated_at": "2026-12-27T23:51:27Z",
- "count": 15,
+ "generated_at": "2026-12-28T06:26:34Z",
+ "count": 7,
  "jobs": [
   {
-   "id": "li-4506665432",
-   "dedupe_key": "b0e129a1d08a33bf",
-   "title": "Civil Estimator",
-   "company": "Alabama Grading & Excavation",
-   "location": "Gadsden, AL, USA",
+   "id": "in-1b21f0992fd41c4d",
+   "dedupe_key": "1fa2783b4c0c1414",
+   "title": "Roadway Design Engineer",
+   "company": "VE Infrastructure Group",
+   "location": "Lansing, MI, USA",
+   "is_remote": false,
+   "job_type": "fulltime, contract",
+   "level": "unspecified",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$67k–$150k/yr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=1b21f0992fd41c4d",
+   "apply_url": "https://www.indeed.com/viewjob?jk=1b21f0992fd41c4d",
+   "company_url": "https://www.indeed.com/cmp/Ve-Infrastructure-Group",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "traffic engineer"
+   ],
+   "description_snippet": "Roadway Design Engineer Company: VE Infrastructure Group Location: Detroit or Lansing, MI (Regular in-office work required) Employment Type: Full-Time Shape Communities with Innovative Solutions VE Infrastructure Group is seeking motivated and detail-oriented Roadway Design Engineers at multiple experience levels to join our growing civil engineering team. As a Roadway Design Engineer, you will play a key role in the design and delivery of transportation infrastructure projects throughout Michigan. You will contribute to meaningful roadway and freeway improvements, collaborate with multidiscip"
+  },
+  {
+   "id": "in-62db20c3c58a2cae",
+   "dedupe_key": "550a01c4a40420db",
+   "title": "Structural Engineer",
+   "company": "Accu-Test Structural Laboratories",
+   "location": "Palm Springs, CA, USA",
+   "is_remote": false,
+   "job_type": "parttime, fulltime",
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$40/hr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "indeed"
+   ],
+   "job_url": "https://www.indeed.com/viewjob?jk=62db20c3c58a2cae",
+   "apply_url": "https://www.indeed.com/viewjob?jk=62db20c3c58a2cae",
+   "company_url": "https://www.indeed.com/cmp/Accu--test-Structural-Laboratories",
+   "found_by": [
+    "civil engineer",
+    "structural engineer"
+   ],
+   "description_snippet": "Applicant MUST HAVE at least 5 years of relevant engineering work experience. Candidates with California Professional Engineer (PE) License in Civil/Structural Engineering, MS and/or Ph.D. degree preferred. Local candidates are desirable. Responsibilities include, but are not limited to: - Communications with practicing structural engineers regarding given protocols for structural investigations and materials testing related to existing buildings - Preparation of formal structural and materials testing reports - Manage on-site testing projects from start to finish and report progress to the Pr"
+  },
+  {
+   "id": "li-4504749966",
+   "dedupe_key": "e63503ccb4306d7f",
+   "title": "Civil/Structural Engineer Sr",
+   "company": "Lockheed Martin",
+   "location": "Moorestown, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4504749966",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504749966",
+   "company_url": "https://www.linkedin.com/company/lockheed-martin",
+   "found_by": [
+    "bridge engineer",
+    "civil engineer",
+    "geotechnical engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4506686235",
+   "dedupe_key": "ff69a1fe704df965",
+   "title": "STRUCTURAL SYSTEMS INSPECTOR",
+   "company": "U.S. Fleet Forces Command",
+   "location": "Kittery, ME, USA",
    "is_remote": false,
    "job_type": null,
    "level": "unspecified",
    "disciplines": [
+    "structural",
     "construction"
    ],
    "season": null,
@@ -20,472 +122,117 @@
    "firm_category": null,
    "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4506665432",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506665432",
-   "company_url": "https://www.linkedin.com/company/alabama-grading-and-excavation",
+   "job_url": "https://www.linkedin.com/jobs/view/4506686235",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506686235",
+   "company_url": "https://www.linkedin.com/company/usfleetforcescommand",
    "found_by": [
-    "civil designer",
-    "civil engineer",
-    "construction engineer"
+    "civil engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4454427710",
-   "dedupe_key": "7c4a8daa07209bfb",
-   "title": "Aviation Project Engineer",
-   "company": "Pape-Dawson",
-   "location": "Scottsdale, AZ, USA",
+   "id": "in-713adf98bdf7080d",
+   "dedupe_key": "220e866963bb69db",
+   "title": "Structural / Mechanical Engineer",
+   "company": "L'Garde, Inc.",
+   "location": "Tustin, CA, USA",
    "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "transportation",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4454427710",
-   "apply_url": "https://www.linkedin.com/jobs/view/4454427710",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4472826228",
-   "dedupe_key": "1688c60141a5d75d",
-   "title": "CAD Tech II - Land Development",
-   "company": "Pape-Dawson",
-   "location": "Nashville, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "land_development"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4472826228",
-   "apply_url": "https://www.linkedin.com/jobs/view/4472826228",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4446434485",
-   "dedupe_key": "634e31dcd9e65b80",
-   "title": "Senior Project Manager - Land Development",
-   "company": "Pape-Dawson",
-   "location": "Miramar Beach, FL, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "land_development"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4446434485",
-   "apply_url": "https://www.linkedin.com/jobs/view/4446434485",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4446439542",
-   "dedupe_key": "02a1deaf3e7f1c88",
-   "title": "Senior Project Manager - Land Development",
-   "company": "Pape-Dawson",
-   "location": "Freeport, FL, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "land_development"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4446439542",
-   "apply_url": "https://www.linkedin.com/jobs/view/4446439542",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4444501679",
-   "dedupe_key": "0604260a594786d6",
-   "title": "Senior Project Manager - Land Development",
-   "company": "Pape-Dawson",
-   "location": "Nashville, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "land_development"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4444501679",
-   "apply_url": "https://www.linkedin.com/jobs/view/4444501679",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4444515283",
-   "dedupe_key": "cf1da81bce18ccce",
-   "title": "Senior Project Manager - Land Development",
-   "company": "Pape-Dawson",
-   "location": "Franklin, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "land_development"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4444515283",
-   "apply_url": "https://www.linkedin.com/jobs/view/4444515283",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4465159175",
-   "dedupe_key": "004102be49df20b3",
-   "title": "Civil Graduate",
-   "company": "Pape-Dawson",
-   "location": "Duluth, GA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "unspecified",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 5,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4465159175",
-   "apply_url": "https://www.linkedin.com/jobs/view/4465159175",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4463555309",
-   "dedupe_key": "af7deeb537be477a",
-   "title": "Traffic Project Engineer",
-   "company": "Pape-Dawson",
-   "location": "Murfreesboro, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "transportation",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4463555309",
-   "apply_url": "https://www.linkedin.com/jobs/view/4463555309",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4368767639",
-   "dedupe_key": "e8811de3218d168f",
-   "title": "Senior Project Manager - Water/Wastewater",
-   "company": "Pape-Dawson",
-   "location": "Chattanooga, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4368767639",
-   "apply_url": "https://www.linkedin.com/jobs/view/4368767639",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4463559239",
-   "dedupe_key": "314fe57e1b2e1ea7",
-   "title": "Traffic Project Engineer",
-   "company": "Pape-Dawson",
-   "location": "Nashville, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "mid",
-   "disciplines": [
-    "transportation",
-    "construction"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4463559239",
-   "apply_url": "https://www.linkedin.com/jobs/view/4463559239",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4446423787",
-   "dedupe_key": "09359e74be679595",
-   "title": "Project Manager, Site Development",
-   "company": "Pape-Dawson",
-   "location": "Murfreesboro, TN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "land_development"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Pape-Dawson",
-   "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4446423787",
-   "apply_url": "https://www.linkedin.com/jobs/view/4446423787",
-   "company_url": "https://www.linkedin.com/company/papedawson",
-   "found_by": [
-    "Pape-Dawson"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4488962006",
-   "dedupe_key": "9ffe9e84bd0f1ee5",
-   "title": "Structural Bridge Engineer",
-   "company": "Volkert, Inc.",
-   "location": "Raleigh, NC, USA",
-   "is_remote": false,
-   "job_type": null,
+   "job_type": "fulltime",
    "level": "unspecified",
    "disciplines": [
     "structural"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Volkert",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$140k–$175k/yr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4488962006",
-   "apply_url": "https://www.linkedin.com/jobs/view/4488962006",
-   "company_url": "https://www.linkedin.com/company/volkert-inc.",
+   "job_url": "https://www.indeed.com/viewjob?jk=713adf98bdf7080d",
+   "apply_url": "https://www.indeed.com/viewjob?jk=713adf98bdf7080d",
+   "company_url": "https://www.indeed.com/cmp/L'garde,-Inc.",
    "found_by": [
-    "Volkert"
+    "structural engineer"
    ],
-   "description_snippet": null
+   "description_snippet": "Structural / Mechanical Engineer Tustin, California 92780 | On-site | exempt Annual salary: $140,000 to $175,000. This is an exempt position. L'Garde, Inc. is a full-service aerospace design, development, manufacturing, and qualification test supplier to Tier 1 primes and government agencies. With over 50 years of aerospace expertise, its deployable systems test the limits of what's possible in the harshest of environments of space. If you're a Structural Analyst with a strong background in Mechanical Engineering, rise up to challenges in solving complex problems, and want to help shape the fu"
   },
   {
-   "id": "li-4348373299",
-   "dedupe_key": "2c2e2503991ac367",
-   "title": "CEI Senior Project Engineer",
-   "company": "Volkert, Inc.",
-   "location": "Gulf Breeze, FL, USA",
+   "id": "li-4504770471",
+   "dedupe_key": "8f634d4bafb461c6",
+   "title": "Structural Engineering Manager",
+   "company": "Lockheed Martin",
+   "location": "Littleton, CO, USA",
    "is_remote": false,
    "job_type": null,
    "level": "senior",
    "disciplines": [
-    "construction"
+    "structural"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Volkert",
-   "firm_category": "design",
-   "relevance": 6,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
    "salary": null,
-   "date_posted": "2026-12-27",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4348373299",
-   "apply_url": "https://www.linkedin.com/jobs/view/4348373299",
-   "company_url": "https://www.linkedin.com/company/volkert-inc.",
+   "job_url": "https://www.linkedin.com/jobs/view/4504770471",
+   "apply_url": "https://www.linkedin.com/jobs/view/4504770471",
+   "company_url": "https://www.linkedin.com/company/lockheed-martin",
    "found_by": [
-    "Volkert"
+    "geotechnical engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4480064084",
-   "dedupe_key": "443e4e1bf852da0d",
-   "title": "Structural Bridge Engineer",
-   "company": "Volkert, Inc.",
-   "location": "Maitland, FL, USA",
+   "id": "in-a92647f3ae42f08d",
+   "dedupe_key": "a8e5dd5dd116db2d",
+   "title": "Roadway Construction Technician",
+   "company": "Value Engineering LLC",
+   "location": "Lansing, MI, USA",
    "is_remote": false,
-   "job_type": null,
+   "job_type": "fulltime",
    "level": "unspecified",
    "disciplines": [
-    "structural"
+    "transportation",
+    "construction"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Volkert",
-   "firm_category": "design",
-   "relevance": 11,
-   "salary": null,
-   "date_posted": "2026-12-26",
-   "first_seen": "2026-12-27T23:51:27Z",
-   "last_seen": "2026-12-27T23:51:27Z",
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 9,
+   "salary": "$46k–$92k/yr",
+   "date_posted": "2026-12-28",
+   "first_seen": "2026-12-28T06:26:34Z",
+   "last_seen": "2026-12-28T06:26:34Z",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4480064084",
-   "apply_url": "https://www.linkedin.com/jobs/view/4480064084",
-   "company_url": "https://www.linkedin.com/company/volkert-inc.",
+   "job_url": "https://www.indeed.com/viewjob?jk=a92647f3ae42f08d",
+   "apply_url": "https://www.indeed.com/viewjob?jk=a92647f3ae42f08d",
+   "company_url": "http://val-engineering.com/",
    "found_by": [
-    "Volkert"
+    "engineer in training civil",
+    "field engineer construction"
    ],
-   "description_snippet": null
+   "description_snippet": "Construction Technician I–IV – Roadway Construction Company: VE Infrastructure Group Location: Detroit or Lansing, MI (Field-based work required; reports and administrative tasks may be completed remotely) Employment Type: Full-Time Salary Range: $46,000–$92,000 annually, depending on position level, experience, qualifications, and certifications. Support Quality Roadway Construction VE Infrastructure Group is seeking motivated, reliable, and detail-oriented Construction Technicians at multiple experience levels to join our growing construction engineering and inspection (CEI) team. As a Const"
   }
  ]
 }
