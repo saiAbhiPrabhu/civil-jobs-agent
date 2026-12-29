@@ -1,40 +1,20 @@
 {
- "mode": "deep",
- "ran_at": "2026-12-28T20:18:24Z",
- "duration_seconds": 885.6,
- "searches": 54,
- "rows_scraped": 1801,
- "rows_kept": 594,
- "rows_dropped": 1207,
- "new_jobs": 216,
+ "mode": "hourly",
+ "ran_at": "2026-12-29T01:52:47Z",
+ "duration_seconds": 181.4,
+ "searches": 20,
+ "rows_scraped": 641,
+ "rows_kept": 200,
+ "rows_dropped": 441,
+ "new_jobs": 65,
  "pruned": 0,
- "total_jobs": 10421,
+ "total_jobs": 10486,
  "errors_by_site": {
-  "linkedin": 40
+  "linkedin": 1
  },
  "sample_errors": [
   {
-   "search": "civil engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "civil engineering intern",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "structural engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "transportation engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "traffic engineer",
+   "search": "LaBella Associates",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
