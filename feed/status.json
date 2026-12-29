@@ -1,35 +1,40 @@
 {
- "mode": "hourly",
- "ran_at": "2026-12-29T09:31:40Z",
- "duration_seconds": 173.4,
- "searches": 20,
- "rows_scraped": 543,
- "rows_kept": 248,
- "rows_dropped": 295,
- "new_jobs": 76,
- "pruned": 402,
- "total_jobs": 10160,
+ "mode": "deep",
+ "ran_at": "2026-12-29T17:31:50Z",
+ "duration_seconds": 687.8,
+ "searches": 54,
+ "rows_scraped": 2200,
+ "rows_kept": 840,
+ "rows_dropped": 1360,
+ "new_jobs": 292,
+ "pruned": 127,
+ "total_jobs": 10325,
  "errors_by_site": {
-  "linkedin": 4
+  "linkedin": 42
  },
  "sample_errors": [
   {
-   "search": "engineer in training civil",
+   "search": "civil engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "civil designer",
+   "search": "civil engineering intern",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "Mortenson",
+   "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
   {
-   "search": "McCarthy Building Companies",
+   "search": "traffic engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "water resources engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
