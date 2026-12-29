@@ -1,20 +1,35 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-29T01:52:47Z",
- "duration_seconds": 181.4,
+ "ran_at": "2026-12-29T09:31:40Z",
+ "duration_seconds": 173.4,
  "searches": 20,
- "rows_scraped": 641,
- "rows_kept": 200,
- "rows_dropped": 441,
- "new_jobs": 65,
- "pruned": 0,
- "total_jobs": 10486,
+ "rows_scraped": 543,
+ "rows_kept": 248,
+ "rows_dropped": 295,
+ "new_jobs": 76,
+ "pruned": 402,
+ "total_jobs": 10160,
  "errors_by_site": {
-  "linkedin": 1
+  "linkedin": 4
  },
  "sample_errors": [
   {
-   "search": "LaBella Associates",
+   "search": "engineer in training civil",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "civil designer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "Mortenson",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "McCarthy Building Companies",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
