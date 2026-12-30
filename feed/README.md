@@ -1,13 +1,16 @@
 # Civil Engineering Jobs Feed
 
-Updated **2026-12-30T17:16:49Z UTC** · 10482 open roles tracked · 132 new in the last run.
+Updated **2026-12-30T21:22:03Z UTC** · 10535 open roles tracked · 53 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
-## 🎓 Internships & co-ops (679)
+## 🎓 Internships & co-ops (682)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| 🎯 KPFF Consulting Engineers | Structural Engineering Intern / Summer 2027 (Summer 2027) | New York, NY, USA | structural | 2026-12-30 21:22 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017670505-structural-engineering-intern-summer-2027) |
+| 🎯 KPFF Consulting Engineers | Civil Engineering Internship | Long Beach, CA, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507510590) |
+| 🏗️ MasTec Industrial, a MasTec Company | Field Engineering Internship - Summer 2027 (Summer 2027) | USA | construction | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507529123) |
 | 🎯 Schnabel Engineering | Civil RDI Intern - Research, Development, and Innovation | Chadds Ford, PA, USA | general civil | 2026-12-30 17:16 | [Apply](https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=ff6586c3-f45f-4606-8aa5-44c791e53b2c&postingId=726276b2-273b-4096-9c9d-335fe8832086) |
 | DC Water | 803000-098:Summer Intern, Wastewater Engineering | Washington, DC, USA | water | 2026-12-30 17:16 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/2377) |
 | Cowan Group Engineering | Structural Engineer Intern | Oklahoma City, OK, USA | structural | 2026-12-30 17:16 | [Apply](https://cowangroupengineering.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=42&site_id=148) |
@@ -155,14 +158,12 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Burns & McDonnell | Civil/Structural Engineering Intern - Transmission & Distribution, Transmission (Orlando) | Orlando, FL, USA | structural | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4464936720) |
 | Salas O'Brien | Structural Engineering Intern (Summer 2027) (Summer 2027) | Bloomfield, CT, USA | structural | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4464118285) |
 | 🎯 Burns & McDonnell | Civil Engineering Intern - Transmission & Distribution, Distribution Modernization (Denver) | Denver, CO, USA | general civil | 2026-12-25 17:44 | [Apply](https://www.linkedin.com/jobs/view/4464937556) |
-| 🏛️ New York City Department of Transportation | Bureau of Bridges - Civil Engineer Intern | New York, NY, USA | structural | 2026-12-25 16:49 | [Apply](https://cityjobs.nyc.gov/job/bureau-of-bridges-civil-engineer-intern-in-nyc-all-boros-jid-50697) |
-| 🎯 WSP in the U.S. | Civil Engineering (Transmission) Intern - Summer 2027 (Summer 2027) | Lakewood, CO, USA | general civil | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4465068710) |
-| 🎯 WSP in the U.S. | Civil Engineering Intern- Summer 2027 (Summer 2027) | Raleigh, NC, USA | general civil | 2026-12-25 16:49 | [Apply](https://www.linkedin.com/jobs/view/4473955896) |
 
-## 🌱 Entry-level / EIT (1341)
+## 🌱 Entry-level / EIT (1342)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| 🏛️ State of South Dakota | Engineer I - III (Assistant Pavement Management Engineer) | Pierre, SD, USA | transportation | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4500348313) |
 | 🏗️ Kiewit Corporation | Field Engineer 1 - Southern California 1 | Costa Mesa, CA, USA | construction | 2026-12-30 17:16 | [Apply](https://kiewitcareers.kiewit.com/job/Costa-Mesa-Field-Engineer-1-Southern-California-1-CA-92626/1461727800/) |
 | RRC Power and Energy | Geotechnical Engineer-in-Training | Round Rock, TX, USA | geotechnical | 2026-12-30 17:16 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/D76DF37AF37DCF7897E0A90C5FCDB2C7/jobs/398405?source=Indeed) |
 | 🎯 Olsson | Entry-Level Transportation Engineer - Traffic & ITS | Plano, TX, USA | transportation | 2026-12-30 17:16 | [Apply](https://grnh.se/0xnlinqq8us) |
@@ -312,12 +313,60 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | Farnsworth Group, Inc. | Civil Engineering Associate – Transportation – Entry-Level | Effingham, IL, USA | transportation | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4481927244) |
 | 🎯 Pape-Dawson | Engineer-In-Training III, Land Development | Murfreesboro, TN, USA | land development | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4446444463) |
 | 🎯 WSP in the U.S. | Early Career Civil Engineer | Lakewood, CO, USA | general civil | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4474527484) |
-| S&ME | Entry-Level Geotechnical Engineer | Charlotte Metro | geotechnical | 2026-12-27 14:33 | [Apply](https://www.linkedin.com/jobs/view/4456789953) |
 
-## 🧱 Other levels (8462)
+## 🧱 Other levels (8511)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| 🎯 AECOM | Structural Engineer | Waukegan, IL, USA | structural | 2026-12-30 21:22 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000169440639-structural-engineer) |
+| South32 | Superintendent Geotechnical | Patagonia, AZ, USA | geotechnical, construction | 2026-12-30 21:22 | [Apply](https://careers.south32.net/job/Patagonia-Superintendent-Geotechnical-AZ-85624/1372182566/) |
+| 🎯 GFT | Designer, Drainage | Fort Worth, TX, USA | water | 2026-12-30 21:22 | [Apply](https://careers.gftinc.com/us/en/job/GAFLUSJR202640EXTERNALENUS/Designer-Drainage?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds) |
+| 🎯 GFT | Project Geotechnical Engineer | Roseville, CA, USA | geotechnical | 2026-12-30 21:22 | [Apply](https://careers.gftinc.com/us/en/job/GAFLUSJR202631EXTERNALENUS/Project-Geotechnical-Engineer?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds) |
+| 🎯 RK&K | Construction Project Engineer | Roanoke, VA, USA | construction | 2026-12-30 21:22 | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245837906&c=2197531&d=ExternalRKK&rb=INDEED&idUnique=5001245837906) |
+| 🎯 GFT | Bridge Engineer/Bridge Inspection Team Leader | Meriden, CT, USA | structural | 2026-12-30 21:22 | [Apply](https://careers.gftinc.com/us/en/job/GAFLUSJR202627EXTERNALENUS/Bridge-Engineer-Bridge-Inspection-Team-Leader?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds) |
+| 🎯 GFT | Principal Civil / Structural Engineer | Roseville, CA, USA | structural | 2026-12-30 21:22 | [Apply](https://careers.gftinc.com/us/en/job/GAFLUSJR202633EXTERNALENUS/Principal-Civil-Structural-Engineer?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds) |
+| 🎯 Michael Baker International | Roadway Department Manager | Richmond, VA, USA | transportation | 2026-12-30 21:22 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/310358) |
+| 🎯 Atwell | Land Solutions Project Manager, Remote (Linear) | Detroit, MI, USA | land development | 2026-12-30 21:22 | [Apply](https://grnh.se/t38w847a7us) |
+| 🎯 GFT | Dam Safety Senior Project Manager | Roseville, CA, USA | structural | 2026-12-30 21:22 | [Apply](https://careers.gftinc.com/us/en/job/GAFLUSJR202630EXTERNALENUS/Dam-Safety-Senior-Project-Manager?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds) |
+| 🎯 KPFF Consulting Engineers | Civil Engineer (3-5 yrs experience) | Long Beach, CA, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507519281) |
+| 🎯 Carollo Engineers | Senior Civil/Environmental Engineer | Sacramento, CA, USA | environmental | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4506581013) |
+| Rolland Consulting Engineers | Senior Civil Design Engineer | Grand Junction, CO, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4499769271) |
+| D&B Engineers and Architects | Water Supply Civil Engineer | Nassau County, NY, USA | water | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4483902697) |
+| Dynamic Engineering Consultants, PC | Senior Civil Design Engineer | Allen, TX, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507511766) |
+| Dynamic Engineering Consultants, PC | Civil Project Engineer | Chester, NJ, USA | construction | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507519482) |
+| 🎯 KPFF Consulting Engineers | Senior Structural Engineer - Waterfront/Marine 8+ yrs exp (Special Projects) | Long Beach, CA, USA | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507509884) |
+| Stoneway Talent Solutions | Civil Structural Engineer | Baton Rouge, LA, USA | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4505704167) |
+| Dynamic Engineering Consultants, PC | Civil Design Engineer | Newark, NJ, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507526155) |
+| Dynamic Engineering Consultants, PC | Civil Design Engineer | Belmar, NJ, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507521262) |
+| Dynamic Engineering Consultants, PC | Civil Design Engineer | Toms River, NJ, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507514488) |
+| 🎯 AECOM | Structural Engineer | Chicago, IL, USA | structural | 2026-12-30 21:22 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000169440638-structural-engineer) |
+| 🏛️ State of Washington | Transportation Engineer 3 | Spokane, WA, USA | transportation | 2026-12-30 21:22 | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5593453/transportation-engineer-3) |
+| Element Engineering Group, LLC | Senior Roadway Engineer - Tampa | Tampa, FL, USA | transportation | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4498813020) |
+| Surge Professional | Traffic/Transportation Engineer | Gahanna, OH, USA | transportation | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4486081496) |
+| 🎯 VHB | Structural Engineer - Bridge, Transportation | Tampa, FL, USA | structural, transportation | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4506578241) |
+| Dynamic Engineering Consultants, PC | Senior Civil Design Engineer | Newtown, PA, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507505919) |
+| CyberCoders | Electrical Engineer / PE Licensed / Traffic & Roadway Design | Boston, MA, USA | transportation | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4505705206) |
+| CyberCoders | Electrical Engineer / PE Licensed / Traffic & Roadway Design | Worcester, MA, USA | transportation | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4505707099) |
+| CRANSTON | Civil Technical Manager | Charleston, SC, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507521205) |
+| SSA Marine | Engineering Manager-Civil | San Pedro, CA, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4504495926) |
+| 🎯 HALEY & ALDRICH | Senior Environmental Engineer/Nuclear Regulatory Specialist 3 | USA | environmental | 2026-12-30 21:22 | [Apply](https://haleyaldrich.csod.com/ux/ats/careersite/1/home/requisition/2212?c=haleyaldrich) |
+| 🎯 VHB | Land Development Project Manager | Orlando, FL, USA | land development | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4506572369) |
+| 🎯 Arcadis | Project Stormwater Engineer | Los Angeles, CA, USA | water | 2026-12-30 21:22 | [Apply](https://jobs.arcadis.com/careers/job/563671533742405?domain=arcadis.com) |
+| 🎯 GFT | Municipal Water / Wastewater Engineer | Mercer, PA, USA | water, municipal | 2026-12-30 21:22 | [Apply](https://careers.gftinc.com/us/en/job/GAFLUSJR202632EXTERNALENUS/Municipal-Water-Wastewater-Engineer?utm_source=indeed&mode=job&iis=JobBoard&iisn=indeed&utm_medium=phenom-feeds) |
+| McKee Utility Contractors, LLC, a MasTec Company | Structural Engineer | Texas, USA | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507511617) |
+| Entegee | Civil Structural Engineer | Houston, TX, USA | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4506570360) |
+| Webber | Webber - Mechanic - Heavy Civil | Pensacola, FL, USA | general civil | 2026-12-30 21:22 | [Apply](https://ferrovial.wd3.myworkdayjobs.com/en-US/Ferrovial_Career_Site/job/Pensacola-FL/Webber---Mechanic---Heavy-Civil_JR20980) |
+| Orion Marine Group | HS&E Supervisor I – Marine & Heavy Civil Construction | Tampa, FL, USA | construction | 2026-12-30 21:22 | [Apply](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245871906&c=1170451&d=OrionCareerSite&rb=INDEED&idUnique=5001245871906) |
+| Danch Harner & Associates, Inc | Civil Engineering CAD Technician | South Bend, IN, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.indeed.com/viewjob?jk=4c3c0d40385f8eac) |
+| 🎯 Parsons | Construction Estimator | Westminster, CO, USA | construction | 2026-12-30 21:22 | [Apply](https://jobs.parsons.com/jobs/construction-estimator-westminster-r-189935-jobs--construction-management-supervision--) |
+| 🎯 KPFF Consulting Engineers | Structural Engineer (0-3 years experience) | Tacoma, WA, USA | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507517319) |
+| Axis Talent Group | Structural Engineer | Wichita, Kansas Metropolitan Area | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4505393700) |
+| Dynamic Engineering Consultants, PC | Civil Senior CAD Designer | Newark, NJ, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507522446) |
+| 🎯 KPFF Consulting Engineers | CAD Drafter (Civil 3D) | Long Beach, CA, USA | general civil | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4507522201) |
+| 🎯 Thornton Tomasetti | Structural Engineer | Los Angeles, CA, USA | structural | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4483599355) |
+| 🎯 Burns & McDonnell | Senior Project Manager - Environmental Self-Perform Construction (Kansas City, MO) | Kansas City, MO, USA | construction | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4490940732) |
+| 🎯 Thornton Tomasetti | Structural Project Engineer | Denver, CO, USA | structural, construction | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4499439782) |
+| 🎯 DCI Engineers | Structural Project Engineer | San Francisco, CA, USA | structural, construction | 2026-12-30 21:22 | [Apply](https://www.linkedin.com/jobs/view/4499449050) |
 | 🎯 AECOM | Structural Engineer | Orlando, FL, USA | structural | 2026-12-30 17:16 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000169416747-structural-engineer) |
 | 🏛️ Metropolitan Transportation Authority | Civil Engineer Series | Brooklyn, NY, USA | general civil | 2026-12-30 17:16 | [Apply](https://careers.mta.org/jobs/18610946-civil-engineer-series) |
 | Providence Engineering and Environmental Group LLC | Water Resources Engineer | Baton Rouge, LA, USA | water | 2026-12-30 17:16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691622/Providence-Engineering-and-Environmental-Group-LLC/Water-Resources-Engineer?source=Indeed_Feed) |
@@ -419,58 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Freese and Nichols | Water/Wastewater Treatment Senior Project Manager | Oklahoma City, OK, USA | water | 2026-12-30 17:16 | [Apply](https://www.linkedin.com/jobs/view/4365464347) |
 | 🎯 Barr Engineering Co. | Water Resources Engineer – Senior Level (Hybrid) | Minneapolis, MN, USA | water | 2026-12-30 17:16 | [Apply](https://www.linkedin.com/jobs/view/4496490492) |
 | 🏗️ Clark Construction Group | VDC Project Engineer | McLean, VA, USA | construction | 2026-12-30 17:16 | [Apply](https://www.linkedin.com/jobs/view/4490789357) |
-| 🏗️ Clark Construction Group | VDC Project Engineer | Chicago, IL, USA | construction | 2026-12-30 17:16 | [Apply](https://www.linkedin.com/jobs/view/4492419044) |
-| 🎯 Westwood Professional Services | LiDAR Technician | Scottsdale, AZ, USA | — | 2026-12-30 17:16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757669/Westwood-Professional-Services-Inc/LiDAR-Technician?source=Indeed_Feed) |
-| 🎯 Barr Engineering Co. | Civil Engineer – Mid Level (Hybrid) | Ann Arbor, MI, USA | general civil | 2026-12-30 17:16 | [Apply](https://www.linkedin.com/jobs/view/4480079713) |
-| GCG Associates, Inc. | Civil Engineer / Project Engineer | Wilmington, MA, USA | construction | 2026-12-30 15:06 | [Apply](https://www.indeed.com/viewjob?jk=6feb0691ab99cc8c) |
-| Robert and Company | Civil Engineer - PE | Atlanta, GA, USA | general civil | 2026-12-30 15:06 | [Apply](https://www.indeed.com/viewjob?jk=67abb7764398a486) |
-| 🎯 Terracon Consultants Inc | Project Engineer | Manchester, NH, USA | construction | 2026-12-30 15:06 | [Apply](https://careers.terracon.com/job/manchester/project-engineer/37184/105242197760) |
-| 🎯 Schnabel Engineering | Mid-Level Geotechnical Engineer | Glen Allen, VA, USA | geotechnical | 2026-12-30 15:06 | [Apply](https://recruiting.ultipro.com/SCH1013SNBL/JobBoard/1c55a72a-1cf7-4dda-b459-b04fc12c29df/OpportunityDetail?opportunityId=ab53afd6-8794-4381-8232-594cbcd19546&postingId=c636f437-8b68-4a95-abd9-f3c040e5979c) |
-| 🎯 Terracon Consultants Inc | Project Engineer - Structural Diagnostics | Houston, TX, USA | structural, construction | 2026-12-30 15:06 | [Apply](https://careers.terracon.com/job/houston/project-engineer-structural-diagnostics/37184/105242209712) |
-| 🎯 Terracon Consultants Inc | Senior Staff Engineer | Manchester, NH, USA | transportation | 2026-12-30 15:06 | [Apply](https://careers.terracon.com/job/manchester/senior-staff-engineer/37184/105242200304) |
-| 🎯 Ayres Associates | Structural Engineer (Buildings) - 10+ Years of Experience | St Paul, MN, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4490964620) |
-| 🎯 WSP in the U.S. | Structural Engineer | Tempe, AZ, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4483760617) |
-| COWI | Senior Marine Structural Engineer, for COWI in North America | Portland, OR, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4242968545) |
-| CRB | Lead Structural Engineer (Structural Engineer IV) | Raleigh, NC, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4500016590) |
-| RINA | Senior Bridge Engineer | Columbus, OH, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4474297109) |
-| ARCO a Family of Construction Companies | Senior Structural Engineer | Downers Grove, IL, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4490686726) |
-| 🎯 Mott MacDonald | Structural Engineer | Buffalo, NY, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4439373681) |
-| ERock | Senior Structural Project Engineer – Remote | Houston, TX, USA | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4490400168) |
-| HOK | Structural - Sr Project Engineer | Los Angeles Metropolitan Area | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4411657982) |
-| Alliant Human Capital | Structural Project Engineer - Luxury Home Specialist | Boulder, CO, USA | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4500042024) |
-| Alliant Human Capital | Structural Project Engineer - Commercial | Boulder, CO, USA | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4500031233) |
-| Salas O'Brien | Structural Project Engineer | USA | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4401111334) |
-| CECO Environmental Corporation | Structural Designer II | Addison, TX, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4506527616) |
-| Hatch | Structural Designer | Tampa, FL, USA | structural | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4499024705) |
-| Envista Forensics | Civil Structural Project Engineer | Washington, DC, USA | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4491700974) |
-| Envista Forensics | Civil Structural Project Engineer | Baltimore, MD, USA | structural, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4491718260) |
-| 🏛️ State of South Carolina | Transportation Engineering Technician II (61033241) | SC, USA | transportation | 2026-12-30 15:06 | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5592429/transportation-engineering-technician-ii-61033241) |
-| 🎯 STV | Traffic/Transportation Engineering Specialist | San Francisco, CA, USA | transportation | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4481814641) |
-| WGA | Project Engineer- Hydrology & Hydraulics | Houston, TX, USA | water, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4505381336) |
-| 🎯 Jacobs | Water Resources Modeler/Planner | Cincinnati, OH, USA | water | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4428898316) |
-| Stillpoint Talent Group | Civil Project Engineer | Greater Indianapolis | construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4506540006) |
-| David Evans and Associates, Inc. | Water/Wastewater Engineer - Woodinville, WA | Woodinville, WA, USA | water | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4411827083) |
-| Wright-Pierce | Wastewater Project Engineer | Portland, ME, USA | water, construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4438303307) |
-| Wright-Pierce | Civil Lead Project Engineer | Portsmouth, NH, USA | construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4437994905) |
-| 🎯 WSP in the U.S. | Senior Technical Manager, Civil Engineering - Industrial | Austin, TX, USA | general civil | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4476147011) |
-| 🏗️ Kiewit | Sr. Civil Engineer - Power Engineering | Chattanooga, TN, USA | general civil | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4499068769) |
-| Christopher B. Burke Engineering, Ltd. | Civil Design Project Engineer | Rosemont, IL, USA | construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4331550806) |
-| Excel Fluid Group | Civil Engineer, PE – Water/Wastewater & Pump Station Solutions | Brook Park, OH, USA | water | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4507370899) |
-| Orion Placement | Civil Engineer – Land Development (PE) | Orleans, MA, USA | land development | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4505381387) |
-| Creighton Manning | Civil Site Engineer | White Plains, NY, USA | land development | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4483724432) |
-| Orion Placement | Civil Engineer – Land Development (PE) | Kingston, MA, USA | land development | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4505370886) |
-| 🎯 KPFF Consulting Engineers | Engineering - Civil Engineer/Project Manager 5-8 Years Experience | Austin, TX, USA | general civil | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4475551000) |
-| GPD Group | Civil Site Design Engineer | Indianapolis, IN, USA | land development | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4499034382) |
-| Fehr Graham Engineering & Environmental | Wastewater Practice Lead | Sheboygan, WI, USA | water | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4430730756) |
-| WithersRavenel | Water/Wastewater Assistant Project Manager | Asheville, NC, USA | water | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4378986126) |
-| 🏛️ Boston Government Services, LLC (BGS) | Civil Engineer | Knoxville Metropolitan Area | general civil | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4459993027) |
-| Wright-Pierce | Civil Lead Project Engineer | Middletown, CT, USA | construction | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4438301557) |
-| David Evans and Associates, Inc. | Civil Engineer, Land Development - Tacoma, WA. | Tacoma, WA, USA | land development | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4402678045) |
-| 🎯 WSP in the U.S. | Senior Technical Manager, Civil Engineering - Industrial | Boise, ID, USA | general civil | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4476147009) |
-| McAdams | Designer III - Land Development | Winston-Salem, NC, USA | land development | 2026-12-30 15:06 | [Apply](https://www.linkedin.com/jobs/view/4439524310) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 53 failed searches
+- linkedin: 18 failed searches
 
 </details>
