@@ -1,20 +1,30 @@
 {
- "mode": "hourly",
- "ran_at": "2026-12-30T15:06:42Z",
- "duration_seconds": 222.2,
- "searches": 20,
- "rows_scraped": 499,
- "rows_kept": 297,
- "rows_dropped": 202,
- "new_jobs": 103,
- "pruned": 138,
- "total_jobs": 10350,
+ "mode": "deep",
+ "ran_at": "2026-12-30T17:16:49Z",
+ "duration_seconds": 508.2,
+ "searches": 54,
+ "rows_scraped": 1395,
+ "rows_kept": 652,
+ "rows_dropped": 743,
+ "new_jobs": 132,
+ "pruned": 0,
+ "total_jobs": 10482,
  "errors_by_site": {
-  "linkedin": 6
+  "linkedin": 53
  },
  "sample_errors": [
   {
    "search": "civil engineer",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "civil engineering intern",
+   "site": "linkedin",
+   "error": "response status code 429 (blocked: use a proxy)"
+  },
+  {
+   "search": "structural engineer",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   },
@@ -25,16 +35,6 @@
   },
   {
    "search": "traffic engineer",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "Psomas",
-   "site": "linkedin",
-   "error": "response status code 429 (blocked: use a proxy)"
-  },
-  {
-   "search": "NV5",
    "site": "linkedin",
    "error": "response status code 429 (blocked: use a proxy)"
   }
