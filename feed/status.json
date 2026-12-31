@@ -1,22 +1,22 @@
 {
  "mode": "hourly",
- "ran_at": "2026-12-31T02:40:40Z",
- "duration_seconds": 193.9,
+ "ran_at": "2026-12-31T10:51:15Z",
+ "duration_seconds": 186.2,
  "searches": 20,
- "rows_scraped": 302,
- "rows_kept": 92,
- "rows_dropped": 210,
- "new_jobs": 36,
- "pruned": 613,
- "total_jobs": 9958,
+ "rows_scraped": 170,
+ "rows_kept": 96,
+ "rows_dropped": 74,
+ "new_jobs": 67,
+ "pruned": 43,
+ "total_jobs": 9982,
  "errors_by_site": {
-  "linkedin": 19
+  "linkedin": 20
  },
  "sample_errors": [
   {
    "search": "civil engineer",
    "site": "linkedin",
-   "error": "HTTPSConnectionPool(host='www.linkedin.com', port=443): Read timed out. (read timeout=15)"
+   "error": "response status code 429 (blocked: use a proxy)"
   },
   {
    "search": "civil engineering intern",
