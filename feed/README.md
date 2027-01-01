@@ -1,6 +1,6 @@
 # Civil Engineering Jobs Feed
 
-Updated **2027-01-01T17:42:15Z UTC** · 9776 open roles tracked · 130 new in the last run.
+Updated **2027-01-01T22:44:54Z UTC** · 9785 open roles tracked · 9 new in the last run.
 
 Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine-readable: [`jobs.json`](jobs.json) · [`new.json`](new.json) · [`jobs.csv`](jobs.csv).
 
@@ -314,10 +314,19 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | Aqua | Water & Wastewater Project Engineer I | Richmond, VA, USA | water, construction | 2026-12-29 09:31 | [Apply](https://www.linkedin.com/jobs/view/4483356387) |
 | Renrui HR | Assistant Engineer – Civil & MEP (HVAC / Electrical / Plumbing）Kentucky/ Bilingual | Kentucky, USA | general civil | 2026-12-29 09:31 | [Apply](https://www.linkedin.com/jobs/view/4507015703) |
 
-## 🧱 Other levels (7905)
+## 🧱 Other levels (7914)
 
 | Company | Role | Location | Discipline | First seen (UTC) | Apply |
 |---|---|---|---|---|---|
+| Toole Design Group | Senior Transportation Engineer, Office Director | Los Angeles, CA, USA | transportation | 2027-01-01 22:44 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767031/Toole-Design-Group-LLC/Senior-Transportation-Engineer-Office-Director?source=Indeed_Feed) |
+| AE2S (Advanced Engineering and Environmental Services, LLC) | Water Resources Project Manager | Woodbury, MN, USA | water | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4506016304) |
+| Blue Origin | Sr. Engineer Structural/Mechanical | Greater Seattle Area | structural | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4506016254) |
+| 🏗️ Fluor Corporation | Assistant Director of Civil Infrastructure | Sacramento, CA, USA | general civil | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4484784988) |
+| 🎯 Jacobs | Drinking Water Project Manager | Madison, WI, USA | water | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4468310041) |
+| 🎯 Jacobs | Civil 3D Design Engineer (Data Centers) | Salt Lake City, UT, USA | general civil | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4484403057) |
+| 🎯 Jacobs | Senior Civil Design Engineer (Data Centers) | Salt Lake City, UT, USA | general civil | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4477102504) |
+| 🎯 Jacobs | Design Manager - Water/Wastewater | Cleveland, OH, USA | water | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4403466559) |
+| 🎯 Jacobs | Water Resources Project Manager | Denver, CO, USA | water | 2027-01-01 22:44 | [Apply](https://www.linkedin.com/jobs/view/4498387088) |
 | 🏛️ City of Pullman | CIVIL ENGINEER | Pullman, WA, USA | general civil | 2027-01-01 17:42 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766861/City-of-Pullman/CIVIL-ENGINEER?source=Indeed_Feed) |
 | 🏛️ New York State Department of Transportation | Project Engineer, Design and Construction | Queens, NY, USA | construction | 2027-01-01 17:42 | [Apply](https://cityjobs.nyc.gov/job/project-engineer-design-and-construction-in-queens-jid-50840) |
 | 🏛️ City of Seattle | Civil Engineering Specialist Supervisor | Seattle, WA, USA | general civil | 2027-01-01 17:42 | [Apply](https://www.governmentjobs.com/careers/seattle/jobs/5573797/civil-engineering-specialist-supervisor) |
@@ -459,18 +468,9 @@ Legend: 🎯 target firm · 🏗️ contractor · 🏛️ public agency. Machine
 | 🎯 Terracon | Geotechnical Senior Engineer - Dams & Levee | Sacramento, CA, USA | geotechnical | 2027-01-01 16:45 | [Apply](https://www.linkedin.com/jobs/view/4458192224) |
 | H&H | Structural Engineer | Annapolis, MD, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506778431) |
 | H&H | Senior Highway Engineer | Mount Laurel, NJ, USA | transportation | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506775463) |
-| Metromont | Senior Structural Engineer | Bartow, FL, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506764875) |
-| 🏗️ Kiewit | Structural Engineer - Kiewit Nuclear Engineering | Lenexa, KS, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506785132) |
-| 🏗️ Kiewit | Structural Engineer - Kiewit Nuclear Engineering | Knoxville, TN, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506772534) |
-| Transpo Group | Senior Transportation Planner | Kirkland, WA, USA | transportation | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4505792256) |
-| H&H | Structural Engineer | Trenton, NJ, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506781320) |
-| H&H | Mid-Level Structural Engineer | Boston, MA, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506772558) |
-| NorthPoint Development | Land Development Designer / Landscape Architect | Riverside, MO, USA | land development | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506768660) |
-| Rachel Contracting | Estimator/Project Manager - Civil Renewable Energy | St Michael, MN, USA | construction | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506768595) |
-| 🏗️ Kiewit | Structural Designer - Kiewit Power Engineering | Lenexa, KS, USA | structural | 2027-01-01 08:16 | [Apply](https://www.linkedin.com/jobs/view/4506774439) |
 
 <details><summary>Scrape warnings from the last run</summary>
 
-- linkedin: 54 failed searches
+- linkedin: 15 failed searches
 
 </details>
