@@ -1,178 +1,13 @@
 {
- "generated_at": "2027-01-01T22:44:54Z",
- "count": 9,
+ "generated_at": "2027-01-02T03:28:47Z",
+ "count": 18,
  "jobs": [
   {
-   "id": "in-026aaccb190cd781",
-   "dedupe_key": "008ef9c59bf5b0eb",
-   "title": "Senior Transportation Engineer, Office Director",
-   "company": "Toole Design Group",
-   "location": "Los Angeles, CA, USA",
-   "is_remote": false,
-   "job_type": "fulltime",
-   "level": "senior",
-   "disciplines": [
-    "transportation"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 9,
-   "salary": "$173k–$220k/yr",
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
-   "sources": [
-    "indeed"
-   ],
-   "job_url": "https://www.indeed.com/viewjob?jk=026aaccb190cd781",
-   "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767031/Toole-Design-Group-LLC/Senior-Transportation-Engineer-Office-Director?source=Indeed_Feed",
-   "company_url": "https://www.tooledesign.com",
-   "found_by": [
-    "civil designer",
-    "civil engineer",
-    "transportation engineer"
-   ],
-   "description_snippet": "Description: At Toole Design , we're leading the way in creating safer, more connected communities through sustainable multimodal transportation design. We're looking for an experienced leader with a multimodal transportation background to join our Los Angeles, CA team, as the Office Director. If you're an experienced transportation engineer who has a knack for big-picture strategy, building and leading talented teams, winning meaningful work, exceeding client expectations, and mentoring the next generation of professionals, we would love to hear from you. Why You'll Love Working Here We are a"
-  },
-  {
-   "id": "li-4506016304",
-   "dedupe_key": "6354644eb7402e91",
-   "title": "Water Resources Project Manager",
-   "company": "AE2S (Advanced Engineering and Environmental Services, LLC)",
-   "location": "Woodbury, MN, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4506016304",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506016304",
-   "company_url": "https://www.linkedin.com/company/ae2s",
-   "found_by": [
-    "civil engineer",
-    "land development engineer",
-    "stormwater engineer",
-    "water resources engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4506016254",
-   "dedupe_key": "5b5291a68d4717f0",
-   "title": "Sr. Engineer Structural/Mechanical",
-   "company": "Blue Origin",
-   "location": "Greater Seattle Area",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "structural"
-   ],
-   "season": null,
-   "employer_type": "other",
-   "target_firm": null,
-   "firm_category": null,
-   "relevance": 8,
-   "salary": null,
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4506016254",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506016254",
-   "company_url": "https://www.linkedin.com/company/blue-origin",
-   "found_by": [
-    "structural engineer"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4484784988",
-   "dedupe_key": "50a3ecc887c01012",
-   "title": "Assistant Director of Civil Infrastructure",
-   "company": "Fluor Corporation",
-   "location": "Sacramento, CA, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "general_civil"
-   ],
-   "season": null,
-   "employer_type": "contractor",
-   "target_firm": "Fluor",
-   "firm_category": "contractor",
-   "relevance": 5,
-   "salary": null,
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4484784988",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484784988",
-   "company_url": "https://www.linkedin.com/company/fluor",
-   "found_by": [
-    "Fluor"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4468310041",
-   "dedupe_key": "a01d7bdc03e56fc4",
-   "title": "Drinking Water Project Manager",
-   "company": "Jacobs",
-   "location": "Madison, WI, USA",
-   "is_remote": false,
-   "job_type": null,
-   "level": "senior",
-   "disciplines": [
-    "water"
-   ],
-   "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
-   "firm_category": "design",
-   "relevance": 6,
-   "salary": null,
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
-   "sources": [
-    "linkedin"
-   ],
-   "job_url": "https://www.linkedin.com/jobs/view/4468310041",
-   "apply_url": "https://www.linkedin.com/jobs/view/4468310041",
-   "company_url": "https://www.linkedin.com/company/jacobs",
-   "found_by": [
-    "Jacobs"
-   ],
-   "description_snippet": null
-  },
-  {
-   "id": "li-4484403057",
-   "dedupe_key": "48f4c3a53e16d454",
-   "title": "Civil 3D Design Engineer (Data Centers)",
-   "company": "Jacobs",
-   "location": "Salt Lake City, UT, USA",
+   "id": "li-4428257726",
+   "dedupe_key": "531d3c972fedb67b",
+   "title": "Professional Civil Engineer",
+   "company": "Artheon",
+   "location": "East Brunswick, NJ, USA",
    "is_remote": false,
    "job_type": null,
    "level": "unspecified",
@@ -180,63 +15,212 @@
     "general_civil"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
-   "firm_category": "design",
-   "relevance": 9,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
    "salary": null,
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
+   "date_posted": "2027-01-02",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4484403057",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484403057",
-   "company_url": "https://www.linkedin.com/company/jacobs",
+   "job_url": "https://www.linkedin.com/jobs/view/4428257726",
+   "apply_url": "https://www.linkedin.com/jobs/view/4428257726",
+   "company_url": "https://www.linkedin.com/company/artheon-inc",
    "found_by": [
-    "Jacobs"
+    "civil designer",
+    "civil engineer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer",
+    "structural engineer",
+    "transportation engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4477102504",
-   "dedupe_key": "d5e7a3baa8260516",
-   "title": "Senior Civil Design Engineer (Data Centers)",
-   "company": "Jacobs",
-   "location": "Salt Lake City, UT, USA",
+   "id": "li-4435900748",
+   "dedupe_key": "972d90a3f0f13976",
+   "title": "Professional Stormwater Engineer",
+   "company": "Artheon",
+   "location": "East Brunswick, NJ, USA",
    "is_remote": false,
    "job_type": null,
-   "level": "senior",
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2027-01-02",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4435900748",
+   "apply_url": "https://www.linkedin.com/jobs/view/4435900748",
+   "company_url": "https://www.linkedin.com/company/artheon-inc",
+   "found_by": [
+    "civil designer",
+    "civil engineer",
+    "land development engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4428250829",
+   "dedupe_key": "27c72b308b34677b",
+   "title": "Professional Civil Engineer",
+   "company": "Artheon",
+   "location": "Barnegat, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
    "disciplines": [
     "general_civil"
    ],
    "season": null,
-   "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
-   "firm_category": "design",
-   "relevance": 9,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 6,
    "salary": null,
-   "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
+   "date_posted": "2027-01-02",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4477102504",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477102504",
-   "company_url": "https://www.linkedin.com/company/jacobs",
+   "job_url": "https://www.linkedin.com/jobs/view/4428250829",
+   "apply_url": "https://www.linkedin.com/jobs/view/4428250829",
+   "company_url": "https://www.linkedin.com/company/artheon-inc",
    "found_by": [
-    "Jacobs"
+    "civil designer",
+    "engineer in training civil",
+    "field engineer construction",
+    "land development engineer",
+    "structural engineer",
+    "transportation engineer",
+    "water resources engineer"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4403466559",
-   "dedupe_key": "1ad8447f11ea0cf9",
-   "title": "Design Manager - Water/Wastewater",
-   "company": "Jacobs",
-   "location": "Cleveland, OH, USA",
+   "id": "li-4435699762",
+   "dedupe_key": "8b483f991ec4337d",
+   "title": "Professional Stormwater Engineer",
+   "company": "Artheon",
+   "location": "Neptune, NJ, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "other",
+   "target_firm": null,
+   "firm_category": null,
+   "relevance": 8,
+   "salary": null,
+   "date_posted": "2027-01-02",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4435699762",
+   "apply_url": "https://www.linkedin.com/jobs/view/4435699762",
+   "company_url": "https://www.linkedin.com/company/artheon-inc",
+   "found_by": [
+    "civil designer",
+    "engineer in training civil",
+    "land development engineer",
+    "transportation engineer",
+    "water resources engineer"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391789649",
+   "dedupe_key": "be977fa88afbf0ab",
+   "title": "Structural Designer",
+   "company": "Garver",
+   "location": "Greenville, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391789649",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391789649",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391779840",
+   "dedupe_key": "031e5a85e75e609c",
+   "title": "Structural Engineer (Mid-level)",
+   "company": "Garver",
+   "location": "Greenville, SC, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391779840",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391779840",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4466579352",
+   "dedupe_key": "0f6c9bc6f85c9200",
+   "title": "Sr. Project Manager - Water",
+   "company": "Garver",
+   "location": "Raleigh, NC, USA",
    "is_remote": false,
    "job_type": null,
    "level": "senior",
@@ -245,29 +229,29 @@
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
+   "target_firm": "Garver",
    "firm_category": "design",
-   "relevance": 7,
+   "relevance": 6,
    "salary": null,
    "date_posted": "2027-01-01",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4403466559",
-   "apply_url": "https://www.linkedin.com/jobs/view/4403466559",
-   "company_url": "https://www.linkedin.com/company/jacobs",
+   "job_url": "https://www.linkedin.com/jobs/view/4466579352",
+   "apply_url": "https://www.linkedin.com/jobs/view/4466579352",
+   "company_url": "https://www.linkedin.com/company/garverusa",
    "found_by": [
-    "Jacobs"
+    "Garver"
    ],
    "description_snippet": null
   },
   {
-   "id": "li-4498387088",
-   "dedupe_key": "46c2099fe51e5ad4",
-   "title": "Water Resources Project Manager",
-   "company": "Jacobs",
+   "id": "li-4054250365",
+   "dedupe_key": "c175ea252d2338f2",
+   "title": "Senior Project Manager - Water/Wastewater",
+   "company": "Garver",
    "location": "Denver, CO, USA",
    "is_remote": false,
    "job_type": null,
@@ -277,21 +261,339 @@
    ],
    "season": null,
    "employer_type": "consulting_firm",
-   "target_firm": "Jacobs",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4054250365",
+   "apply_url": "https://www.linkedin.com/jobs/view/4054250365",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391789650",
+   "dedupe_key": "281b6f0bfd140729",
+   "title": "Structural Engineer",
+   "company": "Garver",
+   "location": "Fayetteville, AR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391789650",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391789650",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391791633",
+   "dedupe_key": "68614a875d53ac00",
+   "title": "Structural Engineer (Mid-level)",
+   "company": "Garver",
+   "location": "College Station, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391791633",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391791633",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391782821",
+   "dedupe_key": "8cb2636c851343a6",
+   "title": "Senior Structural Engineer",
+   "company": "Garver",
+   "location": "College Station, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391782821",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391782821",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391789651",
+   "dedupe_key": "ea7e87760e3534da",
+   "title": "Structural Designer",
+   "company": "Garver",
+   "location": "Fayetteville, AR, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4391789651",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391789651",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4391795170",
+   "dedupe_key": "899ff4f0c1846223",
+   "title": "Structural Designer",
+   "company": "Garver",
+   "location": "Harlingen, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "unspecified",
+   "disciplines": [
+    "structural"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
    "firm_category": "design",
    "relevance": 11,
    "salary": null,
    "date_posted": "2026-12-31",
-   "first_seen": "2027-01-01T22:44:54Z",
-   "last_seen": "2027-01-01T22:44:54Z",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
    "sources": [
     "linkedin"
    ],
-   "job_url": "https://www.linkedin.com/jobs/view/4498387088",
-   "apply_url": "https://www.linkedin.com/jobs/view/4498387088",
-   "company_url": "https://www.linkedin.com/company/jacobs",
+   "job_url": "https://www.linkedin.com/jobs/view/4391795170",
+   "apply_url": "https://www.linkedin.com/jobs/view/4391795170",
+   "company_url": "https://www.linkedin.com/company/garverusa",
    "found_by": [
-    "Jacobs"
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4476142805",
+   "dedupe_key": "e3cb8c4da2d584da",
+   "title": "Electrical Engineer in Training (EIT)",
+   "company": "Garver",
+   "location": "Dallas, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "entry",
+   "disciplines": [],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Garver",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2026-12-31",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4476142805",
+   "apply_url": "https://www.linkedin.com/jobs/view/4476142805",
+   "company_url": "https://www.linkedin.com/company/garverusa",
+   "found_by": [
+    "Garver"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4286532320",
+   "dedupe_key": "78d3786666dd8aa2",
+   "title": "Civil Engineer / Project Manager – Public Infrastructure",
+   "company": "Halff",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "general_civil"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Halff",
+   "firm_category": "design",
+   "relevance": 9,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4286532320",
+   "apply_url": "https://www.linkedin.com/jobs/view/4286532320",
+   "company_url": "https://www.linkedin.com/company/halff",
+   "found_by": [
+    "Halff"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4457409516",
+   "dedupe_key": "76089df03b82cae6",
+   "title": "Land Development Civil Engineering Project Manager",
+   "company": "Halff",
+   "location": "Houston, TX, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "land_development"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Halff",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4457409516",
+   "apply_url": "https://www.linkedin.com/jobs/view/4457409516",
+   "company_url": "https://www.linkedin.com/company/halff",
+   "found_by": [
+    "Halff"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4448226600",
+   "dedupe_key": "2a5a348f0a61e960",
+   "title": "Senior Project Manager (PE), Transportation / Roadway FDOT – Orlando, FL",
+   "company": "Halff",
+   "location": "Orlando, FL, USA",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "transportation"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Halff",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4448226600",
+   "apply_url": "https://www.linkedin.com/jobs/view/4448226600",
+   "company_url": "https://www.linkedin.com/company/halff",
+   "found_by": [
+    "Halff"
+   ],
+   "description_snippet": null
+  },
+  {
+   "id": "li-4457194724",
+   "dedupe_key": "bea0089490cd0a57",
+   "title": "Senior Project Manager (PE) - Water Resources & Stormwater",
+   "company": "Halff",
+   "location": "Austin, Texas Metropolitan Area",
+   "is_remote": false,
+   "job_type": null,
+   "level": "senior",
+   "disciplines": [
+    "water"
+   ],
+   "season": null,
+   "employer_type": "consulting_firm",
+   "target_firm": "Halff",
+   "firm_category": "design",
+   "relevance": 11,
+   "salary": null,
+   "date_posted": "2027-01-01",
+   "first_seen": "2027-01-02T03:28:47Z",
+   "last_seen": "2027-01-02T03:28:47Z",
+   "sources": [
+    "linkedin"
+   ],
+   "job_url": "https://www.linkedin.com/jobs/view/4457194724",
+   "apply_url": "https://www.linkedin.com/jobs/view/4457194724",
+   "company_url": "https://www.linkedin.com/company/halff",
+   "found_by": [
+    "Halff"
    ],
    "description_snippet": null
   }
